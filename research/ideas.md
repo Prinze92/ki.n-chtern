@@ -12058,3 +12058,164 @@ suchen und nicht den Textanfang nehmen.
    Schufa-Urteile vom 21.10., LG-Frankfurt-Urteil, ETUI Working Paper 2026.05, deutsche
    Datenschutzbehörde zur Galerie-Funktion der Facebook-App, Koalitionsvertrag
    Mecklenburg-Vorpommern, Apple-Warnung zu KI-Agenten, Netflix-Synchronstreit, NRW-Behördenportal.
+
+## Recherchierte Einzelbefunde vom 30.11.2026
+
+Rückstau bei vier (Posts 27, 28, 29, 30), neunundachtzigster Tag ohne Neubau. Vollständig in
+`research/briefing/2026-11-30.md`.
+
+### Brillen-Strang: zwei neue Primärquellen, Kette jetzt sechs Schritte
+
+**Asklepios Gruppe, Mitteilung vom 27.11.2026, heute im Original gelesen.** Belastbar als Angabe des
+Betreibers.
+`https://www.asklepios.com/konzern/unternehmen/aktuelles/meldungen/meldung/20261127-schutz-der-privatsphaere-im-krankenhaus-asklepios-verbietet-smart-glasses-per-hausordnung`
+
+Wörtlich: „Das Nutzen betriebsbereiter Smart Glasses (z. B. Ray-Ban Meta oder Oakley Meta) ist
+grundsätzlich in allen Einrichtungen untersagt." Die Hausordnung wurde „bereits im August" angepasst.
+
+Joachim Gemmel, CEO, wörtlich: „Als Klinikbetreiber haben wir eine besondere Verantwortung für die
+Menschen, die sich uns anvertrauen. Krankenhäuser sind hochsensible Schutzräume, in denen ein
+vertrauensvolles Miteinander unabdingbar ist. Jede Patientin und jeder Patient muss sich bei uns frei
+von der Sorge vor unbemerkten Aufzeichnungen aufhalten können." Und: „Wenn moderne Alltagstechnik
+durch unauffällige Kameras oder **manipulierbare Warnleuchten** diese Vertraulichkeit gefährdet,
+müssen wir vorausschauend und konsequent handeln."
+
+**Das ist der Satz, auf den es ankommt**, weil er genau das Merkmal benennt, das die niederländische
+Aufsicht am 18.11.2026 gemessen hat. Die Mitteilung nennt ihre Grundlage selbst, wörtlich: „Die
+Entscheidung stützt sich auf fundierte technische Analysen und behördliche Befunde. Der
+Abschlussbericht des Hamburger Beauftragten für Datenschutz und Informationsfreiheit (HmbBfDI) zu den
+Ray-Ban Meta AI Glasses aus dem September 2026".
+
+**Hamburgischer Beauftragter für Datenschutz und Informationsfreiheit, Gastbeitrag von Thomas Fuchs,
+heute im Original gelesen.** Erschienen am **11.08.2026** im Tagesspiegel Background, auf der
+Behördenseite veröffentlicht. Belastbar als Äußerung der Aufsicht.
+`https://datenschutz-hamburg.de/news/endet-die-privatsphaere-im-oeffentlichen-raum-warum-die-debatte-um-smartglasses-so-wichtig-ist`
+
+Wörtlich: „Datenschutzrechtlich ist zunächst klar, dass Nutzende für die Aufnahme von erkennbaren
+Personen, die nicht zu ihrem Familien- oder engen Freundeskreis gehören, eine Rechtsgrundlage
+benötigen." Weiter: In Deutschland seien die Brillen „noch ein Nischenprodukt", in den USA
+verbreiteter, und sie vereinten „Telefon, Kopfhörer, Kamera, Internetzugang, KI-Chatbot".
+
+**Wichtig zur Einordnung:** Das ist ein Gastbeitrag in einer Zeitung, kein Bescheid und kein Bericht.
+So ist er zu zitieren.
+
+**Die Kette, jeder Schritt datiert, fünf Primärquellen im Original gelesen:**
+1. 11.08.2026 Hamburger Aufsicht beschreibt die Rechtslage (heute gelesen).
+2. September 2026 Abschlussbericht derselben Aufsicht, 55 Seiten (am 11.09. gelesen).
+3. 18.11.2026 niederländische Aufsicht misst, dass die Aufnahmelämpchen bei fast allen getesteten
+   Brillen schlecht sichtbar sind und sich überkleben lassen (am 25.11. gelesen).
+4. 20.11.2026 Bundesrat fordert Ausweitung des TDDDG auf unbemerkt aufnahmefähige Geräte, mit
+   Bereichsausnahme für Assistenztechnologie (am 23.11. gelesen).
+5. 24.11.2026 Unterlassungsklage des vzbv gegen den Hersteller, Verfahren gegen Meta eingeleitet
+   (am 25.11. gelesen).
+6. 27.11.2026 Asklepios macht das Hausordnungsverbot öffentlich und nennt „manipulierbare
+   Warnleuchten" (heute gelesen).
+
+**Abzugleichen vor dem Bau:** Der Nachtrag vom 11.09. hält fest, dass der Hamburger Bericht die erste
+Generation untersucht (fünf Mikrofone), während die Asklepios-Mitteilung von einem Bericht „zu den
+Ray-Ban Meta AI Glasses" spricht. **Gerätebezeichnung und Generation sind zu klären**, bevor etwas auf
+ein Blatt kommt.
+
+### Weitere Einschränkungen, berichtet
+
+**heise, 29.11.2026, 12:07**, Marie-Claire Koch, heise+. **Berichtet.** BG Klinikum Hamburg und
+Karl-Olga-Krankenhaus Stuttgart untersagen die Brillen per Hausordnung, aus Stuttgart zitiert der
+Beitrag: „Um die Persönlichkeitsrechte und die Schweigepflicht von Patienten und Personal zu wahren
+… sind Foto- und Videoaufnahmen sowie KI-Brillen strengstens untersagt". Die Klinik Buchinger Wilhelmi
+in Überlingen nennt sie „nicht gewünscht"; eine Hausarztpraxis in Neuburg bei Wismar untersagt sie
+seit März 2026. **Alle verlinkten Hausordnungen sind nicht gelesen.** Hamburg plane nach dem Bericht
+Einschränkungen für Schwimmbäder und öffentlichen Verkehr mit Ausnahmen für medizinisch oder
+behinderungsbedingt notwendige Hilfsmittel; der Blinden- und Sehbehindertenverein Hamburg begrüße das.
+
+**Das Gegengewicht, berichtet:** Thomas Fuchs sage, für blinde oder sehbehinderte Nutzende könne im
+Einzelfall ein überwiegendes berechtigtes Interesse an Aufnahmen bestehen, das sei aber keine
+pauschale Erlaubnis, eine Hausordnung zu brechen. **Steht nicht im heute gelesenen Gastbeitrag.**
+
+### Österreich, Smart Glasses an Schulen
+
+**heise, 29.11.2026, 17:59**, Niklas Engelking, heise+, gestützt auf eine Aussage des
+Bildungsministers Christoph Wiederkehr (Neos) in der Kronen-Zeitung (`https://www.krone.at/4392800`,
+**nicht gelesen**). **Berichtet.** Verboten werden sollen Smart Glasses und „vergleichbare körpernah
+getragene Aufnahmegeräte", wirksam zum kommenden Semester, „Anfang bis Mitte Februar, jeweils nach
+den Semesterferien", je Bundesland unterschiedlich. Auch Lehrkräfte sind erfasst. Ausgenommen bleiben
+„medizinische Sehhilfen und behinderungsbedingt notwendige Assistenzgeräte". **Der Beitrag nennt kein
+Gesetz, keine Verordnung und keinen Erlass.** Zitate des Ministers: „Smartbrillen haben an unseren
+Schulen nichts verloren" und „Schule muss ein geschützter Ort sein, an dem sich Kinder, Jugendliche
+und Lehrpersonen sicher fühlen können."
+
+**Gegengewicht, gerichtlich, aber ungeprüft:** Ein Wiener Schüler wurde wegen einer Smart Glass
+mehrfach suspendiert; das Bundesverwaltungsgericht hob die Entscheidung der Schulleitung auf, weil
+heimliches Filmen nicht nachgewiesen war. **Aktenzeichen und Datum fehlen im Beitrag.**
+
+**Deutsche Parallele, belegt:** Der Bundesrat nennt in Drucksache 590/26 (Beschluss) vom 20.11.2026
+dieselbe Ausnahme für Assistenztechnologie.
+
+### Urheberrecht: zweite Primärquelle, offener Punkt negativ beantwortet
+
+**Pressemitteilung des Kulturstaatsministers vom 20.11.2026, heute im Original gelesen.** Belastbar.
+`https://kulturstaatsminister.de/presse/14-eu-staaten-schliessen-sich-deutscher-initiative-zum-schutz-des-digitalen-raums-an-staatsminister-weimer-starkes-urheberrecht-und-jugendmedienschutz-haben-hoechste-prioritaet`
+
+Wörtlich: „Von deutscher Seite angestoßen, haben sich vierzehn weitere Mitgliedstaaten, darunter
+Frankreich, Polen und Spanien, an die Europäische Kommission gewandt, so bald wie möglich einen
+Legislativvorschlag zur Stärkung des Urheberrechts im KI-Zeitalter vorzulegen."
+
+Staatsminister Wolfram Weimer, wörtlich: „Kreative Vielfalt darf kein kostenloser Rohstoff für die
+KI-Industrie sein. Sie ist das Ergebnis von Arbeit, Talent und Leidenschaft. Wer diese Leistungen
+nutzt, muss sie respektieren und somit auch angemessen vergüten." Und: „Dazu benötigen wir vor allem
+Transparenz, ein starkes Urheberrecht und faire Wettbewerbsbedingungen." Der BKM setze sich für „eine
+stärkere Transparenz der KI-Trainingsdaten" ein.
+
+**Zwei Präzisierungen gegenüber dem Agenturbericht.** Von einem Brief ist in der Mitteilung keine
+Rede, die Staaten haben sich „an die Europäische Kommission gewandt"; Anlass war der Rat der EU für
+Bildung, Jugend, Sport und Kultur in Brüssel am 20.11.2026. Die Kommissionsinitiative heißt wörtlich
+„Gezielte Initiative für eine besseres urheberrechtliches Umfeld für Kreativität und Innovation in
+Europa" (Schreibfehler im Original).
+
+**Offener Punkt negativ beantwortet.** Die Seite „Gesetze, Verordnungen und Stellungnahmen" des
+Kulturstaatsministers (`kulturstaatsminister.de/gesetze-verordnungen-stellungnahmen`) ist heute
+gelesen und listet Gesetze und Gesetzesvorhaben, **nicht** die Stellungnahme der Bundesregierung zur
+EU-Konsultation. **Sie bleibt nicht öffentlich.** Damit bleiben die beiden Angaben aus dem
+dpa-Bericht, die nicht in der Rede vom 09.11. stehen, weiterhin **berichtet**: die Beschränkung auf
+Rechteinhaber, die das Training freigeben, und der Weg über Verwertungsgesellschaften.
+
+### Nicht verfolgt
+
+- **heise+, „Sycophancy: Warum schmeichelnde Chatbots ein Problem sind"** (29.11., 14:00). Berührt den
+  Chatbot-Kandidaten direkt. Nicht gelesen. **Erster Platz für morgen**, damit der Post nicht
+  wiederholt, was dort schon steht.
+- **heise, „X führt Jugendschutzfunktionen ein"** (29.11., 16:58): Kids-Act-Strang, nicht gelesen,
+  Anbieterankündigung. **Vorgemerkt.**
+- **heise, autonome Shuttles in Brandenburg und Hessen** (29.11., 15:57) und **Tesla zur EU-Freigabe**
+  (29.11., 14:09): betreffen Verkehrsteilnehmer, nicht gelesen, Landesmitteilung wäre die
+  Primärquelle. **Vorgemerkt.**
+- **netzpolitik, „Breakpoint: Creepy Functions"** (29.11., 08:47): Kolumne, nach der Regel vom 05.11.
+  kein Kommentarziel, nicht gelesen. **Vorgemerkt.**
+- Bundeswehr-Drohnenregiment, Samsung-Roboter, Fitness-Tracker, Xiaomi-Uhr, Canva-Alternative,
+  iX-Workshop, Konferenz, V2G, CO2-Regeln, handyticket-Ausfall, Missing Link: ohne KI-Kern oder ohne
+  persönliche Betroffenheit.
+
+### Routen-Notiz
+
+`kulturstaatsminister.de` liefert Pressemitteilungen und Übersichtsseiten per `curl` vollständig; der
+Fließtext beginnt erst nach rund 5.000 Zeichen Navigation, also nach „Pressemitteilung" oder dem Datum
+suchen. `datenschutz-hamburg.de/news/<slug>` und
+`asklepios.com/konzern/unternehmen/aktuelles/meldungen/meldung/<datum>-<slug>` sind ohne Umweg
+abrufbar.
+
+### Offen, nach Priorität
+
+1. heise-Hintergrundbeitrag zur Sycophancy lesen.
+2. Veröffentlichung des Landessozialgerichts Nordrhein-Westfalen zu den Eilantragszahlen. **Dritter
+   Tag offen, überfällig.**
+3. Generation und Gerätebezeichnung im Hamburger Abschlussbericht gegen die Asklepios-Mitteilung
+   abgleichen.
+4. § 85a VwGO-E; Artikel 50 Absatz 2 und 4 KI-VO über die HTML-Form bei EUR-Lex.
+5. Beschlüsse der Datenschutzkonferenz; eine AMPEL-Arbeit im Volltext.
+6. Unverändert offen: Haushaltsentwurf Baden-Württemberg, Mitteilung des NRW-Innenministeriums,
+   BVerfG-Urteil vom 16.02.2023, vzbv-Positionspapier Smart Glasses, vzbv-Position zum Digital
+   Omnibus, Drucksache 536/26, Positionsentwurf des Europaparlaments zum Cloud- und KI-Gesetz,
+   Wortprotokoll der KIMVG-Anhörung, EDPB-Leitlinien 03/2026, EDPB Opinion 28/2024, EDPS Opinion
+   36/2026 (HTTP 403), EuGH C-484/24, EuGH-Urteil zur Europol-Befugnis, BGH-Beschluss 3 StR 350/26,
+   Schufa-Urteile vom 21.10., LG-Frankfurt-Urteil, ETUI Working Paper 2026.05, deutsche
+   Datenschutzbehörde zur Galerie-Funktion der Facebook-App, Koalitionsvertrag
+   Mecklenburg-Vorpommern, Apple-Warnung zu KI-Agenten, Netflix-Synchronstreit, NRW-Behördenportal.
