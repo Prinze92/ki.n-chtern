@@ -12219,3 +12219,167 @@ abrufbar.
    Schufa-Urteile vom 21.10., LG-Frankfurt-Urteil, ETUI Working Paper 2026.05, deutsche
    Datenschutzbehörde zur Galerie-Funktion der Facebook-App, Koalitionsvertrag
    Mecklenburg-Vorpommern, Apple-Warnung zu KI-Agenten, Netflix-Synchronstreit, NRW-Behördenportal.
+
+## Recherchierte Einzelbefunde vom 01.12.2026
+
+Rückstau bei vier (Posts 27, 28, 29, 30), neunzigster Tag ohne Neubau. Vollständig in
+`research/briefing/2026-12-01.md`.
+
+### Der dreimal verschobene Punkt ist geschlossen: LSG NRW im Original
+
+**Primärquelle, heute im Original gelesen.** Landessozialgericht Nordrhein-Westfalen,
+Pressemitteilung vom **23.04.2026**, „Sozialgerichte in NRW 2025 stärker gefordert, Veränderungen,
+Ziele und Ausblick im Jahrespressegespräch 2026", Essen. Belastbar.
+`https://www.lsg.nrw.de/behoerde/presse/Aktuelle-Pressemitteilungen-des-LSG/Pressemitteilung-vom-23_04_2026/index.php`
+
+**Amtliche Zahlen, wörtlich:**
+
+> „Die Gesamtzahl der Verfahrenseingänge ist 2025 bei den Sozialgerichten erstmals seit 2018 wieder
+> angestiegen (+ 12,76 % ggü. 2024), wobei die Verfahren des einstweiligen Rechtsschutzes herausragen
+> (+ 55,79 %). Beim Landessozialgericht bildet sich dies verzögert in einem Zuwachs von insgesamt
+> 6,32 % und der Beschwerden im einstweiligen Rechtsschutz von 44,14 % ab. Im Wesentlichen betreffen
+> diese Zuwächse die Sachgebiete Arbeitslosenversicherung und Grundsicherung für Arbeitsuchende, was
+> einen konjunkturellen Zusammenhang nahelegt."
+
+**Der KI-Befund, wörtlich, und genauer als jede Presseversion:**
+
+> „Insgesamt handelt es sich um einen bundesweiten Trend, der wesentlich auch dadurch befördert wird,
+> dass Bürgerinnen und Bürger mit KI-Unterstützung erstellte Schriftsätze selbst bei Gericht
+> einreichen. Diese Schriftsätze sind häufig sehr lang und gekennzeichnet von einer Vielzahl oft nicht
+> zielführender Anträge und Verweise auf Rechtsprechung, die nur zum Teil und oft mit anderem Inhalt
+> existiert."
+
+**Wichtig:** Die Presseversion vom 26.11. gibt das als Rechtsprechung wieder, „die es teilweise gar
+nicht gebe". Das Gericht schreibt „nur zum Teil und oft mit anderem Inhalt". **Erfunden und falsch
+zitiert sind zwei verschiedene Fehler.**
+
+**Die beiden Ursachen, die das Gericht selbst nennt und die in der Berichterstattung fehlen**,
+wörtlich:
+
+> „Diese Eingaben sind möglicherweise damit zu erklären, dass es für die Rechtschutzsuchenden immer
+> schwerer wird, eine rechtskundige Vertretung zu finden."
+
+Und: „Gleichwohl nimmt die Zahl der Fachanwältinnen und Fachanwälte im Sozialrecht seit Jahren ab."
+Sowie, wörtlich:
+
+> „Im Jahr 2025 musste die Sozialgerichtsbarkeit wegen des durch den Haushaltsgesetzgeber angesichts
+> der schwierigen Haushaltslage entschiedenen Wegfalls von 37 befristet gewährten Stellen 10 % der
+> richterlichen Planstellen abbauen, was der Größe eines mittleren Sozialgerichtes entspricht."
+
+Dazu, wörtlich aus einem Zitat des Präsidenten Dr. Jens Blüggel: „Bei bspw. 20 neuen Anträgen auf
+einstweiligen Rechtsschutz im Monat ist einer Richterin bzw. einem Richter am Sozialgericht
+angesichts der gesetzlichen Verpflichtung der Sozialgerichte, das konkrete Begehren der Bürgerinnen
+und Bürger zu ermitteln und den Sachverhalt umfassend aufzuklären, die Bearbeitung daneben
+anhängiger Hauptsacheverfahren deutlich erschwert." Vizepräsidentin ist Dr. Dörte Bergmann.
+
+**Zahlenlage damit geklärt, und zwar so:** Die Prozentsätze sind amtlich. **Die absolute Zahl 7.615
+Eilverfahren für 2025 steht NICHT in der Mitteilung**, sie stammt aus einem Pressebericht über
+dasselbe Pressegespräch und bleibt berichtet. Ebenso berichtet bleiben die Angaben vom 26.11. (rund
+1600 Eilanträge im Monat; Anstieg von rund 1400 im ersten Quartal 2025 auf 3600 im Vergleichszeitraum
+2026). **Jahreswert, Quartalswert und Monatswert gehören nicht in eine Reihe.** Die 15-Euro-Gebühr
+kommt in der Mitteilung vom April nicht vor.
+
+**Nebenbefund, berichtet:** Die NRW-Sozialgerichtsbarkeit teste selbst KI-Lösungen unter strikten
+Datenschutzauflagen (Pressebericht vom 26.11., nicht in der Mitteilung vom April).
+
+### Digitalminister zu Altersprüfung bei KI
+
+**heise, 30.11.2026, 08:47**, dpa, heise+. **Berichtet, keine Primärquelle verlinkt.**
+Bundesdigitalminister Karsten Wildberger (CDU) sagte der dpa in Berlin, eine Altersprüfung sei auch
+bei KI-Anwendungen denkbar, technisch über die staatliche digitale Brieftasche „d-you", geplant für
+Januar 2027. Zitate nach dem Bericht: die Brieftasche sei „eine sehr gute Lösung"; persönliche Daten
+in KI-Anwendungen könnten „woanders hingehen, anders verwendet werden"; „Das ist digitale
+Souveränität."; „Eigentlich stoßen wir damit auch die Tür für dieses KI-Zeitalter auf." Eine
+gesetzliche Altersgrenze für KI-Angebote hat er nicht gefordert. Der Beitrag nennt die geplante
+Altersgrenze von 13 Jahren für soziale Netzwerke, **ungeprüft**, und erwähnt den EU Kids Act nicht.
+
+**Dagegen steht das am 26.11. im Original gelesene Ratsdokument 15088/26 vom 06.11.2026**, wörtlich:
+„KI-Chatbots sollen nach dem Vorschlag nicht zu den Diensten zählen, für die Beschränkungen aufgrund
+des Alters gelten sollen, wobei nach einigen nationalen Rechtsvorschriften Altersgrenzen für sie
+gelten." Und die Entschließung des Europäischen Parlaments vom 26.11.2025 forderte 16 Jahre
+ausdrücklich auch für KI-Begleiter. **Damit ist der Kandidat vom 26.11. aktuell.**
+
+### Offener Brief gegen den Digital Omnibus, Begleitseite im Original gelesen
+
+**Primärquelle.** European Digital Rights (EDRi), „One year later, a broad coalition tells EU
+lawmakers: do not simplify away people's rights with the Digital Omnibus", **19.11.2026**. Belastbar
+als Aussage des Bündnisses.
+`https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/`
+
+Wörtlich: „On 19 November 2025, the European Commission presented the Digital Omnibus as an exercise
+in simplification. One year later, 100 organisations and individuals from across civil society are
+warning that simplification is turning into deregulation, with consequences far beyond the usual
+digital-rights debate."
+
+Und die Stelle, die den Kandidaten vom 23.11. trifft, wörtlich:
+
+> „The Digital Omnibus on Data would create a specific route under the GDPR for AI development,
+> training and operation to rely on the so-called legitimate interest legal basis."
+
+**Das ist Artikel 88c, ohne ihn zu nennen.** Der Normtext ist am 23.11. in der deutschen Fassung von
+COM(2025) 837 final im Original gelesen. **Damit hat der Kandidat endlich eine breit getragene
+Gegenstimme.**
+
+**Unterzeichner nach dem heise-Bericht vom 30.11.2026, 10:24** (Marie-Claire Koch, heise+,
+berichtet): EDRi, Access Now, noyb, Privacy International, BEUC, Verbraucherzentrale Bundesverband,
+AlgorithmWatch, LobbyControl, Digitalcourage, dazu Forschende, Gewerkschaften sowie Element, Tuta und
+Hostsharing. **Die Liste im Beitrag ist ausdrücklich nicht vollständig.** Zitate von Jonas Grill
+(Digitalcourage) nach dem Bericht: „Sie dürfen es einfach machen", „Ein KI-System braucht nur einmal
+die Daten, dann hat es sie für alle Zeiten.", „Ein Passwort kann man ändern, einen Fingerabdruck
+nicht.", „Wir werden letztendlich die Kontrollrechte darüber verlieren."
+
+**Der Beitrag hält selbst fest**, dass die kritisierten Änderungen noch kein Gesetz sind, dass der
+Rat seine Position beschlossen hat und das Parlament noch berät. Das deckt sich mit dem
+Verfahrensstand vom 23.11.
+
+**Offen:** Der offene Brief selbst, also das unterzeichnete Dokument mit den 100 Namen, ist **nicht
+gelesen**, nur die Begleitseite. Ob er Artikel 88c benennt, ist ungeprüft.
+
+### Nicht verfolgt
+
+- **heise+, „Sycophancy: Warum schmeichelnde Chatbots ein Problem sind"** (29.11., 14:00): **War der
+  erste Punkt für heute und ist nicht gelesen.** Bleibt erster Punkt, zweiter Tag.
+- **heise, „Google nimmt Abstand von umstrittener Richtlinie zum KI-Training"** (30.11., 21:37):
+  betrifft jede Person, die etwas veröffentlicht, und berührt den Urheberrechtskandidaten. Nicht
+  gelesen. **Hoch bewertet.**
+- **heise, „Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger"** (30.11., 15:34):
+  dahinter vermutlich eine Erhebung mit Zahlen. Nicht gelesen. **Vorgemerkt.**
+- **heise, „EU-Blaupause: Europa soll 36 Gigawatt Rechenkapazität bis 2030 aufbauen"** (30.11.,
+  18:43): **berührt Post 27**, nicht gelesen, Zahl an der Kommissionsvorlage zu prüfen. **Vorgemerkt.**
+- **heise, Instagram- und Facebook-Änderungen nach drohender EU-Strafe** (30.11., 12:43, aus dem
+  zusammengefassten Feedteil, Überschrift nicht wörtlich gesichert): Jugendschutzstrang. **Vorgemerkt.**
+- **heise, KI und Kryptografie, Gerüchte um einen Durchbruch** (30.11., 11:13): Gerüchte sind nach dem
+  Markenversprechen kein Material.
+- **heise, Japan und Cyberangriffe „wohl wegen KI"** (30.11., 13:51): kein Deutschlandbezug, „wohl
+  wegen" ist keine Fundstelle.
+- **netzpolitik, Bezahlkarte für Geflüchtete** (30.11., 10:48): KI-Kern nicht erkennbar, nicht gelesen.
+- Ubuntu-KI-Launcher, AWS-Office-Apps für KI-Agenten, Amazon-Beschleuniger, Nvidia, Apple, Raspberry
+  Pi, Telnet, Banking-App- und Deutschlandticket-Störungen: ohne KI-Kern oder ohne Betroffenheit.
+
+### Routen-Notiz
+
+Pressemitteilungen der nordrhein-westfälischen Sozialgerichtsbarkeit liegen unter
+`lsg.nrw.de/behoerde/presse/Aktuelle-Pressemitteilungen-des-LSG/Pressemitteilung-vom-TT_MM_JJJJ/index.php`,
+die Übersicht eine Ebene höher unter `.../Aktuelle-Pressemitteilungen-des-LSG/index.php`. **Das
+Jahrespressegespräch findet im April statt**, dort stehen die Zahlen des Vorjahres.
+`sozialgerichtsbarkeit.nrw.de` antwortet nicht (Exit 000),
+`justiz.nrw/JM/presse/pressemitteilungen/index.php` ist 404. `edri.org/our-work/<slug>` ist ohne Umweg
+abrufbar.
+
+### Offen, nach Priorität
+
+1. heise-Beitrag zur Sycophancy lesen. **Zweiter Tag angesetzt.**
+2. Google-Meldung zum KI-Training lesen und die Primärquelle suchen.
+3. Offener Brief des Bündnisses im Volltext, mit den 100 Unterzeichnern.
+4. Erhebung hinter „Euroraum nutzt KI ähnlich häufig wie die USA".
+5. Generation des Hamburger Brillenberichts gegen die Asklepios-Mitteilung abgleichen.
+6. § 85a VwGO-E; Artikel 50 Absatz 2 und 4 KI-VO über die HTML-Form bei EUR-Lex; Beschlüsse der
+   Datenschutzkonferenz; eine AMPEL-Arbeit im Volltext.
+7. Unverändert offen: Haushaltsentwurf Baden-Württemberg, Mitteilung des NRW-Innenministeriums,
+   BVerfG-Urteil vom 16.02.2023, vzbv-Positionspapier Smart Glasses, Drucksache 536/26,
+   Positionsentwurf des Europaparlaments zum Cloud- und KI-Gesetz, Wortprotokoll der KIMVG-Anhörung,
+   EDPB-Leitlinien 03/2026, EDPB Opinion 28/2024, EDPS Opinion 36/2026 (HTTP 403), EuGH C-484/24,
+   EuGH-Urteil zur Europol-Befugnis, BGH-Beschluss 3 StR 350/26, Schufa-Urteile vom 21.10.,
+   LG-Frankfurt-Urteil, ETUI Working Paper 2026.05, deutsche Datenschutzbehörde zur Galerie-Funktion
+   der Facebook-App, Koalitionsvertrag Mecklenburg-Vorpommern, Apple-Warnung zu KI-Agenten,
+   Netflix-Synchronstreit, NRW-Behördenportal.
