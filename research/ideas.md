@@ -12383,3 +12383,125 @@ abrufbar.
    LG-Frankfurt-Urteil, ETUI Working Paper 2026.05, deutsche Datenschutzbehörde zur Galerie-Funktion
    der Facebook-App, Koalitionsvertrag Mecklenburg-Vorpommern, Apple-Warnung zu KI-Agenten,
    Netflix-Synchronstreit, NRW-Behördenportal.
+
+---
+
+## Recherchierte Einzelbefunde vom 02.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Prüftag.
+
+### Eigener Fehler: Artikel 50 KI-VO gilt seit dem 2. August 2026, nicht ab dem 2. Dezember
+
+**Fundstelle des Fehlers.** `research/briefing/2026-11-23.md`, Zeile 189, in einem
+Kommentarvorschlag: „Ab dem 2. Dezember gilt dafür Artikel 50 Absatz 1 der KI-Verordnung. Anbieter
+müssen Nutzer ..."
+
+**Primärquelle, heute im deutschen Volltext gelesen.** Verordnung (EU) 2024/1689, **Artikel 113**,
+über EUR-Lex HTML-Fassung (`legal-content/DE/TXT/HTML/?uri=CELEX:32024R1689`, 648.000 Zeichen).
+Wörtlich:
+
+> „Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der
+> Europäischen Union in Kraft. Sie gilt ab dem 2. August 2026. Jedoch: a) Die Kapitel I und II
+> gelten ab dem 2. Februar 2025; b) Kapitel III Abschnitt 4, Kapitel V, Kapitel VII und Kapitel XII
+> sowie Artikel 78 gelten ab dem 2. August 2025, mit Ausnahme des Artikels 101; c) Artikel 6
+> Absatz 1 und die entsprechenden Pflichten gemäß dieser Verordnung gelten ab dem 2. August 2027."
+
+**Ableitung.** Artikel 50 ist der erste Artikel von KAPITEL IV TRANSPARENZPFLICHTEN. Kapitel IV
+steht in keiner der drei Ausnahmen. Also Geltung seit dem **2. August 2026**. Für das falsche Datum
+gibt es in den Unterlagen keine Fundstelle; es ist frei entstanden.
+
+**Umfang.** Der Kommentar wurde nie abgeschickt. Veröffentlicht ist Post 4
+(`archive/post-004-ki-kennzeichnung/post.md`), und der nennt das richtige Datum: Blatt 02 „seit
+02.08.2026 EU-Kennzeichnungspflicht. AI Act, Artikel 50", Quellenblatt „EU AI Act Artikel 50,
+Geltung seit 02.08.2026; Digital Omnibus verschob nur Absatz 7". **Draußen steht nichts Falsches,
+deshalb kein Korrektur-Post.** Vorschlag vom 23.11. ist zurückgezogen.
+
+**Regel daraus.** Ein Geltungsdatum wird am Geltungsartikel geprüft, nicht an der Artikelnummer. Bei
+der KI-Verordnung: Artikel 113 aufschlagen und nachsehen, in welchem Kapitel die Vorschrift steht.
+
+### Artikel 50 Absatz 2 bis 7 KI-VO im Wortlaut (offener Punkt vom 29.11. geschlossen)
+
+**Route.** Die PDF-Form von EUR-Lex (`legal-content/DE/TXT/PDF/?uri=CELEX:32024R1689`) lieferte am
+29.11. dreimal HTTP 202 mit 0 Byte. **Die HTML-Form funktioniert.** Für künftige EUR-Lex-Abrufe
+deshalb HTML nehmen.
+
+- **Absatz 2** verpflichtet Anbieter von KI-Systemen, die synthetische Inhalte erzeugen, zur
+  maschinenlesbaren Markierung. Ausnahme wörtlich: „soweit die KI-Systeme eine unterstützende
+  Funktion für die Standardbearbeitung ausführen oder die vom Betreiber bereitgestellten
+  Eingabedaten oder deren Semantik nicht wesentlich verändern".
+- **Absatz 4** verpflichtet Betreiber zur Offenlegung bei Deepfakes und bei Text zu Angelegenheiten
+  von öffentlichem Interesse, mit Ausnahme für redaktionell kontrollierte Inhalte.
+- **Absatz 5** zum Zeitpunkt wörtlich: „spätestens zum Zeitpunkt der ersten Interaktion oder
+  Aussetzung in klarer und eindeutiger Weise".
+- **Absatz 7** gibt dem Büro für Künstliche Intelligenz Praxisleitfäden auf.
+
+**Postidee daraus.** Die Ausnahme in Absatz 2 hebt die Markierungspflicht genau dort auf, wo die
+meisten Leute KI benutzen: beim Überarbeiten eigener Texte. Noch kein eigener Kandidat, aber die
+belegbare Stelle dafür ist jetzt da.
+
+### Google, Einstellung zum KI-Training (Primärquelle gegen Überschrift)
+
+**Primärquelle.** Google-Blogbeitrag vom **30.11.2026**, im Original gelesen. Die Ankündigung
+besteht in der Sache aus drei Sätzen: „We're introducing a new setting that gives you more granular
+control over your data. With this update, you can keep your Search Services History on and opt out
+of having your future activity in Search services (including Google Search, Maps, and Shopping) used
+to train generative AI models. This new setting will be rolling out globally over the coming
+months."
+
+**Was daraus folgt.** Die Einstellung betrifft ausdrücklich nur „future activity". Ein Termin steht
+nicht da, nur „over the coming months". Eine Begründung fehlt. Google beschreibt den Schritt nicht
+als Rückzug. Die heise-Überschrift „nimmt Abstand von umstrittener Richtlinie" ist eine Deutung.
+Über bereits verwendete Daten sagt die Mitteilung nichts. **Daraus ist heute Kommentarvorschlag K2
+geworden.**
+
+### Kids Act, Kritik von Michael Veale (berichtet, Preprint ungelesen)
+
+**Quelle.** netzpolitik, „Forscher legt Finger in die Wunde: Vier unbequeme Fragen an den Kids Act",
+**01.12.2026, 12:16**, Sebastian Meineck. Referiert Michael Veale (UCL und Amsterdam) und ein
+36-seitiges Preprint. Zitate nach dem Bericht: „Die EU-Kommission sollte den Entwurf zurückziehen
+und einen praktikablen und realistischen Text vorlegen"; „Die konsequente Durchsetzung würde einen
+Großteil der Videospielgeschichte zu Elektroschrott machen". Urteil im Bericht: handwerklich
+schlecht gemacht.
+
+**Wichtig für unseren Kandidaten.** Der Artikel erwähnt die Chatbot-Ausnahme bei den Altersgrenzen
+**nicht**, Artikel 14 **nicht**, KI-Begleiter **nicht** und das Ratsdokument 15088/26 **nicht**.
+Unser Befund vom 26.11. ist damit additiv, der Kandidat ist nicht vorweggenommen. **Daraus ist
+Kommentarvorschlag K1 geworden.**
+
+**Offener Punkt, erster für morgen.** Das Preprint selbst: `https://osf.io/preprints/socarxiv/fwjpq_v3`.
+
+### Sycophancy: Metadaten korrigiert, Paper bestätigt
+
+**Korrektur einer eigenen Notiz.** Der heise-Beitrag „Sycophancy: Wenn die KI dir nach dem Mund
+redet" ist vom **27.11.2026, 09:00, von Matthias Warkus**, nicht vom 29.11. um 14:00, wie der
+Feed-Eintrag vermuten ließ. Hinter heise+, Volltext ungelesen. Er erwähnt weder die vzbv-Studie noch
+Minderjährige noch den Kids Act, nimmt unseren Chatbot-Kandidaten also nicht vorweg.
+
+**Paper geprüft.** arxiv `abs/2605.21778`: „What Counts as AI Sycophancy? A Taxonomy and Expert
+Survey of a Fragmented Construct", acht Autorinnen und Autoren (Ye, Ibrahim, Bo, Cheng, Mattsson,
+Vennemeyer und weitere), **20.05.2026**. 70 Veröffentlichungen gesichtet, 106 Fachleute befragt. Als
+Belegstelle brauchbar. Als eigener Post zu akademisch, weil der Fall den Zuschauer nicht unmittelbar
+betrifft.
+
+### ePA-Auswertung des vzbv (Lead, kein Kommentarziel)
+
+**Quelle.** heise, „ePA: Patienten staunen über manche Einträge", **01.12.2026, 21:38**, Stefan
+Krempl, heise+. Grundlage ist die vzbv-Auswertung „Aufruf Abrechnungsdaten": **373 Rückmeldungen
+zwischen 2. März und 29. Oktober, ausdrücklich nicht repräsentativ**. Berichtet werden
+Phantomeinträge und ICD-10-GM-Codes. Ulrich Kelber nach dem Bericht: „Es brennt bei der ePA."
+
+**Warum kein Kommentar.** KI kommt in der Geschichte nicht vor. Ein Kommentar von uns müsste den
+KI-Bezug erst herstellen, und das wäre der stille Themenwechsel, den die Kommentarregel verbietet
+(Fehler vom 14.08.2026).
+
+**Warum trotzdem notiert.** Datenqualität in Patientenakten ist der Gegenstrang zu Post 30 und zur
+AMPEL-Behauptung vom 28.11., KI könne fehlende Datenqualität ausgleichen. PDF für morgen:
+`https://www.vzbv.de/sites/default/files/2026-11/26-11_Auswertung_Aufruf_Abrechnungsdaten.pdf`
+
+### Nicht verfolgt mit Grund
+
+- **netzpolitik, „Geplante Obsoleszenz: Wenn dein Auto keine Updates mehr bekommt" (01.12.2026).**
+  Fahrzeugthema, Tabu. Gleiche Entscheidung wie am 19. und 20.11.
+- **Wildberger erwartet kräftigen Wachstumsschub durch KI (01.12.).** Prognose ohne eigene
+  Zahlenherkunft.
+- **Valve sagt das Steam Next Fest ab (01.12.).** Nichts Geprüftes beizutragen.
