@@ -12505,3 +12505,138 @@ AMPEL-Behauptung vom 28.11., KI könne fehlende Datenqualität ausgleichen. PDF 
 - **Wildberger erwartet kräftigen Wachstumsschub durch KI (01.12.).** Prognose ohne eigene
   Zahlenherkunft.
 - **Valve sagt das Steam Next Fest ab (01.12.).** Nichts Geprüftes beizutragen.
+
+---
+
+## Recherchierte Einzelbefunde vom 03.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### Verbot nicht einvernehmlicher sexualisierter KI-Darstellungen, in Kraft seit 02.12.2026
+
+**Primärquelle 1.** Zeitleiste der Europäischen Kommission zur Umsetzung der KI-Verordnung (AI Act
+Service Desk), heute gelesen. Eintrag zum 02.12.2026 wörtlich: „Prohibitions, for AI systems
+generating non-consensual sexual deepfakes and child sexual abuse material, start to apply."
+`https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act`
+
+**Primärquelle 2.** Pressemitteilung des Europäischen Parlaments vom 16.06.2026
+(20260611IPR45207), deutsche Fassung, vier Seiten, heute gelesen. **Abstimmung: 423 dafür, 57
+dagegen, 174 Enthaltungen.** Teil des siebten Omnibus-Pakets, von der Kommission am 19.11.2025
+vorgeschlagen. Wörtlich zum Verbot: „Das Gesetz verbietet KI-Systeme, die Material über sexuellen
+Kindesmissbrauch generieren oder Bilder, Videos und Tonaufnahmen erstellen, die intime Bereiche
+einer identifizierbaren Person oder sexuell eindeutige Handlungen ohne deren Einwilligung zeigen.
+Anbieter dürfen diese Systeme nicht auf dem EU-Markt in Verkehr bringen, es sei denn, sie sind mit
+angemessenen technischen Schutzvorkehrungen ausgestattet, um die Erstellung solchen Materials zu
+verhindern. Das Verbot gilt auch für Betreiber, die diese Systeme zu diesem Zweck nutzen.
+Unternehmen haben bis zum 2. Dezember 2026 Zeit, ihre Systeme anzupassen."
+
+**Weitere Fristen aus derselben Pressemitteilung, wörtlich:** Hochrisiko-Pflichten „ab dem
+2. Dezember 2027 für eigenständige Hochrisiko-KI-Systeme" und „ab dem 2. August 2028 für KI-Systeme,
+die als Sicherheitskomponenten eingebettet sind". Und: „Die Anwendung von Wasserzeichen zur
+Kennzeichnung von KI-generierten Inhalten wird bis zum 2. Dezember 2026 verschoben."
+**Achtung, diese Formulierung überzieht**, siehe den nächsten Abschnitt: Die Kommission beschreibt
+dasselbe als Übergangsfrist für Altsysteme, nicht als allgemeine Verschiebung.
+
+**Primärquelle 3, vollständig gelesen.** Agora Digitale Transformation, „The EU banned nudification
+sites. They're still up and running.", eine Seite, **2. Dezember 2026**, Benjamin Shultz (Agora) und
+Alexios Mantzarlis (Indicator Media). Gemessen am ersten Tag des Verbots.
+`https://agoradigital.de/wp-content/uploads/2026/12/ADT_Analyse_Still-up-and-running.pdf`
+
+Panelfähige Zitate, wörtlich geprüft:
+
+> „9 of 10 popular sites are still accessible"
+> „38M+ worldwide site visits in October 2026"
+> „1 in 6 site visits originate in the EU"
+> „We attempted to test the ten sites with a photorealistic AI-generated image. None rejected our
+> test photo, eight started undressing it without payment, and five showed us a nude result for
+> free."
+> „On day one, the ban appears to function as a recommendation, not a real prohibition."
+
+Infrastruktur, wörtlich: „Eight of ten sites let users sign in with their Google account", „All ten
+rely on Cloudflare for either content delivery or web routing", „At least five sites show Visa,
+Mastercard, Revolut, PayPal or Apple Pay at checkout", „At least two sites appear to run on
+Alibaba's Qwen models", „One site ran 291 ads on Meta."
+
+**Methodische Einschränkung, von den Autoren selbst genannt:** Getestet wurde mit einem
+fotorealistischen, KI-erzeugten Bild, nicht mit dem Foto einer echten Person. „Server-side checks
+could not be completed."
+
+**Zahlenreihe für Balken, lineare Skala, Basis zehn:** zehn von zehn Cloudflare, neun von zehn
+erreichbar, acht von zehn Google-Login, acht von zehn begannen ohne Bezahlung, fünf von zehn
+zeigten kostenlos ein Ergebnis.
+
+**Aufsicht in Deutschland:** Bundesnetzagentur, benannt durch das im Juni vom Bundestag beschlossene
+Gesetz zur Durchführung der KI-Verordnung (nach heise, **berichtet**). Österreich, Belgien und
+Kroatien haben nach heise noch keine Aufsicht benannt, **berichtet**. 81 Abgeordnete fordern
+Vertragsverletzungsverfahren, **berichtet**.
+
+**Tonlage für einen Post daraus, bindend:** Kein Humor, keine Produktbewertung, kein Ratschlag.
+Sexualisierte Gewalt. Selbstironie-Regel ausgesetzt. Bauform: Der Widerspruch, mit zwei
+Beleg-Panels.
+
+### Übergangsfrist für Artikel 50 Absatz 2, und was sie für Post 8 bedeutet
+
+**Primärquelle.** Dieselbe Zeitleiste der Kommission, zweiter Eintrag zum 02.12.2026, wörtlich:
+„Transitional deadline for certain providers of AI systems, including GPAI systems, generating
+synthetic content, that were already placed on the market before 02 Aug 2026, to comply with
+Article 50(2)." Zum 02.08.2026 sagt dieselbe Zeitleiste: „Transparency rules (Article 50) start to
+apply."
+
+**Und die FAQ der Kommission zum Digital Omnibus, wörtlich:** „The proposal also suggests a
+transition period of 6 months for providers who need to retroactively include technical solutions
+into their generative AI systems to make them detectable." Die Sechs-Monats-Angabe betrifft den
+Vorschlag von November 2025, das Ergebnis in der Zeitleiste ist der 2. Dezember 2026.
+
+**Folge für die Korrektur von gestern.** Sie bleibt richtig: Artikel 50 gilt seit dem 2. August
+2026. **Die Begründung war aber lückenhaft**, weil sie sich auf Artikel 113 der Ursprungsfassung
+stützte und die Änderung vom Juni 2026 nicht einbezog. Ab jetzt gehört zu einem Geltungsdatum
+beides: der Geltungsartikel und die Frage, ob er geändert wurde.
+
+**Folge für Post 8 „KI-Text hat jetzt ein Wasserzeichen", veröffentlicht am 14.08.2026.** Blatt 02
+sagt: „Seit 2. August verlangt der AI Act maschinenlesbare Kennzeichnung. Anthropic für Claude,
+Google für Gemini (SynthID)." Die Caption sagt dasselbe. **Beide genannten Systeme waren vor dem
+2. August 2026 auf dem Markt**, für sie lief die Frist zur Erfüllung von Absatz 2 also erst am
+2. Dezember 2026 ab. Der Post hat eine Frist zu früh angesetzt.
+
+**Was daran noch ungeprüft ist:** ob Claude und Gemini unter das „certain providers" der
+Übergangsvorschrift fallen. Das ist eine Schlussfolgerung, nicht am Normtext geprüft. **Deshalb
+heute kein Korrektur-Post**, zusätzlich zum Rückstau-Verbot. Ein Korrektur-Post auf Grundlage einer
+Zeitleiste und einer Pressemitteilung wäre der teuerste denkbare Fehler.
+
+**Dritter Punkt, der dadurch wackelt:** Im Quellenblatt von Post 4 steht „Digital Omnibus verschob
+nur Absatz 7". Die Zeitleiste nennt eine Übergangsfrist für Absatz 2 und keine Verschiebung von
+Absatz 7. Die Zeile ist **ungeprüft und zweifelhaft**. Post 4 ist archiviert und wird nicht
+angefasst.
+
+### EUR-Lex heute ausgefallen
+
+Sechs Versuche, alle mit **HTTP 202 und 0 Byte**: dreimal die konsolidierte Fassung
+`legal-content/DE/TXT/HTML/?uri=CELEX:02024R1689-20260727`, einmal die TXT-Form derselben Fassung,
+zweimal die Ursprungsfassung `CELEX:32024R1689` über **genau die Adresse, die am 02.12. noch
+648.000 Zeichen geliefert hat**. Das ist kein Routenproblem, sondern ein Ausfall auf deren Seite.
+**Alternative für morgen:** angenommener Text beim Parlament, Plenum vom 16.06.2026, Verfahren
+2025/0360(COD), Verfahrensakte über `oeil.europarl.europa.eu`.
+
+### Eckpunkte zur BDSG-Reform (Kontext, Primärquelle nicht gelesen)
+
+**Quelle.** heise, „Bundesregierung konkretisiert Datenschutz-Reformpläne", 02.12.2026, 12:12.
+Das Kabinett hat Eckpunkte beschlossen: Aufsicht über die Privatwirtschaft bis Ende 2027 beim BfDI,
+Geschäftsstelle für die Datenschutzkonferenz, Leitung künftig durch Präsident und Vizepräsident
+(vom Bundestag beziehungsweise Bundesrat gewählt), Zuständigkeit auch für Datennutzung. Wörtlich aus
+dem Eckpunktepapier nach dem Bericht: Außenstellen „nach dem Vorbild des Bundesamtes für Migration
+und Flüchtlinge oder der Bundesbank". Das Vorhaben steht unter Finanzierungsvorbehalt.
+
+**KI kommt darin nicht vor.** Notiert als Kontext für den Kandidaten zu § 37a BDSG, nicht als Fall.
+Das Eckpunktepapier selbst ist nicht gelesen und steht auf der Liste.
+
+### Nicht verfolgt mit Grund
+
+- **Mercedes-Benz und Metas KI-Brillen (heise 02.12., 09:13).** Fahrzeugthema, Tabu, obwohl es an
+  die Brillen-Kette grenzt.
+- **ChatGPT-Agenten in Deutschland (15:57) und Metas KI-Anhänger Muse Charm (10:58).**
+  Produktstarts; der Anhänger ist in Deutschland nicht erhältlich.
+- **Digital Fairness Act, Fünf-Gründe-Stück bei netzpolitik (14:10).** Meinungsform, Vorschlag selbst
+  ungelesen.
+- **Data Workers United (netzpolitik 08:10).** Keine geprüfte Zahl, betrifft Leser in Deutschland
+  nicht unmittelbar.
+- **CSA-Verordnung, Leak vor dem Trilog.** Ein Leak ist für uns nicht prüfbar, KI-Anteil unbelegt.
