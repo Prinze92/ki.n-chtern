@@ -12640,3 +12640,168 @@ Das Eckpunktepapier selbst ist nicht gelesen und steht auf der Liste.
 - **Data Workers United (netzpolitik 08:10).** Keine geprüfte Zahl, betrifft Leser in Deutschland
   nicht unmittelbar.
 - **CSA-Verordnung, Leak vor dem Trilog.** Ein Leak ist für uns nicht prüfbar, KI-Anteil unbelegt.
+
+---
+
+## Recherchierte Einzelbefunde vom 04.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. EUR-Lex antwortet wieder.
+
+### Der Änderungsrechtsakt der KI-Verordnung: Verordnung (EU) 2026/1744
+
+**Primärquelle.** Konsolidierte Fassung `CELEX:02024R1689-20260727` (903 Kilobyte) und das Amtsblatt
+selbst, `CELEX:32026R1744`. Beide heute im ersten Versuch geliefert, nach sechs Fehlversuchen am
+03.12.
+
+> VERORDNUNG (EU) 2026/1744 DES EUROPÄISCHEN PARLAMENTS UND DES RATES vom 8. Juli 2026, ABl. L 1744
+> vom 24.7.2026, S. 1
+
+Amtlicher Titel: „Verordnung zur Änderung der Verordnungen (EU) 2024/1689, (EU) 2018/1139 und
+(EU) 2023/1230 im Hinblick auf die Vereinfachung der Umsetzung harmonisierter Vorschriften für
+künstliche Intelligenz (Digital-Omnibus-Verordnung zur KI)". Berichtigung im ABl. L 90810 vom
+29.9.2026. **Die Nummer stand schon in unseren Unterlagen**, in der Fußnote zu Post 1 in
+`posts/POSTS.md`.
+
+**Artikel 113 in der geänderten Fassung, wörtlich:** „a) Die Kapitel I und II gelten ab dem
+2. Februar 2025, mit Ausnahme von Artikel 5 Absatz 1 Unterabsatz 1 Buchstaben ba und bb und
+Artikel 5 Absätze 1a und 1b, die ab dem 2. Dezember 2026 gelten" und „c) Kapitel III Abschnitte 1, 2
+und 3, mit Ausnahme von Artikel 6 Absatz 5, gelten ab dem: i) 2. Dezember 2027 in Bezug auf
+KI-Systeme, die gemäß Artikel 6 Absatz 2 und Anhang III als hochriskant eingestuft sind, und
+ii) 2. August 2028 in Bezug auf KI-Systeme, die gemäß Artikel 6 Absatz 1 und Anhang I als
+hochriskant eingestuft sind" sowie „d) Die Artikel 102 bis 110 gelten ab dem 27. Juli 2026."
+**Kapitel IV, in dem Artikel 50 steht, kommt in keiner Ausnahme vor.**
+
+**Artikel 111 Absatz 4, neu angefügt, wörtlich aus dem Amtsblatt:** „Anbieter von KI-Systemen,
+einschließlich KI-Systemen mit allgemeinem Verwendungszweck, die synthetische Audio-, Bild-, Video-
+oder Textinhalte erzeugen, die vor dem 2. August 2026 in Verkehr gebracht wurden, treffen die
+erforderlichen Maßnahmen, um Artikel 50 Absatz 2 bis zum 2. Dezember 2026 nachzukommen."
+**Von „certain providers", wie die Zeitleiste der Kommission formuliert, steht im Normtext nichts.**
+Die Vorschrift erfasst alle Anbieter solcher Systeme, die vor dem 2. August 2026 in Verkehr gebracht
+wurden.
+
+**Artikel 50:** Im konsolidierten Text trägt nur **Absatz 7** die Änderungsmarkierung, die Absätze 1
+bis 6 sind unverändert. **Damit ist mein Zweifel vom 03.12. ausgeräumt:** Die Zeile im Quellenblatt
+von Post 4, „Digital Omnibus verschob nur Absatz 7", ist in der Sache richtig. Falsch ist allein das
+Verb: Absatz 7 wurde geändert, nicht verschoben. Verschoben wurde über Artikel 111.
+
+**Folge für Post 8 „KI-Text hat jetzt ein Wasserzeichen" (veröffentlicht 14.08.2026), jetzt am
+Amtsblatt belegt.** Der Satz auf Blatt 02 ist als Satz über das Gesetz richtig, Artikel 50 Absatz 2
+gilt seit dem 2. August 2026. **Falsch ist die Verbindung mit den beiden genannten Anbietern:** Für
+Claude und Gemini, vor dem 2. August 2026 in Verkehr, lief die Frist nach Artikel 111 Absatz 4 bis
+zum 2. Dezember 2026. Der Korrektur-Post ist damit vollständig belegt und wartet nur auf den
+Rückstau.
+
+### Artikel 5 Absatz 1 Buchstabe ba im Wortlaut (Nudifier-Verbot)
+
+**Aus dem Amtsblatt, Verordnung (EU) 2026/1744:**
+
+> „das Inverkehrbringen, die Inbetriebnahme oder die Verwendung eines KI-Systems, das realistische
+> Bild-, Video-, Ton- oder ähnliche Inhalte erzeugt oder manipuliert, in denen intime Körperteile
+> einer bestimmbaren natürlichen Person dargestellt werden oder eine an eindeutig sexuellen
+> Handlungen beteiligte bestimmbare Person dargestellt wird, ohne dass die betreffende Person eine
+> aus freien Stücken erfolgende, spezifische, aufgeklärte, eindeutige und ausdrückliche Zustimmung zu
+> dieser Erzeugung oder Manipulation erteilt hat"
+
+Buchstabe bb erfasst „Material oder Darbietungen im Sinne von Artikel 2 Buchstaben c und e der
+Richtlinie 2011/93/EU".
+
+**Genauigkeitsbefund:** netzpolitik gibt das als „intime Bereiche einer identifizierbaren Person" und
+„freiwillige, spezifische, informierte, eindeutige und ausdrückliche Einwilligung" wieder, die
+EP-Pressemitteilung noch kürzer. **Beides sind Wiedergaben, keine Zitate.** Ins Panel gehört der
+Normtext.
+
+**Grenzen des Verbots, Artikel 5 Absatz 1a:** Das Inverkehrbringen ist nur verboten, wenn die
+Erzeugung „die Zweckbestimmung des KI-Systems" ist oder ein „nach vernünftigem Ermessen absehbares
+und reproduzierbares Ergebnis … ohne dass erhebliche technische Änderungen erforderlich sind" und das
+System keine „zumutbaren und angemessenen technischen Sicherheitsmaßnahmen" hat. Die Verwendung ist
+nur verboten, „wenn der Betreiber das System zum Zwecke der Erzeugung oder der Manipulation solchen
+Materials … verwendet". Absatz 1b nimmt Manipulationen aus, die „die Sichtbarkeit der dargestellten
+intimen Körperteile weder erhöht noch die Art der dargestellten eindeutig sexuellen Handlungen
+verändert".
+
+**Erwägungsgründe, ebenfalls gelesen:** ausgenommen sind „Karikaturen oder physisch unmögliche
+Darstellungen des Körpers einer Person", „realistische teilweise Nacktdarstellungen, bei denen
+intime Körperteile nicht sichtbar sind", sowie Anwendungen „bei denen intime Körperteile nicht
+gezeigt werden" mit Einwilligung, „beispielsweise Anprobe-Anwendungen und medizinische Anwendungen
+wie medizinische anatomische Simulationen und Mammographien".
+
+### Bayern: vollautomatischer Verwaltungsakt ohne die Schranke des Bundes
+
+**Primärquelle 1, heute gelesen.** Gesetzentwurf der Staatsregierung, Fünftes Modernisierungsgesetz
+Bayern, Drucksache 19/12911 vom 15.07.2026, 77.000 Zeichen.
+`https://www.bayern.de/wp-content/uploads/2026/05/260526-Gesetzentwurf-5.-ModG.pdf`
+
+> „Dem Art. 10 wird folgender Satz 3 angefügt: 3Die Durchführung von Verwaltungsverfahren mittels
+> vollständig automatischer Einrichtungen und der Einsatz von Künstlicher Intelligenz sind
+> vorbehaltlich anderer Vorgaben zulässig."
+>
+> „Dem Art. 35 wird folgender Satz 3 angefügt: 3Ein Verwaltungsakt kann vollständig durch
+> automatische Einrichtungen erlassen werden."
+
+**Primärquelle 2, heute am Gesetzestext geprüft.** § 35a VwVfG des Bundes
+(`gesetze-im-internet.de/vwvfg/__35a.html`): „Ein Verwaltungsakt kann vollständig durch automatische
+Einrichtungen erlassen werden, sofern dies durch Rechtsvorschrift zugelassen ist und weder ein
+Ermessen noch ein Beurteilungsspielraum besteht." **Dem bayerischen Satz fehlt der ganze
+Bedingungsteil.**
+
+**Primärquelle 3, heute gelesen.** Änderungsantrag der SPD-Fraktion, Drucksache 19/14369 vom
+04.11.2026, zwei Seiten, Titel „KI in der Verwaltung: unterstützen statt entscheiden – Menschliche
+Entscheidung bei Ermessensentscheidungen sichern!". Vorgeschlagener Satz 4 wörtlich: „Soweit bei
+einer Entscheidung Ermessen auszuüben oder ein Beurteilungsspielraum auszufüllen ist, darf
+Künstliche Intelligenz nur unterstützend eingesetzt werden; die Ausübung des Ermessens oder die
+Ausfüllung des Beurteilungsspielraums müssen durch eine natürliche Person erfolgen." Ein zweiter
+Änderungsantrag der Grünen liegt als Drucksache 19/14058 vom 21.10.2026 vor.
+
+**Nach heise (berichtet):** Landtag hat am 03.12.2026 beschlossen, Grüne und SPD dagegen, AfD
+Enthaltung, CSU und Freie Wähler dafür. Staatskanzleichef Florian Herrmann nennt als Beispiele die
+Gefährdung der öffentlichen Sicherheit und die Kindeswohlgefährdung.
+
+**Ungenauigkeit in der Berichterstattung.** heise schreibt „Einschränkend wird im Gesetz
+festgehalten" und zitiert zwei Sätze über regelmäßige Überprüfung und Kontrollmaßnahmen. **Diese
+Sätze stehen nicht in den neuen Vorschriften**, sondern in der Begründung des Entwurfs, mit Verweis
+auf Art. 5 Abs. 2 des Bayerischen Digitalgesetzes, also geltendes Recht. Gleicher Fehlertyp wie am
+26.11.: Normtext gegen Begründung.
+
+**Offene Lücke:** Der Wortlaut in der **beschlossenen** Fassung ist nicht geprüft. Ohne ihn kein
+Post. Weg: Verkündungsplattform oder Vorgangsmappe zu 19/12911, später `gesetze-bayern.de`.
+
+### KI-Spielzeug: das Datum 2028 hat eine Fundstelle
+
+**Quelle.** heise, „Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment", 03.12.2026, 17:04.
+Amazon hat nach Kritik von Fairplay und US PIRG mehrere Produkte entfernt; Rachel Franz (Fairplay)
+nach dem Bericht: „Wir freuen uns, dass Amazon erkannt hat, dass KI-Spielzeug für Kinder gefährlich
+ist." Elena Frense (Kinderschutzbund) nach dem Bericht: „Die Regeln für Künstliche Intelligenz in der
+KI-Verordnung sind aber, was Kinder als Nutzende betrifft, völlig unzureichend." In Deutschland sind
+nach einer Stichprobe von heise weiter fragwürdige Angebote verfügbar.
+
+**Was wir selbst belegen können:** Spielzeug fällt über die Richtlinie 2009/48/EG (Anhang I
+Abschnitt A Nummer 2 der KI-Verordnung) unter Anhang I. Für diese Systeme gelten die
+Hochrisiko-Pflichten nach Artikel 113 Absatz 3 Buchstabe c Ziffer ii erst ab dem **2. August 2028**;
+in der Ursprungsfassung war es der 2. August 2027.
+
+**Offen:** die Untersuchung von US PIRG im Original. Plüschpanda, Streichholz-Tipps und
+Zehn-Punkte-Liste sind bisher nur **berichtet**.
+
+### Greenpeace-Check der Rechenzentren (berührt Post 27 im Rückstau)
+
+**Quelle.** heise, „KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
+03.12.2026, 18:36. Studie „Rechenzentren im Greenpeace-Check", 19 Seiten: von 33 Großprojekten zwei
+„vertretbar", neun mit „erheblichen Defiziten", 22 „mangelhaft" oder „untragbar". Am besten bewertet
+werden **Lübbenau und Nauen** (geschlossene Kühlkreisläufe, zusätzlicher Ökostrom). Greenpeace
+wörtlich nach dem Bericht: „Wer bauen will, muss vorher Kapazität, Effizienzkennzahlen, Strombedarf
+und Wasserverbrauch offenlegen." Die eco Allianz rügt „erhebliche methodische Mängel der
+Untersuchung", AWS nennt den Bericht „unzutreffend".
+
+**Warum das dringend ist:** Post 27 (`rechenzentren-karte`) liegt gerendert im Rückstau, und
+Lübbenau ist das Thema des veröffentlichten Posts 13. **Post 27 vor dem Posten gegen diese Studie
+lesen.** Studie noch nicht geholt.
+
+### Nicht verfolgt mit Grund
+
+- **Datenschutz-Kritik der Landesbeauftragten (heise 10:47) und netzpolitik zur Entmachtung der
+  Länder (15:03).** Folge der Eckpunkte vom 02.12., KI kommt nicht vor. Kontext für § 37a BDSG.
+- **KI-Songflut bei Spotify (heise 09:02).** Zahlen liegen bei den Plattformen, keine Primärquelle.
+- **BMW und Mini mit Apple Music, Volvo-Fahrbericht.** Fahrzeugthemen, Tabu.
+- **Gemini 4 Live, AWS-Agentenwerkzeuge.** Produktnews.
+- **netzpolitik zu Berlins Sicherheitspolitik und zur Verwaltungsdigitalisierung (03.12.).** Kein
+  belegter KI-Anteil für unseren Zuschnitt.
