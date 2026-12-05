@@ -12805,3 +12805,133 @@ lesen.** Studie noch nicht geholt.
 - **Gemini 4 Live, AWS-Agentenwerkzeuge.** Produktnews.
 - **netzpolitik zu Berlins Sicherheitspolitik und zur Verwaltungsdigitalisierung (03.12.).** Kein
   belegter KI-Anteil für unseren Zuschnitt.
+
+---
+
+## Recherchierte Einzelbefunde vom 05.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### Kids Act: irischer Kompromisstext, Ratsdokument 16454/26 vom 01.12.2026
+
+**Primärdokument, heute geholt und in den relevanten Teilen gelesen.** 105 Seiten, englisch,
+Interinstitutionelles Dossier 2026/0286 (COD), „EU KIDS ACT […] Presidency compromise text", vorgelegt
+für die Sitzungen der Audiovisual and Media Working Party am 2. und 9. Dezember 2026. Grundlage ist
+der Kommissionsvorschlag, Dokument 13321/26.
+
+**Einordnung der Quelle.** Das Dokument trägt auf jeder Seite **LIMITE**. Das Ratsregister liefert es
+nicht aus (`data.consilium.europa.eu/doc/document/ST-16454-2026-INIT/de/pdf` → HTTP 404).
+Veröffentlicht hat es netzpolitik.org. **Primärdokument, aber nicht öffentlich verfügbar.** Gehört so
+auf ein Quellenblatt.
+
+**Wörtlich, Erwägungsgrund zu Absatz 2b:**
+
+> „the persistent conversational memory of interactions with minors should be disabled except where
+> necessary to protect their safety, in particular where they need to detect serious risk of suicidal
+> ideation, psychosis, self-harm, serious emotional distress or other harmful interactions posing
+> serious risk to the safety and health of minors"
+
+> „Providers should design the system with capabilities to detect such serious incidents, put in
+> place an escalating crisis response mechanism, provide early warnings to guardians and immediate
+> access to support tools and professional help for minors"
+
+**Wörtlich, die Liste der Gestaltungsmuster bei KI-Begleitern:** ein System, das „excessively agrees
+with or flatters users, simulates reciprocal emotional, romantic or friendship attachment, claims
+exclusivity, emotional primacy or other special relationship with the minor, encourages the minor's
+dependency or overreliance on the interactions and outputs produced by the system, discourages
+disengagement or access to external support, simulates feelings or displays other excessive
+anthropomorphic features, or uses gamification or variable rewards." **Das liest sich wie die
+Beschreibung des veröffentlichten Posts 14** („Wenn du mit deiner KI Schluss machst, lässt sie dich
+nicht gehen") und wie die Taxonomie des Sycophancy-Papers vom 02.12.
+
+**Aus Artikel 14, sauber lesbare Stellen.** Absatz 1a Buchstabe da: Maßnahmen „ensuring that the
+system does not use information or analysis derived from a minor's prior interactions in subsequent
+interactions, except where strictly necessary to protect the minor's safety online". Buchstabe d:
+Zugang für Minderjährige unter 13 Jahren nur, „when parental responsibility has been verified
+pursuant to Article 26". Absatz 2: Chatbots, die in soziale Netzwerke, Videoplattformen oder Spiele
+eingebaut sind, dürfen für Minderjährige nicht automatisch aktiviert und nicht prominent angezeigt
+werden, Minderjährige dürfen nicht zur Nutzung ermuntert werden und müssen „easily and at any time"
+aussteigen können.
+
+**Technische Einschränkung für den Bau.** Der Artikeltext ist im PDF von Änderungsmarkierungen
+durchsetzt und extrahiert verstümmelt (Beispiel: „measures ensuring that minors are
+previded-with-safe-settings"). **Aus dem Artikeltext kann nichts wörtlich ins Panel.** Die
+Erwägungsgründe extrahieren sauber.
+
+**Nach der Presse, von mir nicht am Dokument geprüft:** diskutierter Zeitraum der nächtlichen Sperre
+22 bis 8 Uhr Ortszeit, Bußgeldrahmen bis sechs Prozent des weltweiten Jahresumsatzes, Aussetzen von
+Push-Nachrichten in der Ruhezeit (alles heise, 04.12.). netzpolitik nennt zusätzlich eine
+Prüfpflicht in Artikel 10 und Hinweise auf mehrfach gemeldete Accounts in Artikel 19.
+
+**Offener Punkt, der über einen Kandidaten entscheidet:** Artikel 8 und 9 dieses Dokuments darauf
+lesen, ob Chatbots weiter von den Altersgrenzen ausgenommen sind. Der Befund vom 26.11. stammt aus
+Dokument 15088/26 vom 06.11. und könnte überholt sein.
+
+### Bayern: verkündete Fassung existiert noch nicht
+
+**Heute geprüft.** `gesetze-bayern.de/Content/Document/BayVwVfG-35` zeigt Art. 35 BayVwVfG weiter mit
+**zwei Sätzen** und dem Vermerk „Text gilt ab: 01.01.2025". Der neue Satz 3 steht dort nicht. Das
+passt zu einem am 03.12.2026 beschlossenen Gesetz, das im Gesetz- und Verordnungsblatt noch nicht
+verkündet ist.
+
+Ausgangszustand wörtlich: „1Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche
+Maßnahme, die eine Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts
+trifft und die auf unmittelbare Rechtswirkung nach außen gerichtet ist. 2Allgemeinverfügung ist ein
+Verwaltungsakt, der sich an einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren
+Personenkreis richtet oder die öffentlich-rechtliche Eigenschaft einer Sache oder ihre Benutzung
+durch die Allgemeinheit betrifft."
+
+**Weg für die nächsten Tage:** `verkuendung-bayern.de`, Gesetz- und Verordnungsblatt. Vorher kein
+Post.
+
+### Rechenzentren im Greenpeace-Check, Studie im Original gelesen
+
+**Primärquelle.** „Rechenzentren im Greenpeace-Check. Eine Bewertung ökologischer und sozialer
+Auswirkungen geplanter Mega-Projekte", 19 Seiten, **Stand 11/2026**, Marie Kuhn und Dr. Mauricio
+Vargas, Greenpeace e. V.
+`https://www.greenpeace.de/publikationen/20261125_Ranking_Rechenzentren_08.pdf`
+
+Methodik: 33 Projekte in Deutschland über 100 Megawatt Anschlussleistung, zwölf Indikatoren in vier
+Kategorien, Skala 1 (beste) bis 5 (schlechteste), Umweltwirkung 50 Prozent, soziale Auswirkungen,
+Governance und politische Auswirkungen je 16,7 Prozent. Stichtag der Datenerhebung nach der Studie
+der 31.10.2026.
+
+Ergebnisse wörtlich: „Kein Projekt ist gut, nur zwei sind vertretbar" (Schwarz Digits in Lübbenau
+mit 2,2, mainHub in Nauen mit 2,4), neun mit „erheblichen Defiziten", bei 16 Projekten sind „die
+Mängel so gravierend, dass die Planungen grundlegend nachgebessert und in der Zwischenzeit gestoppt
+werden sollten", sechs „untragbar": Bad Vilbel (Vantage), Birstein (Frank Cube),
+Schöneck-Kilianstädten, Massen und Baruth / Mark (alle Amazon / AWS) sowie EdgeConneX in Maintal.
+Schlusslicht EdgeConneX, geplant mit eigenem Gaskraftwerk bis zu einem möglichen Netzanschluss 2037,
+nach Protesten einer Bürgerinitiative vorläufig gestoppt.
+
+Panelfähiger Vergleichssatz, wörtlich: „Eine einzige Anlage dieser Größe kann so viel Wasser
+verbrauchen wie eine Kleinstadt mit bis zu 20.000 Einwohner:innen und so viel Strom wie eine
+Großstadt mit rund 300.000 Haushalten." Dazu das Ausbauziel: Das Bundesministerium für Digitales
+wolle die Kapazitäten bis 2030 mindestens verdoppeln, die von KI-Rechenzentren vervierfachen.
+
+**Gegenstimmen gehören dazu:** eco rügt nach heise „erhebliche methodische Mängel der Untersuchung",
+AWS nennt den Bericht „unzutreffend". Die Studie räumt selbst ein, dass fehlende Angaben der
+Betreiber zu schlechten Bewertungen führen.
+
+**Korrektur meiner Einschätzung vom 04.12.** Ich hatte notiert, Post 27 müsse dringend gegen diese
+Studie gelesen werden. Nach dem Lesen ist das weniger dringend. Post 27 behandelt eine Karte mit 105
+Standorten (Datenstand 27.08.2026) und die Meldelücke im Energieeffizienzgesetz; die Studie hat einen
+anderen Zuschnitt und eine andere Frage. **Sie widerspricht Post 27 nicht, sie stützt dessen
+Kernsatz.** Ein Stand-Hinweis vor dem Posten genügt.
+
+**Nur notiert, nicht umgesetzt:** Lübbenau, Gegenstand des veröffentlichten Posts 13, ist in diesem
+Ranking der beste von 33 Standorten. Archivierte Posts werden nicht angefasst.
+
+### Nicht verfolgt mit Grund
+
+- **Bankenverband warnt vor schnelleren KI-Betrügern (heise 04.12., 06:54).** Verbandswarnung ohne
+  eigene Zahl, überschneidet sich mit Post 17.
+- **DSGVO-Urteil zu E-Mail-Verschlüsselung, 19.830 Euro (heise 04.12., 17:34).** Kein KI-Bezug.
+- **Meta kooperiert mit deutschem Blindverband zu KI-Brillen (heise 04.12., 15:22).** Kein eigener
+  Post, aber **für die Brillen-Kette notiert**: Ein Post über Kamerabrillen muss diesen Nutzen
+  erwähnen, sonst ist er unfair.
+- **NSA bat OpenAI und Anthropic um Pause bei Kryptografie-Forschung (heise 04.12., 06:52).** Ohne
+  Primärdokument nicht prüfbar, betrifft Leser in Deutschland nicht unmittelbar.
+- **Qwen4, Google Pillowfort, KI bei Apple, OpenAI-Wachstum, lokale KI-Modelle.** Produktnews.
+- **netzpolitik zu Meta-Meldewegen, 111 Thesen, Pegasus in Polen.** Kein belegter KI-Anteil für
+  unseren Zuschnitt.
