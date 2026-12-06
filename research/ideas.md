@@ -12935,3 +12935,115 @@ Ranking der beste von 33 Standorten. Archivierte Posts werden nicht angefasst.
 - **Qwen4, Google Pillowfort, KI bei Apple, OpenAI-Wachstum, lokale KI-Modelle.** Produktnews.
 - **netzpolitik zu Meta-Meldewegen, 111 Thesen, Pegasus in Polen.** Kein belegter KI-Anteil für
   unseren Zuschnitt.
+
+---
+
+## Recherchierte Einzelbefunde vom 06.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Samstag, dünne Nachrichtenlage, Tag für offene Punkte.
+
+### Kids Act, Artikel 6: Die Altersgrenze von 15 erfasst Chatbots nicht
+
+**Offener Punkt vom 05.12. geschlossen.** Geprüft am Ratsdokument 16454/26, Artikel 6 „Delayed
+creation and use of accounts", im Kapitel „DELAYED CREATION AND USE OF ACCOUNTS FOR MINORS ON ONLINE
+SOCIAL NETWORKING SERVICES AND VIDEO-SHARING PLATFORM SERVICES". Absatz 1 wörtlich:
+
+> „Providers of online social networking services and of video-sharing platform services shall not
+> allow a natural person below the age of 15 years to create an account with that service or to
+> access that service by means of an account […] where the service poses a risk to the privacy,
+> safety or security of a minor below that age."
+
+**Adressaten sind soziale Netzwerke und Videoplattformen.** Chatbots und KI-Begleiter stehen in
+Artikel 14 und kommen in Artikel 6 nicht vor. **Der Befund vom 26.11. aus Dokument 15088/26 gilt also
+auch für die Fassung vom 01.12.2026.** Für Chatbots gilt die eigene Schwelle aus Artikel 14 Absatz 1a
+Buchstabe d, Nachweis der elterlichen Sorge unterhalb von 13 Jahren.
+
+**Zwei Stellen aus Artikel 6, die in keinem Bericht auftauchen.** Absatz 2 erlaubt
+Erziehungsberechtigten beschränkte Konten für 13- bis unter 15-Jährige und verlangt eine
+Tagesobergrenze, die „shall not exceed one hour per day". Absatz 4 verlangt, binnen sechs Monaten
+nach Anwendungsbeginn das Alter der Inhaber bestehender Konten festzustellen und die Konten der
+Unter-15-Jährigen abzuschalten, und zwar auch
+
+> „or in relation to whom the age cannot be established"
+
+**Das ist die härteste Folge für Erwachsene**, weil sie am Nichtfeststellenkönnen hängt und nicht am
+Alter. Absatz 3 verlangt für ein beschränktes Konto, dass der Anbieter prüft, ob die einrichtende
+Person Inhaber der elterlichen Sorge ist (Artikel 26) und dass der Nutzer 13 Jahre alt ist
+(Artikel 28 Absatz 1). Absatz 5 stellt klar, dass die Altersgrenzen des Artikels 8 DSGVO parallel
+gelten.
+
+### Dumfries House Principles, Mitteilung gelesen, Prinzipientext nicht erreichbar
+
+**Primärquelle.** Ditchley Foundation, Mitteilung vom **04.12.2026**, Buckingham Palace, heute im
+Original gelesen.
+`https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai`
+
+Zehn Leitlinien, hervorgegangen aus einem Treffen am 17.09.2026 auf Dumfries House auf Einladung von
+König Charles III., erarbeitet in „further confidential discussions facilitated by The Ditchley
+Foundation since September". Nach der Mitteilung beteiligt: Google DeepMind, Nvidia, OpenAI,
+Anthropic, Microsoft, Amazon und weitere, dazu Regierung, Wissenschaft, Zivilgesellschaft und
+Philanthropie.
+
+Der entscheidende Satz, wörtlich: **„The aim of these Principles is not to prescribe a regulatory
+system."** Dazu George Osborne, Managing Director und Head of OpenAI for Countries, wörtlich: „those
+of us building this technology have a responsibility to ensure that safety sets the pace of progress
+and that people are always in control." Und James Arroyo OBE, Direktor der Stiftung: „This is the
+beginning not the end of the AI story".
+
+**Offene Lücke.** Der Text der zehn Prinzipien liegt nicht vor. Die Mitteilung verlinkt ihn über
+einen Salesforce-Verteilerlink (`theditchleyfoundation.my.salesforce.com/sfc/p/...`), der JavaScript
+verlangt. Das Nachbilden des Formular-Absendens per `curl` (POST auf `/sfc/p/` mit
+`compositePageName`) lieferte 54 Kilobyte HTML **ohne** das Dokument und ohne jede Erwähnung von
+„Dumfries". **Ohne den Wortlaut kein Post.**
+
+**Wichtig für die Bewertung der Berichterstattung.** heise schreibt, Einzelne müssten „bei
+folgenreichen Entscheidungen im öffentlichen oder kommerziellen Bereich stets das Recht haben, einen
+Menschen als Berufungsinstanz anzurufen". **Dieser Satz steht nicht in der Mitteilung**, sondern
+offenbar im Dokument. Für uns ist er damit **berichtet**, nicht belastbar.
+
+**Postidee, Säule Hype-Check, Bauform Der Widerspruch:** freiwillige Zusage einer menschlichen
+Berufungsinstanz gegen die verbindliche Lage. Artikel 22 DSGVO gibt dieses Recht bei ausschließlich
+automatisierten Entscheidungen bereits, und die Hochrisiko-Pflichten der KI-Verordnung sind durch die
+Verordnung (EU) 2026/1744 auf den 02.12.2027 und den 02.08.2028 verschoben worden, beides am
+04.12. am Normtext geprüft.
+
+### Bayern: Verkündung steht noch aus, mit Datum belegt
+
+**Heute geprüft** auf der Verkündungsplattform Bayern, Aktuelle Veröffentlichungen im GVBl. Die
+jüngste Ausgabe trägt das Verkündungsdatum **30.11.2026** (Fundstellen 2026 S. 706 bis S. 720),
+danach ist nichts erschienen. Das am 03.12.2026 beschlossene Fünfte Modernisierungsgesetz ist also
+noch nicht verkündet. **Nächster Schritt: auf die nächste Ausgabe warten.**
+
+Nebenbefund, zur Abgrenzung notiert: Unter 2026 S. 638, verkündet am 16.11.2026, steht ein „Gesetz
+zur Änderung des Gesetzes über den Bayerischen Verfassungsgerichtshof und weiterer
+Rechtsvorschriften", ausgefertigt am 09.11.2026. Das ist **nicht** das Fünfte
+Modernisierungsgesetz, auch wenn dieses den VfGHG ebenfalls ändert.
+
+### Innenministerkonferenz, 226. Sitzung (Kontext, Primärquelle nicht geholt)
+
+**Quelle.** heise, „Innenminister beschließen Drohnenabwehrstrategie und fordern Tech-Souveränität",
+05.12.2026, 16:30. Die IMK hat am 04.12.2026 in Hamburg einen Entwurf für eine gemeinsame
+Drohnenabwehrstrategie verabschiedet. Gegenüber Brüssel fordert sie europäische Unabhängigkeit bei
+Schlüsseltechnologien und nennt dabei ausdrücklich **eigene KI-Infrastrukturen**, Satellitentechnik
+sowie Entwicklung und Produktion von Drohnen. Nach dem Bericht registrierte das BKA bis Ende August
+„mehr als 740 verdächtige Drohnensichtungen und 160 Sabotageverdachtsfälle", 2025 über 1000
+Sichtungen. IMK-Vorsitzender ist der Hamburgische Innensenator Andy Grote.
+
+**Der KI-Anteil ist ein Nebensatz**, deshalb kein Kandidat. Die Beschlusssammlung selbst ist nicht
+geholt; der Weg über `hamburg.de/resource/blob/...` ist aus dem JuMiKo-Fall vom 28.11. bekannt und
+notiert. Daraus ist Kommentarvorschlag K2 geworden, mit den Greenpeace-Zahlen vom 05.12.
+
+### Nicht verfolgt mit Grund
+
+- **China reguliert soziale Interaktion mit Humanoiden (heise 05.12., 17:53).** Betrifft Leser in
+  Deutschland nicht.
+- **„KI vor Gericht und Sonys Echtheitszertifikat", Fotonews der Woche 49/26 (heise 05.12., 10:00).**
+  Wochenrückblick, also ein Zeiger. **Als Suchauftrag notiert:** das Verfahren identifizieren, ein
+  Gerichtsverfahren über KI-Bilder fällt in unser Feld.
+- **Nvidia verschiebt Quartalsbericht, Bitcoin-Ausverkauf (heise 05.12.).** Börsenlage. Nach der
+  Lehre vom 15.08. geprüft, ob eine KI-Begründung genannt wird. Wird sie nicht.
+- **Android 18 Beta, Laravel und Rust, BlueSpice beim Bund.** Produkt- und Entwicklernews.
+- **Smart-TV-Datensammlung (c't uplink, 05.12.).** Thema trägt, KI-Anteil unbelegt.
+- **netzpolitik: Kryptokalypse-Interview, Wochenrückblick, Podcast (05.12.).** Interview- und
+  Rückblickformate. Der Kryptografie-Strang läuft seit dem 02.12. mit, es fehlt weiter eine
+  Primärquelle mit Zahl.
