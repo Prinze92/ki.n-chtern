@@ -13047,3 +13047,76 @@ notiert. Daraus ist Kommentarvorschlag K2 geworden, mit den Greenpeace-Zahlen vo
 - **netzpolitik: Kryptokalypse-Interview, Wochenrückblick, Podcast (05.12.).** Interview- und
   Rückblickformate. Der Kryptografie-Strang läuft seit dem 02.12. mit, es fehlt weiter eine
   Primärquelle mit Zahl.
+
+---
+
+## Recherchierte Einzelbefunde vom 07.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Sonntag, dünne Lage.
+
+### Future of Jobs Report 2027: starker Kandidat, Primärquelle verweigert den Zugriff
+
+**Lage.** Das Weltwirtschaftsforum hat den Future of Jobs Report 2027 veröffentlicht. Quelle bisher
+nur: heise, „KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
+06.12.2026, 11:45, vollständig gelesen.
+
+**Zahlen nach dem Beitrag, alle berichtet, keine von mir am Original geprüft:** bis 2032 weltweit 217
+Millionen neue und 128 Millionen wegfallende Stellen, netto plus 89 Millionen; Umwälzung von 23
+Prozent der untersuchten formalen Beschäftigung; Basis über 1.500 große Unternehmen aus 28 Branchen
+und 55 Volkswirtschaften mit über 24 Millionen Beschäftigten. **Für KI allein 19 Millionen
+geschaffene und 18 Millionen verdrängte Stellen, netto also etwa eine Million.** Größere
+Nettozuwächse entfallen nach dem Beitrag auf Bevölkerungsgruppen im erwerbsfähigen Alter sowie Klima-
+und Energietrends. Weiterbildung: von 100 Beschäftigten brauchen 64 eine, 31 werden in ihrer Rolle
+weitergebildet, 19 umgeschult, 14 gehen leer aus; in der Vorgängerstudie von 2025 waren es 59 und 11.
+Absolut die größten Zuwächse bei Landarbeitern (plus zwölf Millionen), Bauhandwerkern (plus zehn
+Millionen), Pflegekräften (plus acht Millionen); größte Rückgänge bei Kassierern (minus elf
+Millionen), Lager- und Materialwirtschaftskräften sowie Verwaltungsassistenten (je rund fünf
+Millionen). Rund 44 Prozent der Berufe, die einem schrumpfenden Beruf sehr ähnlich sind, schrumpfen
+selbst. Zitiert wird Sriram Gutta, Leiter des Centre for the New Economy and Society.
+
+**Warum das unser Thema ist.** Post 5 „Killt KI die Jobs?" ist der bisher beste Post, Post 2 war der
+Hype-Check einer Jobzahl. **Hier liegt derselbe Fall vor:** Die Überschrift schreibt die 89 Millionen
+der KI zu, der Beitrag selbst nennt als KI-Saldo etwa eine Million.
+
+**Zugriffsproblem, dokumentiert.** `https://www.weforum.org/publications/the-future-of-jobs-report-2027`
+antwortet auf `curl` mit **HTTP 403**, „Access Denied" von einer Akamai-Fehlerseite. Zweimal
+versucht, einmal ohne und einmal mit eigenem Client-Namen. **Ohne das Original kein Post.** Erster
+offener Punkt. Keine URL raten, das lief am 03.12. schon in einen 404.
+
+### YouTube gegen KI-Stimmen und KI-Musik (Kontext, Blogbeitrag nicht geholt)
+
+**Quelle.** heise, „YouTube geht gegen KI-Klonstimmen und Musik-Spam vor", 06.12.2026, 16:56. Nach
+einem Blogbeitrag des Unternehmens erhalten teilnehmende Künstler ein Erkennungswerkzeug für
+imitierte Gesangsstimmen; vollständig mit KI erstellte Tracks werden von den Auszahlungen aus
+Musik-Abos ausgeschlossen; Titel auf YouTube Music werden gekennzeichnet, wenn KI „bei der Produktion
+eine wesentliche Rolle gespielt hat". Zitiert wird Waleed Diab, zuständig für Geschäftsentwicklung
+im Bereich Musikaufnahmen: „Fans verdienen es zu wissen, was sie hören." Nach dem Beitrag machten
+KI-Uploads bei Deezer zuletzt fast 40 Prozent aller neu hochgeladenen Titel aus, **berichtet**.
+
+**Wichtig:** Von einer Einschränkung sonstiger Monetarisierung, etwa fest platzierter Werbung, ist
+in der Ankündigung nach dem Beitrag nicht die Rede.
+
+**Daraus ist Kommentarvorschlag K1 geworden**, mit dem von uns am Normtext geprüften Hinweis auf
+Artikel 50 Absatz 2 KI-VO und die Übergangsfrist aus Artikel 111 Absatz 4. Der Google-Blogbeitrag
+selbst ist nicht geholt; der Kommentar behauptet über ihn auch nichts.
+
+### Zwei weitere Quellen verweigern den Zugriff
+
+- **`royal.uk/news-and-activity`: HTTP 403.** Damit bleibt der Wortlaut der Dumfries House
+  Principles unerreichbar, der Salesforce-Verteilerlink ist die einzige bekannte Adresse und braucht
+  JavaScript.
+- **`weforum.org`: HTTP 403**, siehe oben.
+
+Zusammen mit dem Verteilerlink vom 06.12. sind das drei verweigerte Zugriffe in zwei Tagen. **Als
+Merkposten:** Seiten großer Institutionen hinter Akamai oder Salesforce sind für diesen Arbeitsplatz
+oft nicht erreichbar. Wo das auftritt, gehört es ins Briefing statt in eine vage Formulierung.
+
+### Nicht verfolgt mit Grund
+
+- **netzpolitik, „Trugbild: Schoßhund als Nebenjob" (06.12., 07:45).** Kolumne zu KI-Bildern. Unser
+  Beitrag wäre derselbe Artikel-50-Hinweis wie in K1. Zwei gleiche Kommentare wären eine Vorlage.
+- **Jensen Huangs Sicherheitsfreigabe (heise 06.12., 18:06), Cyberangriff auf US-Gefängnisse
+  (07.12., 05:02).** Betreffen Leser in Deutschland nicht unmittelbar.
+- **Mercedes-Benz-Standortkompromiss und Teslas HW3 (heise 06.12.).** Fahrzeugthemen, Tabu. Die
+  Mercedes-Meldung liegt thematisch nahe am Jobs-Kandidaten und bleibt trotzdem draußen.
+- **Vodafone-Vorstand, Emacs wird 50, Asteroidenprobe.** Kein KI-Bezug für unseren Zuschnitt.
