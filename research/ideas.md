@@ -13120,3 +13120,114 @@ oft nicht erreichbar. Wo das auftritt, gehört es ins Briefing statt in eine vag
 - **Mercedes-Benz-Standortkompromiss und Teslas HW3 (heise 06.12.).** Fahrzeugthemen, Tabu. Die
   Mercedes-Meldung liegt thematisch nahe am Jobs-Kandidaten und bleibt trotzdem draußen.
 - **Vodafone-Vorstand, Emacs wird 50, Asteroidenprobe.** Kein KI-Bezug für unseren Zuschnitt.
+
+---
+
+## Recherchierte Einzelbefunde vom 08.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### FOCiS-Studie von AlgorithmWatch zum Kredit-Scoring, im Original gelesen
+
+**Primärquelle.** „FOCiS – Faires und offenes Kredit-Scoring", Machbarkeitsstudie, 56 Seiten,
+deutsch, Dr. Adriana Cuppuleri mit Matthias Spielkamp, AlgorithmWatch, Berlin, **Dezember 2026**,
+Redaktionsschluss September 2026, gefördert vom Bundesministerium der Justiz und für
+Verbraucherschutz. Veröffentlicht am 07.12.2026.
+`https://algorithmwatch.org/wp-content/uploads/2026/12/261207_FOCiS_Studie_DE_Web.pdf`
+
+**Der Befund, der einen Post tragen kann, wörtlich:**
+
+> „In der datenwissenschaftlichen Untersuchung konnten die Standard-Fairness-Tests in den
+> Grundeinstellungen Vorurteile gegenüber Alleinerziehenden nicht zeigen; diese zeigten sich nur bei
+> einem realistischeren Schwellenwert. Das ist das technische Pendant zu der rechtlichen
+> Aufsichtslücke: Ohne unabhängige, gesetzlich vorgeschriebene Prüfstandards kann ein Anbieter eine
+> selbst gewählte Fairnessprüfung bestehen und trotzdem voreingenommene Ergebnisse liefern."
+
+Und, zu den Banktransaktionsdaten als statistischem Ersatz für Auskunfteidaten, wörtlich: „wobei der
+Status als Alleinerziehende*r an sich ein Vorhersagesignal darstellte, das keine andere Variable"
+**Der Satz bricht an der Seitengrenze um. Satzende vor dem Bau nachlesen.**
+
+**Hype-Check-Befund, wörtlich:** „Alternative Daten und Daten des ‚digitalen Fußabdrucks' –
+beispielsweise aus Social-Media-Profilen – verbesserten die Modellleistung nicht über das hinaus, was
+ein Minimalmodell basierend auf Daten, die bereits bei den Kreditgeber*innen vorhanden waren, von
+sich aus erreichte. Gleichzeitig brachten sie ein wesentlich größeres und weitgehend unreguliertes
+Datenschutzrisiko mit sich."
+
+**Zum Zwölf-Variablen-Score, wörtlich:** „Ein einziger numerischer Schwellenwert an ‚ausreichenden
+Daten' – die Logik hinter dem neuen Zwölf-Variablen-Score der Schufa – kann nicht gleichzeitig
+Fairness für den Durchschnitt und für spezifische Gruppen schaffen, die durch das Gesetz geschützt
+werden sollen."
+
+**Die Aufsichtslücke, wörtlich, und damit die Einbettung unseres § 37a-BDSG-Kandidaten:** „das
+Bundesdatenschutzgesetz (BDSG, insbesondere dessen reformierter § 37a), der EU-Rahmen für
+Verbraucherkredite, das BGH-Urteil von 2014, die DSGVO und die europäische KI-Verordnung berühren
+alle diesen Bereich. Doch keine dieser Vorschriften wurde speziell für Kreditbewertungsplattformen
+konzipiert, und keine einzelne Behörde verfügt über die vollständige Aufsicht". Begründung wörtlich:
+„Die Bankenaufsicht erstreckt sich nicht auf Kreditauskunfteien, während Datenschutzbehörden nur
+begrenzten technischen Einfluss auf die Bewertungsmethodik haben. Der allgemeinen Marktaufsicht fehlt
+es wiederum an finanzwirtschaftlicher Fachkompetenz." Und: „Kreditauskunfteien übernehmen in
+Deutschland eine quasi-öffentliche Funktion."
+
+**Zur empirischen Prüfung der Behauptung, private Auskunfteien filterten Risiken besser als
+öffentliche Register, wörtlich:** Der eigene Vergleich für Deutschland und Frankreich „kann dieses
+Muster für diese zwei spezifischen Länder jedoch nicht bestätigen". Erklärt werde der Unterschied
+durch die Konzentration des Bankensektors, nicht durch die Eigentumsform der Auskunftei.
+
+**Empfehlungen, wörtlich zusammengefasst:** Datenpool in öffentlicher oder gemeinnütziger Hand,
+unabhängig überprüft, **nur negative Informationen** wie Zahlungsausfälle, offen für konkurrierende
+Scoring-Anbieter; Vorbild Frankreich; eigene Aufsichtsbehörde, die Verfahren regelmäßig überprüft.
+Ausdrücklich abgelehnt wird eine öffentliche Schufa-Kopie, die „lediglich ein Quasi-Monopol durch ein
+anderes ersetzen würde". Und: „Dies ist kein Aufruf, private Kreditauskunfteien in Deutschland
+gänzlich abzuschaffen."
+
+**Historische Marken aus der Studie:** automatisierte Bonitätsprüfung prägt den Zugang „seit den
+1980er Jahren"; die Schufa Holding AG dominiert das Verbrauchersegment seit **1996**; der
+Bundesgerichtshof schützte die Methodik **2014** als Geschäftsgeheimnis; OpenSCHUFA von
+AlgorithmWatch und Open Knowledge Foundation Deutschland lief ab **2018**.
+
+**Nach dem netzpolitik-Bericht, nicht aus der Studie:** Die Schufa sammelt nach eigenen Angaben
+Informationen über rund **68 Millionen Menschen**; die Schattendatenbank deckten NDR und Süddeutsche
+Zeitung im Juli 2026 auf; die Schufa wehrt sich gegen die Vorwürfe. **Gegenstimme vor dem Bau holen**
+(`schufa.de/newsroom/bonitaet/schufa-ceo-tanja-birkholz-haben-keine-schattendatenbank/`).
+
+**Abgrenzung zu eigenen Posts:** Post 1 und Post 3 behandeln die automatisierte Absage und
+Artikel 22 DSGVO. Ein neuer Post muss das Scoring selbst erzählen, nicht das Auskunftsrecht
+wiederholen. **Säule:** Betrifft dich direkt. **Bauform: Der Fall**, weil Der Widerspruch für das
+Nudifier-Verbot vorgesehen ist.
+
+### Future of Jobs Report: fünf Fehlversuche, und eine eigene Ungenauigkeit
+
+**Heute drei weitere Adressen, alle HTTP 403:** die Pressemitteilung
+`weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032`, die Volltextseite
+`/publications/the-future-of-jobs-report-2027/in-full/` und `/press/2026/12/`. Mit den zwei Versuchen
+vom 07.12. sind es fünf. **Der Host weist automatisierte Abrufe ab, nicht einzelne Pfade.** Nach
+einer Suche ist der Bericht am **03.12.2026** erschienen.
+
+**Eigene Ungenauigkeit von gestern.** Kommentarvorschlag K2 vom 07.12. nannte für KI „netto also
+etwa eine Million". Das ist eine Rechnung aus zwei gerundeten Zahlen (19 und 18 Millionen); eine
+Suchquelle nennt rund **400.000**. **Die Nettozahl gehört deshalb nicht in den Kommentar.**
+Korrigierte Fassung steht im Briefing vom 08.12.
+
+**Praktische Folge:** Dieser Post lässt sich von diesem Arbeitsplatz nicht belegen. Wenn er gebaut
+werden soll, muss der Bericht als Datei im Repo liegen.
+
+### Bayern: Verkündung weiter offen
+
+Heute erneut geprüft: jüngste GVBl-Ausgabe weiter mit Verkündungsdatum **30.11.2026**, die Suche nach
+„Modernisierungsgesetz" findet nichts.
+
+### Nicht verfolgt mit Grund
+
+- **„YouTube-Videos auf KI-Wasserzeichen prüfen" (heise 08.12., 05:44).** Unser Beitrag wäre derselbe
+  Artikel-50-Hinweis wie gestern. **Als Kandidatenbaustein notiert:** Ein Werkzeug, mit dem Leser
+  selbst nachsehen können, gehört in einen Post über Kennzeichnung.
+- **Metas KI-Agent Muse startet in Deutschland (heise 07.12., 16:36).** Produktstart ohne
+  Primärquelle mit Zahl.
+- **Kryptografie-Strang (netzpolitik 07.12., 12:09 und heise 07.12., 07:07).** Läuft seit 02.12. mit,
+  weiter ohne Primärquelle mit Zahl und Datum.
+- **„Digitale Gewalt: Frauen sind auch Täterinnen" (netzpolitik 07.12., 14:29).** KI-Anteil nicht
+  geprüft, der Tag ging in die Studie. **Notiert.**
+- **Meta sperrt in Australien 1,5 Millionen Konten (heise 07.12., 07:48).** Australien, kein eigener
+  Fall. **Als Vergleichszahl für den Kids-Act-Post notiert.**
+- **OpenEuroLLM, Little Snitch 7, HPE-Tokenverbrauch, Artex.** Produkt- und Branchennews.
+- **Audi-US-Werk, E-Auto-Zulassungen, Skoda Epiq, PV5 Cargo.** Fahrzeugthemen, Tabu.
