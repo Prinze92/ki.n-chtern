@@ -13231,3 +13231,146 @@ Heute erneut geprüft: jüngste GVBl-Ausgabe weiter mit Verkündungsdatum **30.1
   Fall. **Als Vergleichszahl für den Kids-Act-Post notiert.**
 - **OpenEuroLLM, Little Snitch 7, HPE-Tokenverbrauch, Artex.** Produkt- und Branchennews.
 - **Audi-US-Werk, E-Auto-Zulassungen, Skoda Epiq, PV5 Cargo.** Fahrzeugthemen, Tabu.
+
+---
+
+## Recherchierte Einzelbefunde vom 09.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### FOCiS: Satzende geschlossen
+
+Der Satz, der am 08.12. an der Seitengrenze umbrach, vollständig:
+
+> „Unterdessen stellte sich heraus, dass Banktransaktionsdaten als statistischer Ersatz für
+> Auskunfteidaten fungierten, wobei der Status als Alleinerziehende*r an sich ein Vorhersagesignal
+> darstellte, das keine andere Variable erfasste – ein konkreter Beweis dafür, dass vordergründig
+> neutrale Variablen stillschweigend geschützte Merkmale codieren können."
+
+**Panelfähig.** Der Gedankenstrich steht im Original und bleibt im Zitat; die Sprachregel gilt für
+eigene Sätze.
+
+Dazu, wörtlich, die Zusammenfassung der ganzen Studie: „Der Faktor, den die Fachliteratur der
+jeweiligen Disziplin am stärksten hervorhebt – das Eigentumsmodell der Auskunftei oder die Menge der
+Daten –, ist nicht entscheidend. Die Gestaltung der Governance, die Marktstruktur und eine
+unabhängige Aufsicht sind durchweg von größerer Bedeutung."
+
+### Gegenstimme der Schufa, im Original gelesen, mit Einschränkung
+
+**Quelle.** SCHUFA-Mitteilung, Frankfurt am Main, **02.09.2026**, Äußerungen der Vorsitzenden Tanja
+Birkholz auf dem Handelsblatt Banken-Gipfel 2026.
+`https://www.schufa.de/newsroom/bonitaet/schufa-ceo-tanja-birkholz-haben-keine-schattendatenbank/`
+
+> „Wir haben keine Schattendatenbank. Die SCHUFA hat ein Datenarchiv, wie alle Unternehmen auch,
+> insofern sprechen wir über keine SCHUFA-Besonderheit"
+> „Der Begriff ‚Schattendatenbank' ist geprägt worden durch den Norddeutschen Rundfunk und ist aus
+> unserer Sicht etwas irreführend gewählt"
+> „Sie können keine Scoremodelle entwickeln ohne historische Daten. Alle Prognosemodelle, ob das
+> jetzt Konjunkturprognosen sind, in der Versicherungswirtschaft oder eben bei uns, nutzen
+> historische Daten"
+> „Wir sind da auch immer ganz öffentlich mit umgegangen, insofern wundern wir uns schon ein bisschen
+> über die Aufregung."
+
+Rechtlich sieht sich das Unternehmen nicht verpflichtet, Einblick in historische Daten zu geben; die
+Auskunftspflicht beziehe sich auf den produktiv genutzten Datenbestand. Die Speicherung historischer
+Daten will die SCHUFA vor Gericht verteidigen, „auch wenn sie erneut bis vor den Bundesgerichtshof
+geht". noyb hat rechtliche Schritte eingeleitet.
+
+**Einschränkung, die aufs Quellenblatt gehört:** Die Mitteilung ist vom 02.09.2026 und antwortet auf
+die Recherche von NDR und Süddeutscher Zeitung aus dem Juli, **nicht auf die FOCiS-Studie vom
+07.12.2026**. **Zum Fairness-Befund zu Alleinerziehenden liegt keine Äußerung der Schufa vor.** Vor
+dem Bau suchen.
+
+**Technischer Hinweis:** Beim Auslesen der Seite rutschten zwei Zwischentitel in die Absätze
+(„Historische Daten sind erforderlich, um …"). Die Sätze in Anführungszeichen sind unberührt, nur
+sie kommen in ein Panel.
+
+### Kamerabrillen: die Kette hat eine Zahl bekommen
+
+**Quelle.** heise, „Oberste EU-Datenschützerin über Smart Glasses, Omnibus und einheitliche Regeln",
+**08.12.2026, 19:31**, Interview mit **Anu Talus**, Vorsitzende des Europäischen
+Datenschutzausschusses (EDSA). Heute gelesen.
+
+Talus wörtlich nach dem Beitrag: „Beim EDSA sind wir sehr besorgt über die Auswirkungen smarter
+Brillen auf die Privatsphäre." „Weil die Aufnahme so unauffällig ist, greifen Smart Glasses viel
+stärker in die Privatsphäre ein als Smartphones." „Hersteller müssen die personenbezogenen Daten der
+Menschen aktiv schützen, indem sie diese Geräte besser erkennbar machen und mit deutlichen
+Warnhinweisen ausstatten – etwa hellen LEDs, akustischen Signalen oder Smartphone-Benachrichtigungen,
+die sich nicht ignorieren lassen."
+
+**Die Zahl, die der Kette gefehlt hat, nach dem Beitrag:** In einer Umfrage im Auftrag von
+**HateAid** kannten **47 Prozent** der Befragten die Bedeutung des weißen Aufnahmelichts nicht,
+weitere **14 Prozent** hielten es für eine Akku- oder Verbindungsanzeige. **Vor dem Bau im Original
+holen.**
+
+**Neue Bausteine, alle nach dem Beitrag, also berichtet:**
+- Es gibt eine **Erklärung 1/2026 des EDSA** zu smarten Brillen. Begründung gegen das einzelne
+  Lämpchen: Sehbehinderte nehmen LEDs kaum wahr, eine weiße LED wird mit einer Spiegelung oder
+  Sonnenblendung verwechselt; Transparenzmaßnahmen müssen wirksam und schwer umgehbar sein. Der EDSA
+  empfiehlt, Gesichter von Umstehenden standardmäßig schon auf dem Gerät unkenntlich zu machen.
+  **Erster offener Punkt für morgen.**
+- **Hamburgische Bürgerschaft, Anfang September 2026**, auf Initiative der Linken: Verbot von Smart
+  Glasses mit Aufnahmefunktion in städtischen Bädern sowie in Bussen und Bahnen.
+- **Renew Europe** forderte im Juni 2026 von der Kommission eine Klarstellung zur Anwendung der
+  DSGVO auf KI-fähige Kamerabrillen.
+- Ende November war das Thema auf der **Datenschutzkonferenz**.
+- Meta verweist darauf, dass sich das Aufnahmelicht nicht abschalten lasse und die Kamera bei
+  Verdecken oder Manipulation deaktiviert werde. Nach einem Bericht von **404 Media** bietet in den
+  USA ein Bastler an, die Aufnahme-LED gegen eine kleine Gebühr zu deaktivieren.
+
+**Das bestätigt unabhängig den Fund vom 27.11.:** Asklepios begründet sein Verbot mit
+„manipulierbare Warnleuchten", und der 404-Media-Bericht beschreibt genau diese Manipulation.
+**Daraus ist Kommentarvorschlag K1 geworden.**
+
+**Bauform für den Post: Die Rekonstruktion**, die Kette hat jetzt sieben datierte Schritte.
+
+### Omnibus-Stand aus demselben Interview, deckt sich mit unserer Normtextlesung
+
+Nach dem Beitrag: Der Rat hat sein Verhandlungsmandat zum Datenschutzteil am **21.10.2026**
+beschlossen, das Parlament hat noch keine Position, die Ausschüsse arbeiten sich durch **mehr als
+1700 Änderungsanträge**. Der KI-Teil ist **seit dem 27.07.2026 in Kraft**, die Hochrisiko-Pflichten
+nach Anhang III sind auf Dezember 2027, die nach Anhang I auf August 2028 verschoben. **Das deckt
+sich genau mit dem, was am 04.12. am Normtext der Verordnung (EU) 2026/1744 gelesen wurde**,
+einschließlich des Konsolidierungsdatums 27.07.2026. Der offene Brief der 100 Organisationen wird im
+Beitrag bestätigt, mit EDRi, noyb und vzbv unter den Unterzeichnern.
+
+Ebenfalls aus dem Interview, als Hintergrund notiert: das **Helsinki Statement** des EDSA vom 1. und
+2. Juli 2025; rund **2800** endgültige Entscheidungen nach Artikel 60 DSGVO, davon nur zehn Fälle
+ohne Einigung; Bußgelder der europäischen Datenschutzbehörden 2025 von gut **1,1 Milliarden Euro**,
+fast die Hälfte aus einem einzigen Bußgeld gegen TikTok. Alles **berichtet**.
+
+### Kids Act: Acht-Stunden-Angabe am Dokument geprüft
+
+Artikel 9 Absatz 3 Buchstabe b des Ratsdokuments 16454/26, wörtlich: „the minor shall not have acess
+to these services during core sleep hours. Core sleep hours of minors shall comprise a period of at
+least eight consecutive hours." (Das „acess" ist ein Artefakt der Änderungsmarkierungen.) **Damit ist
+die Angabe nicht länger nur berichtet.** Daraus ist Kommentarvorschlag K2 geworden.
+
+### Reddit schätzt das Alter (Kontext, Mitteilung nicht geholt)
+
+**Quelle.** heise, „Jugendschutz: Reddit schätzt Alter anhand von Nutzeraktivitäten", 08.12.2026,
+12:01. Ein eigenes „Modell zur Altersvorhersage" wertet zunächst E-Mail-Adresse und Zeitpunkt der
+Kontoerstellung aus, dann Beiträge, Kommentare und abonnierte Communities. Konten, die Reddit auf 13
+bis 17 Jahre schätzt, werden automatisch eingeschränkt. In EU und USA keine Push-Nachrichten
+zwischen Mitternacht und 6 Uhr. **Reddit räumt ein, dass Erwachsene fälschlich als minderjährig
+eingestuft werden können**; Nachweis dann über App-Store oder den Dienstleister Persona per Selfie
+oder Ausweis. Großbritannien will das Mindestalter ab **26.05.2027** auf 16 Jahre anheben.
+
+**Als Vergleichsmaterial für den Kids-Act-Post notiert**, nicht als eigener Fall. Die
+Unternehmensmitteilung selbst ist nicht geholt.
+
+### Nicht verfolgt mit Grund
+
+- **Kreditgeber können finanzierte iPhones aus der Ferne sperren (heise 08.12., 10:43).** Trifft den
+  Leser unmittelbar und grenzt an Post 24, **KI kommt aber nicht vor**.
+- **WhatsApp erkennt Betrug per KI auf dem Gerät (heise 08.12., 14:48).** Primärquelle nicht geholt.
+  **Als Kandidat notiert.**
+- **KI an Hochschulen (heise 08.12., 22:22).** Erhebung nicht geholt. **Notiert.**
+- **US-Gesetz gegen Hotlines ohne Menschen (heise 08.12., 15:42).** Parallele zu den Dumfries House
+  Principles, aber USA.
+- **New York Times gegen die KI-Sparte von SpaceX, AWS und Azure unter Aufsicht.**
+  US-Verfahren beziehungsweise Wettbewerbsaufsicht ohne belegten KI-Anteil.
+- **Nano Banana 3, Canva Cora, Nothing-Gadget, Tencent-Modell, Kontext-Protokoll für KI-Agenten.**
+  Produktnews.
+- **Audi Q4 e-tron, Porsche-Rückruf, DAB-Adapter, Winter-Tipps fürs E-Auto.** Fahrzeugthemen, Tabu.
+- **netzpolitik: Fußfessel in Berlin, Live-Blog aus Magdeburg (08.12.).** Kein belegter KI-Anteil.
