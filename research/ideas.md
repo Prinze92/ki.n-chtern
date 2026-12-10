@@ -13374,3 +13374,135 @@ Unternehmensmitteilung selbst ist nicht geholt.
   Produktnews.
 - **Audi Q4 e-tron, Porsche-Rückruf, DAB-Adapter, Winter-Tipps fürs E-Auto.** Fahrzeugthemen, Tabu.
 - **netzpolitik: Fußfessel in Berlin, Live-Blog aus Magdeburg (08.12.).** Kein belegter KI-Anteil.
+
+---
+
+## Recherchierte Einzelbefunde vom 10.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. **Die Brillen-Kette ist vollständig belegt.**
+
+### Civey-Umfrage für HateAid, im Original gelesen
+
+**Primärquelle.** 28 Seiten Auswertung, Civey für HateAid, Befragungszeitraum **21.08. bis
+23.08.2026**.
+`https://hateaid.org/wp-content/uploads/2026/09/260909-civey-hateaid-smart-glasses-umfrage.pdf`
+
+Methodik wörtlich: „Civey hat für HateAid vom 21.08.2026 bis 23.08.2026 online 5.000
+Bundesbürger:innen ab 18 Jahren befragt. Die Ergebnisse sind aufgrund von Quotierungen und
+Gewichtungen repräsentativ unter Berücksichtigung des statistischen Fehlers von 2,6 bis 2,7
+Prozentpunkten beim jeweiligen Gesamtergebnis."
+
+**Frage wörtlich:** „Was bedeutet es Ihres Wissens, wenn bei Brillen eine stecknadelkopfgroße Lampe
+weiß leuchtet?" Antworten: **Weiß nicht 47 %, es läuft eine Aufnahme 39 %, Brille ist mit Internet
+verbunden 12 %, der Akku ist bald leer 2 %.** Nach Geschlecht: richtige Antwort bei Männern 43,
+bei Frauen 34 Prozent. **Das ist die Balkenreihe für den Post**, lineare Skala, die 2 Prozent als
+Splitter.
+
+**Weitere Ergebnisse.** Zur Aussage „Ich traue mir zu, einer Person ansehen zu können, ob sie eine
+normale Brille oder Smart Glasses trägt": Zustimmung 15 %, Ablehnung 65 %, weiß nicht 20 %. Von Smart
+Glasses gehört: 66 % (Männer 70, Frauen 61). Erkennbarkeit gewünscht: „sehr deutlich (z. B.
+auffälliges Kennzeichen)" 59 %, „nur während einer Aufnahme klar erkennbar" 14 %, „eher dezent" 7 %,
+„gar nicht" 7 %, weiß nicht 13 %. Besorgt, im Alltag unbemerkt gefilmt und ins Internet gestellt zu
+werden: 53 % (Frauen 57, Männer 51).
+
+**Kernaussagen der Auswertung wörtlich:** „Knapp zwei Drittel der Befragten geben an, nicht erkennen
+zu können, ob eine Person Smart Glasses oder eine normale Brille trägt." „Der weiße LED-Hinweis, den
+Meta als Schutzmaßnahme anführt, erfüllt seinen Zweck in der Praxis nicht."
+
+**Die Berichterstattung ist genau.** heise schrieb „47 Prozent kannten die Bedeutung des weißen
+Lichts nicht. Weitere 14 Prozent hielten es für eine Akku- oder Verbindungsanzeige." Das sind 12 plus
+2 Prozent. **Nichts überzogen.**
+
+**Einschränkung fürs Quellenblatt:** Auftraggeberin ist HateAid, und HateAid hat im August 2026
+Strafanzeige gegen Meta wegen Smart Glasses gestellt. Es ist ein Online-Panel mit Quotierung und
+Gewichtung. Beides nennen, die Zahl bleibt verwendbar.
+
+### EDSA-Erklärung 01/2026 zu Smart Glasses, im Original gelesen
+
+**Primärquelle.** „Statement 01/2026 on Smart Glasses", 8 Seiten, **angenommen am 13.10.2026**.
+`https://www.edpb.europa.eu/system/files/2026-10/20261013_edpb_statement_smart-glasses_en.pdf`
+
+Panelfähig, Randnummer 22, wörtlich:
+
+> „The current state of the art with regards to indicators on smart glasses leave many non-users
+> unaware that their data is being processed."
+
+Randnummer 25, wörtlich:
+
+> „Whenever compliance with the transparency requirements of the GDPR relies on technical measures,
+> it is necessary to ensure that they are effective, impossible or difficult to circumvent, and
+> updated whenever necessary."
+
+Zum Indikator selbst, wörtlich: er solle „visible in many lighting conditions and sufficiently
+noticeable to attract the attention of individuals within the field of collection" sein, lang genug
+aktiv bleiben, und „it should not be possible to record information when the indicator is covered".
+Weitere empfohlene Mittel: Audio-Indikatoren, Bluetooth-gestützte Benachrichtigung auf dem
+Smartphone (ausdrücklich nicht als einziges Mittel) und ein Design, das Smart Glasses von normalen
+Brillen unterscheidbar macht.
+
+**Selbstbeschränkung des Papiers, wörtlich:** „the EDPB's preliminary reflections". Keine Leitlinie,
+keine Entscheidung. **Gehört aufs Quellenblatt.**
+
+**Neue Spur, Fußnote 16:** „Compendium of Approaches on Smart Glasses", G7-Datenschutzbehörden, Juni
+2026, abgelegt bei der CNIL.
+
+**Damit hat die Kette zehn datierte Schritte mit je einer im Original gelesenen Quelle.** Bauform:
+Die Rekonstruktion. Panel: Randnummer 22. Balken: die vier Antworten auf die Lampen-Frage.
+
+### EuG, Urteil vom 09.12.2026, Rechtssache T-8/24 (berichtet, betrifft Post 28)
+
+**Quelle.** heise, „EU-Gericht bestätigt Verbot gezielter Werbung auf Facebook und Instagram",
+09.12.2026, 13:13. Das Gericht der EU wies Metas Klage gegen einen Dringlichkeitsbeschluss des EDSA
+ab. Nach dem Bericht: Der EDSA durfte ein EWR-weites Verbot anordnen und war nicht auf den
+ersuchenden Mitgliedstaat beschränkt; die Maßnahmen durften endgültigen Charakter haben;
+personalisierte Werbung sei „für den Betrieb von Facebook und Instagram nicht unerlässlich"; die
+Berufung auf berechtigte Interessen scheiterte, weil Meta „nicht dargelegt" habe, „warum weniger
+einschneidende Mittel für die verfolgten Interessen nicht ausreichen sollten". Rechtsmittel zum EuGH
+binnen zwei Monaten und zehn Tagen möglich.
+
+**Warum das wichtig ist.** **Post 28 liegt gerendert im Rückstau** und handelt davon, dass Werbung
+in ChatGPT in Europa seit dem 31.08.2026 auf berechtigtes Interesse gestützt wird, mit Artikel 21
+Absatz 3 DSGVO als Beleg-Panel.
+
+**Was es nicht bedeutet.** Das Urteil betrifft verhaltensorientierte Werbung bei Meta. Post 28
+beschreibt die erste Stufe bei OpenAI ausdrücklich als nicht personalisiert (Auswahl nach Chatthema,
+ungefährem Standort, Tageszeit, Gerätetyp). **Post 28 wird dadurch nicht falsch**, die Frage wird nur
+schärfer. Empfehlung: Quellenzeile ergänzen und eher früher posten.
+
+**Erster offener Punkt für morgen:** das Urteil im Original über `curia.europa.eu`, Rechtssache
+T-8/24.
+
+### Bitkom Kinder- und Jugendstudie 2026 (berichtet, Studie nicht geholt)
+
+**Quelle.** heise, „Bitkom-Umfrage: Smartphonenutzung bei 6- bis 9-Jährigen stark rückläufig",
+09.12.2026, 12:24. **83 Prozent der 10- bis 18-Jährigen haben KI-Anwendungen bereits ausprobiert,
+2024 waren es 44 Prozent.** 80 Prozent der KI-Nutzer setzen die Technik für Schule und Lernen ein,
+wobei Bitkom-Hauptgeschäftsführer Bernhard Rohleder selbst auf mögliche soziale Erwünschtheit
+hinweist. Bei den 6- bis 9-Jährigen nutzen 48 Prozent zumindest gelegentlich ein Smartphone, 2024
+waren es 64 Prozent; bei den 10- bis 12-Jährigen 90 Prozent. 9 Prozent nutzen nach eigener Aussage
+heimlich von den Eltern verbotene Netzwerke.
+
+**Methodische Einschränkung, die heise selbst nennt:** Kinder von 6 bis 13 Jahren antworteten im
+Beisein der Eltern; Rohleder räumte ein, dass das ehrliche Antworten erschweren könne. Die Ursache
+des Rückgangs wurde nicht untersucht. **Das ist nicht unsere Beobachtung, sondern die des Beitrags.**
+
+**Daraus ist Kommentarvorschlag K2 geworden**, mit dem von uns am Dokument geprüften Befund, dass
+Chatbots außerhalb der Altersgrenze von 15 Jahren liegen. Studie für morgen notiert.
+
+### Nicht verfolgt mit Grund
+
+- **Chatkontrolle 2.0 vor dem Aus (heise 09.12., 14:56).** KI-Anteil nicht belegt, keine eigene
+  Primärquelle zum Scannen.
+- **BfDI warnt vor kommerziellen Handy-Standortdaten (netzpolitik 09.12., 13:13).** Behördenquelle,
+  nicht gelesen, weil der Tag für die beiden Brillen-Quellen gebraucht wurde. **Notiert.**
+- **KI-Labore und Verschlüsselungslücken (heise 09.12., 06:49).** Das „wohl" im Titel ist der Grund,
+  warum der Strang seit dem 02.12. liegen bleibt.
+- **Claude entdeckt einen Himmelskörper (heise 09.12., 09:18).** Betrifft den Zuschauer nicht, und es
+  geht um das Produkt des Hauses; die Neutralitätsnotiz aus Post 8 gilt weiter.
+- **Spotify streicht 400 Stellen (heise 09.12., 10:50).** Nach der Lehre vom 15.08. geprüft: eine
+  KI-Begründung wird nicht genannt.
+- **Landgericht Karlsruhe zu dm-med (09.12., 15:07).** Apothekenrecht, kein KI-Bezug.
+- **Gemini for business, Nano Banana 3, HP, Microsoft-Kundenprüfung.** Produkt- und Branchennews.
+- **Tankstellen-Preisregel, Tirol-Fahrverbote, Tesla-Megapacks.** Fahrzeug- und Energiethemen.
+- **netzpolitik: Netzneutralität, Sachsen-Anhalt, Wir befreien Informationen.** Kein belegter
+  KI-Anteil.
