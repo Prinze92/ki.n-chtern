@@ -13506,3 +13506,145 @@ Chatbots außerhalb der Altersgrenze von 15 Jahren liegen. Studie für morgen no
 - **Tankstellen-Preisregel, Tirol-Fahrverbote, Tesla-Megapacks.** Fahrzeug- und Energiethemen.
 - **netzpolitik: Netzneutralität, Sachsen-Anhalt, Wir befreien Informationen.** Kein belegter
   KI-Anteil.
+
+---
+
+## Recherchierte Einzelbefunde vom 11.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. **Hundertster Rückstautag.** Vier Primärquellen gelesen.
+
+### Bund: Kabinettsentwurf zum vollautomatischen Verwaltungsakt (berichtet, Entwurf nicht gelesen)
+
+**Quelle.** heise, „KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben",
+**10.12.2026, 15:25**. Das Bundeskabinett hat am **09.12.2026** einen Entwurf zur Fortentwicklung des
+Verwaltungsverfahrensgesetzes beschlossen, erarbeitet im Bundesinnenministerium.
+
+**Die Schranken nach dem Bericht:** KI und automatische Einrichtungen dürfen **unterstützend**
+eingesetzt werden, „solange menschliche Amtsträger die abschließende Entscheidung eigenverantwortlich
+treffen". Der vollständig automatisierte Erlass gilt für **begünstigende** Verwaltungsakte in
+gleichartigen Massenverfahren, ohne gesonderte Erlaubnis im Fachgesetz. Bei Ermessensspielräumen ist
+eine vollautomatische Entscheidung möglich, aber nur wenn die Behörde dem Antrag entspricht, keine
+Rechte Dritter beeinträchtigt werden und der Spielraum durch Verwaltungsvorschriften hinreichend
+eingegrenzt ist. **Solche Bescheide müssen als vollautomatisiert gekennzeichnet werden**, sind durch
+Kontrollmaßnahmen wie Risikomanagementsysteme abzusichern, und Antragsteller sollen Angaben machen
+können, die eine Bearbeitung durch Amtsträger erfordern.
+
+**Damit hat der Bayern-Kandidat vom 04.12. seine Gegenseite.** Bayern fügt dem Art. 35 BayVwVfG den
+Satz an „Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen werden", ohne
+Bedingung. Der Bund knüpft denselben Schritt an vier Bedingungen und eine Kennzeichnungspflicht.
+heise selbst: „Der Bund zieht engere Grenzen als Bayern." **Bauform: Der Widerspruch.**
+
+**Weitere Punkte aus demselben Entwurf, notiert, nicht für den Post:** Genehmigungsfiktion als
+Regelfall, ein beantragter Bescheid gilt nach drei Monaten als erteilt; Vollständigkeitsfiktion nach
+einem Monat; Wegfall der nationalen Pflicht, ab 20 Beschäftigten einen Datenschutzbeauftragten zu
+benennen, mit rund 86 Millionen Euro Entlastung der Wirtschaft und rund 379 Millionen Euro
+Entlastung der Verwaltung pro Jahr. Ausgenommen bleiben nach dem Bericht sensible Bereiche wie
+Waffen-, Sprengstoff-, Arzneimittel-, Asyl- und Aufenthaltsrecht.
+
+**Offener Punkt, erster für morgen:** der Kabinettsentwurf im Original, über das
+Bundesinnenministerium.
+
+### EuG T-8/24: Pressemitteilung des Gerichts im Original
+
+**Primärquelle.** Pressemitteilung Nr. **176/26** des Gerichts der Europäischen Union, Luxemburg,
+**09.12.2026**, Urteil in der Rechtssache T-8/24, Meta Platforms Ireland gegen Europäischer
+Datenschutzausschuss.
+`https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176de.pdf`
+
+Wörtlich: „da die Personalisierung von Werbung für die Erbringung der Dienste von Facebook und
+Instagram objektiv nicht unerlässlich war". Und: „Meta hat nicht dargetan, dass die Verwirklichung
+ihrer Interessen nicht durch weniger einschneidende Mittel erreicht werden konnte. Darüber hinaus
+konnten die Nutzer vernünftigerweise nicht erwarten, dass ihre Daten ohne ihre Einwilligung für
+Zwecke der verhaltensorientierten Werbung genutzt werden würden." Das Gericht verweist „auf den
+Umfang und den starken Eingriffscharakter von auf Massenerhebungen von Daten beruhenden
+Verarbeitungen und der Verfolgung des Nutzerverhaltens".
+
+Ablauf: Dezember 2022 Auflage der irischen Behörde; April 2023 Umstellung auf berechtigte Interessen;
+**27.10.2023** verbindlicher Beschluss **01/2023** des EDSA im Dringlichkeitsverfahren nach
+**Artikel 66 Absatz 2 DSGVO**, auf Ersuchen der norwegischen Aufsichtsbehörde. Ausnahmesituation
+begründet mit „Millionen von Menschen" und Fortdauer „noch mehrere Monate nach Ablauf der von der
+irischen Behörde gesetzten Frist". Rügen zum rechtlichen Gehör und zur Unparteilichkeit des EDSA
+verworfen. Rechtsmittel zum EuGH binnen zwei Monaten und zehn Tagen möglich.
+
+**Einschränkung, auf dem Dokument selbst, wörtlich:** „Zur Verwendung durch die Medien bestimmtes
+nicht amtliches Dokument, das das Gericht nicht bindet." **Für ein Panel reicht das nicht**, der
+Volltext bleibt offener Punkt.
+
+### Bitkom Kinder- und Jugendstudie 2026, Presseinformation im Original
+
+**Primärquelle.** Bitkom, Presseinformation zur Pressekonferenz „Kinder und Jugendliche zwischen
+Smartphone, Social Media und KI", Berlin, **09.12.2026**.
+`https://www.bitkom.org/Presse/Presseinformation/Kinder-und-Jugendliche-zwischen-Smartphone-Social-Media-und-KI`
+
+Wörtlich: „83 Prozent der Kinder und Jugendlichen zwischen 10 und 18 Jahren haben bereits
+KI-Anwendungen genutzt, vor zwei Jahren waren es noch 44 Prozent. Insgesamt 26 Prozent nutzen
+KI-Anwendungen sogar täglich." Nach Alter: 68 Prozent bei den 10- bis 12-Jährigen, 89 Prozent bei den
+13- bis 15-Jährigen, 93 Prozent bei den 16- bis 18-Jährigen. **Das ist die Balkenreihe, lineare
+Skala.**
+
+**Der Satz für ein Panel, wörtlich:** „Über ein Drittel (38 Prozent) derjenigen, die KI nutzen,
+denken dadurch nach eigenem Empfinden weniger nach, etwa bei den Hausaufgaben. Dabei ist rund 8 von
+10 bewusst (82 Prozent), dass KI auch falsche Antworten geben kann."
+
+Zwecke: Schule und Lernen 80, allgemeine Fragen und Informationssuche 67, Erstellen von Texten,
+Bildern oder Videos 49, Hobbies und Freizeit 35, Planen 21, Programmieren 19 Prozent. 72 Prozent
+wünschen sich Unterstützung beim Umgang mit der Technologie. Rohleder wörtlich: „Hier wächst die
+erste Generation der KI-Natives heran."
+
+**Methodik, wörtlich aus der Mitteilung:** „mehr als 900 Kinder und Jugendliche zwischen 6 und 18
+Jahren in Deutschland befragt. Die Angaben beruhen auf Selbstauskünften der Kinder und Jugendlichen,
+bei den jüngeren im Beisein der Eltern." **Diese Einschränkung nennt Bitkom selbst**, sie ist kein
+eigener Fund.
+
+**Eigener Kandidat. Säule:** Betrifft dich direkt. **Bauform:** Der Widerspruch zwischen den 82
+Prozent, die falsche Antworten für möglich halten, und den 38 Prozent, die weniger nachdenken.
+
+### Bitkom zu KI-Entkleidungs-Apps: die deutsche Zahl für den Nudifier-Post
+
+**Primärquelle.** Bitkom, Presseinformation „KI-Entkleidungs-Apps: 84 Prozent fordern weltweites
+Verbot", Berlin, **17.08.2026**, repräsentative Befragung unter **1.006 Menschen in Deutschland ab 16
+Jahren**.
+`https://www.bitkom.org/Presse/Presseinformation/KI-Entkleidungs-Apps-weltweites-Verbot`
+
+84 Prozent für ein weltweites Verbot; 84 Prozent haben von solchen Anwendungen gehört oder gelesen;
+53 Prozent sind sie innerhalb eines Jahres auch außerhalb der Berichterstattung begegnet, weitere 6
+Prozent unsicher; 66 Prozent fürchten die Manipulation von Bildern ihrer Kinder oder nahestehender
+Personen; 43 Prozent fürchten es für sich selbst; **24 Prozent meinen, die Aufregung um solche
+KI-Anwendungen sei übertrieben**.
+
+**Die 24 Prozent gehören mit aufs Blatt.** Ein Post, der nur die 84 zeigt, beschönigt die Lage.
+Rohleder wörtlich: „KI-Entkleidungs-Apps sind für die Betroffenen kein Spaß. Sie verletzen,
+verängstigen und können traumatisieren."
+
+### Baruth/Mark: der Greenpeace-Befund ist härter als die Berichterstattung
+
+**Quelle.** heise, „Amazon plant Rechenzentrum, Baruth berät über Großprojekt", 10.12.2026, 07:24.
+AWS plant in Baruth/Mark rund 60 Hektar am Rand eines Industriegebiets, Wald müsste gerodet werden,
+ein Wasserschutzgebiet ist betroffen, Baurecht besteht noch nicht. AWS will in Deutschland mehr als
+7,8 Milliarden Euro in die AWS European Sovereign Cloud investieren; in Massen bei Finsterwalde
+laufen die Bauarbeiten bereits. Das Ressourcen-Bündnis Baruth fordert unabhängige Gutachten zu
+Wasser- und Energieverbrauch. AWS hält dagegen, die Rechenzentren würden „bis zu 95 Prozent des
+Jahres mit Außenluft gekühlt". Die Wirtschaftsförderung Brandenburg nennt rund 30 Anfragen und zehn
+aktiv begleitete Projekte.
+
+**Der Beitrag nennt die Greenpeace-Bewertung als „schlechte Umweltbilanz".** Nach der am 05.12. im
+Original gelesenen Studie zählt Baruth/Mark zu den **sechs als „untragbar" eingestuften Projekten**,
+zusammen mit Massen. **Daraus ist Kommentarvorschlag K2 geworden.**
+
+### Nicht verfolgt mit Grund
+
+- **Gewaltprävention bei ChatGPT (heise 10.12., 15:28).** Chatbot-Strang, gehört zu Post 30 und zum
+  Kids-Act-Kandidaten. Nicht gelesen, der Tag ging in vier Primärquellen. **Notiert.**
+- **Mattel entwickelt kein KI-Spielzeug für Kinder (heise 10.12., 14:23).** Gegenstimme zum
+  Spielzeug-Kandidaten vom 04.12. **Notiert.**
+- **Erste Strafe nach einem Jahr Social-Media-Verbot (heise 10.12., 07:57).** Australien,
+  Vergleichszahl für den Kids-Act-Post.
+- **OpenAI zum Stromverbrauch (12:36) und Colossus 2 aus dem All (10:19).** Rechenzentren-Strang,
+  gehört zu Post 27. **Notiert.**
+- **BND und Verfassungsschutz, KI-Analysen (heise+ 10.12., 17:30).** Primärquelle wäre die
+  Nachrichtendienstrechtsnovelle. **Notiert.**
+- **EPRIS und Fußfessel-Beschluss (netzpolitik 10.12.).** Überwachung ohne belegten KI-Anteil.
+- **Digitaler Euro (10.12.).** Kein KI-Bezug.
+- **Autonome Shuttles, Verbrenner-Verhandlungen, Starlink im ICE.** Verkehrsthemen, teils Tabu.
+- **Heißluftfritteuse mit KI, die die Garzeit vorschlägt (heise 10.12., 16:00).** Produkttest. Als
+  Beispiel für die Beliebigkeit des Begriffs notiert, nicht als Kandidat.
