@@ -13648,3 +13648,95 @@ zusammen mit Massen. **Daraus ist Kommentarvorschlag K2 geworden.**
 - **Autonome Shuttles, Verbrenner-Verhandlungen, Starlink im ICE.** Verkehrsthemen, teils Tabu.
 - **Heißluftfritteuse mit KI, die die Garzeit vorschlägt (heise 10.12., 16:00).** Produkttest. Als
   Beispiel für die Beliebigkeit des Begriffs notiert, nicht als Kandidat.
+
+---
+
+## Recherchierte Einzelbefunde vom 12.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### Bundesseite zum vollautomatischen Bescheid, jetzt aus amtlicher Quelle
+
+**Primärquelle, heute gelesen.** Bundesregierung, „Schneller zum Bescheid: Im Zweifel ist der Antrag
+genehmigt", Seite zum Kabinettsbeschluss.
+`https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384`
+
+Wörtlich: „Darüber hinaus sollen mit dem Gesetzentwurf rechtliche Grundlagen für den
+vollautomatischen Erlass von Verwaltungsakten, auch mittels KI-Systemen, geschaffen werden." Und:
+„Handelt es sich um ein Standardverfahren und den Erlass eines rein vorteilhaften Verwaltungsaktes,
+soll der gewünschte Bescheid komplett automatisch ergehen, wenn kein Anlass für eine Einzelprüfung
+besteht." Dazu Genehmigungsfiktion in der Regel drei Monate, Vollständigkeitsfiktion nach einem
+Monat, Ausnahmen bei zwingenden europarechtlichen Vorgaben oder staatlichen Schutzpflichten,
+Beispiel waffenrechtliche Erlaubnis. Umsetzung von Maßnahmen aus dem Koalitionsbeschluss vom
+01.07.2026.
+
+### bmi.bund.de ist von diesem Arbeitsplatz nicht erreichbar
+
+**HTTP 400 auf allen Versuchen:** Referentenentwurf als PDF
+(`SharedDocs/gesetzgebungsverfahren/DE/Downloads/referentenentwuerfe/VII1/ref-fortentwicklung-VwVfG.pdf`),
+die Verfahrensseite, die Kurzmeldung vom Dezember **und die Startseite**. Fehlerseite wörtlich:
+„Zugriff nicht möglich. Aus technischen Gründen steht diese Funktion derzeit nicht zur Verfügung."
+**Der Host ist nicht erreichbar, es sind nicht einzelne Pfade.** Reihe der unerreichbaren Hosts
+damit: weforum.org (403), royal.uk (403), salesforce-Verteilerlink (JavaScript), bmi.bund.de (400).
+
+**Nächster Weg, erprobt:** Der Regierungsentwurf geht als Bundesratsdrucksache in den Umlauf;
+`bundesrat.de` hat am 28.11. funktioniert (BR-Drs. 567/26).
+
+### Vier Gegenstimmen zum Bundesentwurf (berichtet, über netzpolitik)
+
+**Quelle.** netzpolitik, „Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+**11.12.2026, 15:11**, Esther Menhard.
+
+Normtextfragment des Entwurfs, dort wörtlich zitiert: Der Entscheidungsspielraum muss so eingegrenzt
+sein, „dass die Entscheidung mit der eingesetzten automatischen Einrichtung vollständig automatisiert
+getroffen werden kann".
+
+- **Datenschutzkonferenz** gegenüber netzpolitik: Das Bundesrecht beschränke bisher
+  „vollautomatisierte Entscheidungen auf sogenannte ‚gebundene Entscheidungen' ohne Ermessen", und
+  „Diese Rechtslage reflektiert auch die Position der DSK."
+- **Karoline Busse**, Hochschule für Verwaltungswissenschaften Niedersachsen: Die Ausnahme öffne „ein
+  gefährlich großes Feld"; es ließe sich argumentieren, „dass ein Sprachmodell anhand der
+  Verwaltungsvorschrift ausreichend Grundlage habe, passende Regeln anzuwenden, weil jeder Chatbot
+  Texte zusammenfassen kann"; KI habe das nötige Sprachverständnis nicht und werde es „mit der
+  aktuellen Technologie der Sprachmodelle (LLMs) auch nicht erreichen können"; „Ich hätte mir im
+  Entwurf eine Einschränkung auf deterministisch arbeitende Automatisierung gewünscht."
+- **Deutscher Landkreistag**, Stellungnahme vom 01.12.2026: Eine „fundierte Auseinandersetzung" sei in
+  einer Frist von drei Tagen „schlichtweg nicht möglich" gewesen; die Vorgehensweise sei ein
+  „faktischer Ausschluss der vollziehenden Ebene aus der frühen Phase des Gesetzgebungsverfahrens"
+  und „nicht hinnehmbar".
+- **Florian Theißing**, Agora Digitale Transformation: „Wenn wir als Trainingsgrundlage bisherige
+  Entscheidungen heranziehen, wie gehen wir dann mit dem darin enthaltenen Bias um?"
+
+**netzpolitik bestätigt die Einordnung vom 04.12.:** „Nur Bayern ist beim Thema
+Ermessensentscheidung vorgeprescht."
+
+**Nebenfund als Zahl für ein Blatt, berichtet:** Nach der Überlastungsstudie der Universität Hannover
+mit dem NDR gaben 83 Prozent der Beschäftigten Überstunden als Folge der Überlastung an, 66 Prozent
+nannten Burnout. Arbeitspapier vom 04.11.2026 unter `ipw.uni-hannover.de`, nicht geholt.
+
+**Stand des Kandidaten:** belastbar sind der bayerische Entwurfswortlaut und § 35a VwVfG (04.12. im
+Original) sowie die Bundesseite in Grundzügen (amtliche Seite, heute); berichtet sind die
+Gegenstimmen und das Normtextfragment; ungelesen ist der Entwurf. **Für die zwei Panels reichen der
+bayerische Satz und § 35a VwVfG.**
+
+### Bayern: neun Tage nach dem Beschluss nicht verkündet
+
+Heute erneut geprüft: jüngste GVBl-Ausgabe weiter mit Verkündungsdatum **30.11.2026**, Suche nach
+„Modernisierungsgesetz" ohne Treffer.
+
+### Nicht verfolgt mit Grund
+
+- **„Google knackt Bitcoin in 21 Sekunden, auf dem Papier" (heise 11.12., 14:39).** Der
+  Kryptografie-Strang läuft seit dem 02.12.; „auf dem Papier" im eigenen Titel ist der Grund, warum
+  er liegt. **Primärquelle wäre eine Veröffentlichung von Google**, notiert.
+- **„Claude Duet startet in 153 Ländern, Europa muss noch warten" (heise 11.12., 08:33).** Produkt
+  des Hauses, in dem dieser Kanal arbeitet; Neutralitätsnotiz aus Post 8, und ohne eigenen Fall
+  Produktnews.
+- **Texas und der Strombedarf (heise 11.12., 10:52), Rechenzentren in russischen Zechen (05:04).**
+  Rechenzentren-Strang außerhalb Deutschlands. **Notiert.**
+- **Digitaler Kassenbon (15:06), digitaler Führerschein ab 16.12. (08:33).** Digitalisierung ohne
+  KI-Bezug.
+- **Proton Lumo Code, OpenAI-Tochter in Festlandchina.** Produkt- und Unternehmensnews.
+- **„Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel" (netzpolitik 11.12., 09:33).**
+  KI-Anteil nicht belegt.
+- **Volkswagen-Fahrzeugchips, Mercedes-Bonusverzicht, Jeep Compass, LiveWire.** Fahrzeugthemen, Tabu.
