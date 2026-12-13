@@ -13740,3 +13740,89 @@ Heute erneut geprüft: jüngste GVBl-Ausgabe weiter mit Verkündungsdatum **30.1
 - **„Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel" (netzpolitik 11.12., 09:33).**
   KI-Anteil nicht belegt.
 - **Volkswagen-Fahrzeugchips, Mercedes-Bonusverzicht, Jeep Compass, LiveWire.** Fahrzeugthemen, Tabu.
+
+---
+
+## Recherchierte Einzelbefunde vom 13.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Sonntag, sehr dünne Lage.
+
+### Überlastungsstudie der Leibniz Universität Hannover mit dem NDR, im Original gelesen
+
+**Primärquelle.** „Ausmaß, Ursachen und Folgen der Überlastung der öffentlichen Verwaltung in
+Norddeutschland. Ergebnisse einer Befragung in Niedersachsen, Schleswig-Holstein und
+Mecklenburg-Vorpommern", Arbeitspapier, 28 Seiten, Institut für Politikwissenschaft, Lehrstuhl für
+Öffentliche Verwaltung und Politik, Leibniz Universität Hannover, **November 2026**. Prof. Dr. Steffen
+Eckhard, Dr. Alexa Lenz (LMU München), Angel Miklashevsky M.A., Prof. Dr. Eva Thomann (Universität
+Konstanz), in Kooperation mit dem NDR. Erhebung **18.05. bis 17.06.2026**.
+`https://www.ipw.uni-hannover.de/fileadmin/ipw/AB4_Dateien/Unterlagen/UEberlastungsstudie_Arbeitspapier_04.11.2026.pdf`
+
+**Die von netzpolitik am 11.12. zitierten Zahlen sind richtig, wörtlich:** „Bei den Mitarbeitenden
+schlägt sich die Überlastung in Überstunden (83 Prozent), Vertrauensverlust in die Politik (70
+Prozent), Burnout (66 Prozent) und Resignation (62 Prozent) nieder."
+
+**Einschränkung, die in der Berichterstattung fehlt:** Befragt wurden **1.870 Beschäftigte und
+Behördenleitungen** in Bauämtern, Bürgerbüros, Einwanderungsbehörden, Jugendämtern und
+Sozialbehörden aus **67 von 69** angeschriebenen Landkreisen und kreisfreien Städten in drei
+norddeutschen Ländern. **Es geht um die kommunale Verwaltung dort**, nicht um „die Beschäftigten"
+allgemein. Die Studie repliziert eine Erhebung in Baden-Württemberg und Rheinland-Pfalz von 2024
+(Thomann et al.).
+
+**Der Befund, der den Bund-Bayern-Post fair macht, wörtlich:** „Die Lösung sehen die Befragten vor
+allem beim Gesetzgeber auf Bundes- (68 Prozent) und Landesebene (61 Prozent); nur 6 Prozent halten
+das Problem für unlösbar."
+
+Weitere Zahlen, wörtlich oder unmittelbar daraus: hohe Arbeitsbelastung 79 Prozent, Zunahme in den
+letzten fünf Jahren 89 Prozent; steigende Fallzahlen je nach Behördenart 80 bis 95 Prozent;
+Hauptursachen mehr und neue Anforderungen 89 Prozent, mehr und komplexere Regeln und Verfahren 88
+Prozent, Personalausfälle 72, Personalmangel 60 Prozent; Reaktionen längere Bearbeitungszeiten 75
+Prozent, Streichen von Beratung 37 Prozent; 74 Prozent erleben, dass Entscheidungen häufiger
+infrage gestellt werden, 68 Prozent berichten Anfeindungen oder Übergriffe mindestens monatlich, bei
+Einwanderungsbehörden 81 Prozent.
+
+**Warum das in den Post gehört:** Wer erzählt, dass Software über Ermessensfragen entscheiden soll,
+ohne die Überlastung zu nennen, erzählt die Hälfte. Die Beschäftigten sehen den Hebel beim
+Gesetzgeber. Das erfüllt die Tonlage-Regel, eine Sache erst ernst zu nehmen und dann genau
+hinzusehen.
+
+**Sprachlicher Hinweis:** Der Schlusssatz der Zusammenfassung lautet „Die Überlastung der Verwaltung
+ist kein regionales, sondern ein strukturelles Phänomen". Als Zitat bleibt die Konstruktion stehen,
+in eigenen Sätzen bleibt sie verboten.
+
+### Zwei Curia-Routen zum Urteil T-8/24 laufen leer
+
+Versucht: `curia.europa.eu/juris/document/document.jsf?docid=289361&doclang=DE` und die
+InfoCuria-Seite zur Rechtssache. **Beide liefern 130 Kilobyte HTML, aus dem sich sechs Zeichen Text
+extrahieren lassen** („RPEX"). Es sind JavaScript-Anwendungen. Damit bleibt nur die Pressemitteilung
+176/26, die sich selbst als nicht amtlich bezeichnet.
+
+**Route für einen späteren Versuch:** EUR-Lex führt Entscheidungen der EU-Gerichte als
+CELEX-Dokumente, und die HTML-Form von EUR-Lex funktioniert von hier aus.
+
+### Googles KI-Brillen: ein Praxisbeleg für die Brillen-Kette
+
+**Quelle.** heise, „Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
+12.12.2026, 07:00. Seit Donnerstag in den USA erhältlich, mit Warby Parker und Gentle Monster
+entwickelt, Preise ab 395 US-Dollar, 30 Varianten. Ob und wann Europa folgt, ist offen. Die Lede
+sagt: „Die Datenschutzbedenken bleiben davon unberührt."
+
+**Der Satz, der unsere Kette stützt, nach dem Bericht aus dem Test von Wired:** „Bei einem
+gemeinsamen Abend mit Kollegen fielen sie zunächst nicht als Smartglasses auf." **Das ist genau der
+Befund der Civey-Umfrage** (15 Prozent trauen sich die Unterscheidung zu, 65 Prozent nicht). Daraus
+ist der heutige Kommentarvorschlag geworden.
+
+Weitere Beobachtungen aus dem Bericht, berichtet: Gemini höre nach einer Anfrage zu lange zu und
+schalte sich mitunter ungewollt in Gespräche ein; Gizmodo nennt oberflächliche Antworten und falsch
+identifizierte Gegenstände; mehrere Medien loben die Echtzeitübersetzung.
+
+### Nicht verfolgt mit Grund
+
+- **„Getty verliert", Fotonews der Woche 50/26 (heise 12.12., 10:00).** Wochenrückblick, Zeiger.
+  **Als Suchauftrag notiert:** die Getty-Entscheidung identifizieren, sie gehört zum
+  Urheberrechts-Strang.
+- **GPT-6.3 Astra (12.12., 10:42).** Produktnews.
+- **Brasilianische Digitalsteuer (12:26), Lex Netflix (17:02), Schutz-Satelliten (19:03).** Kein
+  belegter KI-Bezug für unseren Zuschnitt.
+- **„Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende" (netzpolitik
+  12.12., 08:37).** KI-Anteil nicht geprüft, der Tag ging in die Überlastungsstudie. **Notiert.**
+- **Android Auto, Android 18, OpenWrt, Xtool-Drucker.** Produkt- und Entwicklernews.
