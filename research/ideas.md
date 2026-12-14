@@ -13826,3 +13826,122 @@ identifizierte Gegenstände; mehrere Medien loben die Echtzeitübersetzung.
 - **„Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende" (netzpolitik
   12.12., 08:37).** KI-Anteil nicht geprüft, der Tag ging in die Überlastungsstudie. **Notiert.**
 - **Android Auto, Android 18, OpenWrt, Xtool-Drucker.** Produkt- und Entwicklernews.
+
+---
+
+## Recherchierte Einzelbefunde vom 14.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. **Der Kredit-Scoring-Kandidat ist fertig.**
+
+### § 37a BDSG im Gesetzestext gelesen (Kandidat seit Wochen offen, jetzt geschlossen)
+
+**Quelle.** `gesetze-im-internet.de/bdsg_2018/__37a.html`, heute gelesen. Zwei Verbindungsabbrüche
+(„Recv failure: Connection reset by peer"), im dritten Anlauf mit `--limit-rate 80k` erfolgreich.
+**Das ist dasselbe Muster wie am 23.11. und 01.12.**
+
+**Absatz 1:** Das Recht aus Artikel 22 Absatz 1 DSGVO besteht über die Ausnahmen des Artikels 22
+Absatz 2 Buchstaben a und c hinaus **nicht**, wenn Wahrscheinlichkeitswerte erstellt oder verwendet
+werden über künftiges Verhalten zum Zweck einer Vertragsentscheidung oder über „ihre Zahlungsfähig-
+und -willigkeit durch Auskunfteien und unter Einbeziehung von Informationen über Forderungen".
+
+**Absatz 2 Nummer 1, wörtlich, der Verbotskatalog:** Wahrscheinlichkeitswerte dürfen nur erstellt
+werden, wenn nicht genutzt werden „a) besondere Kategorien personenbezogener Daten im Sinne von
+Artikel 9 Absatz 1 der Verordnung (EU) 2016/679, b) das Alter, das Geschlecht, der Name der
+betroffenen Person oder personenbezogene Daten aus der Nutzung sozialer Netzwerke, c) Informationen
+über Zahlungseingänge und -ausgänge auf und von Bankkonten und d) Anschriftendaten". Nummer 2: keine
+minderjährige Person. Nummer 3: nachweisbar erheblich „unter Zugrundelegung eines wissenschaftlich
+anerkannten mathematisch-statistischen Verfahrens".
+
+**Absatz 4, die Auskunftspflicht, wörtlich:** mitzuteilen sind „1. die für die Erstellung genutzten
+personenbezogenen Daten der betroffenen Person und Kriterien, 2. die Gewichtung von Kategorien von
+Kriterien und der einzelnen Kriterien zueinander, die den Wahrscheinlichkeitswert am stärksten
+beeinflussen, 3. die Aussagekraft des konkreten Wahrscheinlichkeitswerts und 4. die erstellten
+Wahrscheinlichkeitswerte und ihre Empfänger." Die Informationen sind ein Jahr zu speichern.
+
+**Absatz 5, wörtlich, das „Was du tun kannst":** „Gegenüber einem Verantwortlichen hat die betroffene
+Person hinsichtlich der jeweiligen auf Wahrscheinlichkeitswerten nach Absatz 1 beruhenden
+Entscheidung das Recht auf Anfechtung, Darlegung des eigenen Standpunkts und Entscheidung einer
+natürlichen Person."
+
+**Offen: das Geltungsdatum.** Der vzbv schreibt „ab November 2026". Die Einzelnorm-Seite zeigt keinen
+Inkrafttretenshinweis. **Nach der Lehre vom 02.12. wird ein Geltungsdatum am Geltungsartikel
+geprüft**, hier am Änderungsgesetz (vzbv-Fußnote 6: Gesetz zur Umsetzung der Richtlinie (EU)
+2023/2225 über Verbraucherkreditverträge, BGBl. Teil I). **Erster offener Punkt. Vorher kommt kein
+Datum auf ein Blatt.**
+
+### vzbv-Bericht zum neuen Schufa-Score, im Original gelesen
+
+**Primärquelle.** „Der neue SCHUFA-Score. Alles neu oder nur anders? Beschwerden zu Transparenz und
+Nachvollziehbarkeit im neuen Scoring", Verbraucherzentrale Bundesverband, **18.06.2026**, 8 Seiten.
+Ausgewertet wurden Einzelfallschilderungen aus der Beratungspraxis der Verbraucherzentralen von
+**März bis Mai 2026**.
+`https://www.vzbv.de/sites/default/files/2026-07/26-06-03_Bericht_vzbv_Schufa-Scoring.pdf`
+
+**Einschränkung aus dem Bericht selbst, wörtlich, gehört aufs Quellenblatt:** „Rückschlüsse auf die
+Häufigkeit des Vorkommens entsprechender Fälle in der Verbraucherberatung oder in der
+Gesamtbevölkerung sind nicht möglich."
+
+**Sechs Befunde:** Score-Verschlechterungen ohne erkennbare Verhaltensänderung; fehlende
+Nachvollziehbarkeit der Bewertung; keine befriedigende Klärung im Kontakt mit der SCHUFA;
+widersprüchlich empfundene Kriterien (Umzüge, Anbieterwechsel, nicht vorhandene Kredite wirken
+negativ); Benachteiligung bestimmter Lebenssituationen, insbesondere jüngerer Personen und solcher in
+Umbruchphasen; Einschränkung des Handlungsspielraums, weil Verbraucher ihr Verhalten am Score
+ausrichten.
+
+**Panelfähige Fallzitate mit Stelle und Datum:** „Es kann nicht sein, dass man nach dem alten System
+noch hochgestuft wird, um dann einen Tag später mit dem neuen System abzustürzen."
+(Verbraucherzentrale Hessen, 24.04.2026). „Ich verfüge über jederzeit liquide Mittel von mehr als
+300.000 Euro und habe keinerlei Schulden." (Verbraucherzentrale Niedersachsen, 03.05.2026), neuer
+Score trotzdem 695. „Ohne für mich nachvollziehbare negative Veränderungen meiner finanziellen
+Situation ist mein Score […] nur noch als ‚gut' bewertet." (Verbraucherzentrale Bayern, 24.03.2026).
+**Hinweis aus Fußnote 8:** Die Zitate sind gekürzt und Rechtschreibfehler korrigiert.
+
+**Rechtliche Einordnung aus dem Bericht:** **EuGH, Erste Kammer, Urteil vom 07.12.2023, C-634/21.**
+Wenn der Score maßgeblich über einen Vertragsabschluss entscheidet, liegt eine automatisierte
+Einzelentscheidung nach Artikel 22 DSGVO vor. **Damit hat die Zeile „Schufa-Urteile" auf der offenen
+Liste ein Aktenzeichen.** Die SCHUFA speichert nach eigenen Angaben Daten zu rund 68 Millionen
+Menschen.
+
+### Keine Äußerung der Schufa zum Fairness-Befund der FOCiS-Studie
+
+Heute gesucht, **nichts gefunden**. Vorliegen nur die Zurückweisung der Schattendatenbank-Vorwürfe vom
+02.09.2026 und eine Stellungnahme zu OpenSCHUFA aus 2018. **Das ist ein Befund und gehört so aufs
+Quellenblatt**, keine Lücke der Recherche.
+
+### Damit steht der Post
+
+**Bauform: Der Widerspruch.** Panel eins der Verbotskatalog aus § 37a Absatz 2 Nummer 1, Panel zwei
+der FOCiS-Satz, dass „vordergründig neutrale Variablen stillschweigend geschützte Merkmale codieren
+können". Was du tun kannst: § 37a Absatz 5. **Zeitliche Genauigkeit ist Pflicht:** Die vzbv-Fälle
+stammen aus März bis Mai 2026 und liegen damit womöglich vor dem Geltungsbeginn des § 37a. Diese
+Reihenfolge darf der Post nicht verwischen.
+
+### Zwei dokumentierte Fehlschläge
+
+- **Bundesratsdrucksache zum VwVfG-Entwurf:** heute gesucht, **existiert noch nicht**. Der
+  Kabinettsbeschluss ist vom 09.12., die Zuleitung steht aus. Weiter beobachten.
+- **Urteil T-8/24 über EUR-Lex** (`CELEX:62024TJ0008`): **HTTP 404**. Damit sind drei Routen
+  gescheitert (zweimal Curia, einmal EUR-Lex). Der Punkt wird zurückgestuft, für unsere Posts ist das
+  Urteil nicht nötig.
+
+### Kein Kommentarvorschlag heute, mit Begründung
+
+Das 24-Stunden-Fenster enthielt Produkttests, Börsenmeldungen, Sicherheitslücken und eine Kolumne.
+Die zwei thematisch nächsten Beiträge tragen keinen geprüften Zusatz von uns: zu „Geheimdienste 2025"
+(heise 13.12., 10:43) fehlt eine eigene Primärquelle, beim Test der Überwachungskamera mit „lokaler"
+KI und Online-Zwang (16:00) müssten wir die Rechtslage erst konstruieren. **Zweiter Wochenendlauf in
+Folge mit null oder einem Vorschlag.** Falls das Muster bleibt, ist zu klären, ob am Wochenende
+ältere, dafür tragfähige Beiträge in Betracht kommen sollen.
+
+### Nicht verfolgt mit Grund
+
+- **Geheimdienste 2025 (heise 13.12., 10:43).** Primärquelle wäre der Bericht des Parlamentarischen
+  Kontrollgremiums; KI-Anteil offen. **Notiert.**
+- **Aosu Solarcam T2 Ultra mit „lokaler" KI und Online-Zwang (13.12., 16:00).** Hübscher
+  Hype-Check-Ansatz, braucht die Herstellerangabe im Original. **Notiert.**
+- **Strategiespiel mit Claude Code (17:57).** Produkt des Hauses, kein eigener Fall.
+- **OpenAI verfehlt Umsatzziele (17:39).** Unternehmensnews über US-Medien.
+- **openDECTcell mit KI nachgebaut (09:00).** Betrifft den Zuschauer nicht.
+- **Quantencomputer-Exportregeln, UKAEA-Cyberangriff, 20 Jahre Wikileaks.** Kein KI-Bezug für unseren
+  Zuschnitt.
+- **„Degitalisierung: The Day After" (netzpolitik 13.12., 08:42).** Kolumne.
