@@ -13945,3 +13945,112 @@ Folge mit null oder einem Vorschlag.** Falls das Muster bleibt, ist zu klären, 
 - **Quantencomputer-Exportregeln, UKAEA-Cyberangriff, 20 Jahre Wikileaks.** Kein KI-Bezug für unseren
   Zuschnitt.
 - **„Degitalisierung: The Day After" (netzpolitik 13.12., 08:42).** Kolumne.
+
+---
+
+## Recherchierte Einzelbefunde vom 15.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau.
+
+### Betriebsmeldung: heise sperrt die Artikelseiten
+
+**`heise.de`-Artikelseiten antworten diesem Arbeitsplatz mit HTTP 403.** Antwortkörper wörtlich:
+„Request blocked. Friendly Guard Proxy blocked this request." An zwei Artikeln geprüft. Startseite
+und RSS-Feed antworten weiter mit 200.
+
+**Vermutliche Ursache, im Feed selbst:** heise meldet am 14.12.2026, 09:50, „In eigener Sache:
+24-stündiger Captcha-Test gegen die Flut der Bot-Zugriffe". **Nicht bestätigt**, weil genau dieser
+Artikel der Sperre unterliegt.
+
+**Folge für die Arbeit:** Von heise standen heute nur Überschriften und die kurzen
+Feed-Zusammenfassungen zur Verfügung. **Die Zusammenfassungen sind als Notbehelf brauchbar** und
+stehen im Atom-Feed unter `<summary type="html">`. Für einen Kommentar reichen sie nicht, weil wir
+die Frage des Beitrags kennen müssen. Reihe der von hier aus gesperrten Hosts jetzt: weforum.org
+(403), royal.uk (403), bmi.bund.de (400), curia.europa.eu (JavaScript), heise.de-Artikel (403).
+
+### Verfassungsbeschwerde gegen das Verfassungsschutzgesetz NRW, Primärdokument gelesen
+
+**Primärquelle 1.** Verfassungsbeschwerde, **153 Seiten**, Prigge Recht (Düsseldorf) für sechs
+Beschwerdeführer, Zeichen 060/2026/SW, **14.12.2026**, an das Bundesverfassungsgericht.
+`https://digitalcourage.de/sites/default/files/2026-12/Verfassungsbeschwerde_VSG_NRW_anonymisiert.pdf`
+
+Beschwerdeführer: Dr. Jasper Prigge (Rechtsanwalt), Rena Tangens und Padeluun (Digitalcourage e.V.),
+„Werner" (Rote Hilfe e.V.), ein Gemeindepfarrer, Sebastian Weiermann (Journalist).
+
+Antrag wörtlich: die „§§ 6 Abs. 4 Satz 1 und 2, 20, 24 Abs. 3 i.V.m. 6 Abs. 7, 26 und 36 des
+Gesetzes über den Verfassungsschutz in Nordrhein-Westfalen […] in der Fassung des Gesetzes zur
+Neuverkündung des Verfassungsschutzgesetzes Nordrhein-Westfalen und zur Änderung weiterer Gesetze
+(GV. NRW 2025, Nr. 45 vom 8. Dezember 2025, S. 988 ff.) für nichtig zu erklären."
+
+Vorbemerkung wörtlich: „Mit der zum 1. April 2026 in Kraft getretenen Neufassung des
+nordrhein-westfälischen Verfassungsschutzgesetzes wurden die Befugnisse des Landesverfassungsschutzes
+erheblich ausgeweitet. Die Verfassungsbeschwerde richtet sich insbesondere gegen den automatisierten
+Zugriff auf Daten aus dem Internet (§ 6 Abs. 4 VSG NRW), die Nutzung privater und öffentlicher
+Überwachungskameras (§ 20 VSG NRW), die Verarbeitung von Daten unbeteiligter Personen, den Einsatz
+künstlicher Intelligenz zur Datenanalyse (§ 26 VSG NRW) sowie die Weitergabe personenbezogener Daten
+zum Training solcher Systeme (§ 36 VSG NRW)."
+
+**Der panelfähige Alltagssatz, wörtlich:** „Damit wird aus den dezentral betriebenen Kamerasystemen
+von Verkehrsbetrieben, Geschäften, Tankstellen, öffentlichen Einrichtungen und weiteren Stellen ein
+zentralisiertes Netz potenzieller nachrichtendienstlicher Videoüberwachung geschaffen, das gerade in
+Städten flächendeckende Ausmaße annehmen kann."
+
+**Noch zu lesen, aus dem Inhaltsverzeichnis:** Abschnitt 4 b) „Risiken des Einsatzes von KI-Software"
+mit „Strukturelle Fehleranfälligkeit der Systeme" und „Auslagerung an private Unternehmen";
+Abschnitt 3 mit Stellungnahmen von Prof. Dr. Mark A. Zöller, Deutschem Anwaltverein, Prof. Dr.
+Markus Löffelmann und der LDI NRW; Abschnitt 7 zu § 36 (Übermittlung von Daten zu Trainingszwecken,
+Seiten 147 bis 151).
+
+**Primärquelle 2.** `https://digitalcourage.de/verfassungsschutzgesetz-nrw`, heute gelesen.
+Panelfähige Zitate: Rena Tangens, „Mit diesem Gesetz hat NRW die Voraussetzungen für eine nahezu
+flächendeckende Überwachung des öffentlichen Raums geschaffen." Dr. Jasper Prigge, „Das
+Mandatsgeheimnis ist eine Errungenschaft des Rechtsstaats und darf nicht durch eine flächendeckende
+Überwachung entwertet werden." Die Seite nennt als Status, dass die Beschwerde am 14.12.2026
+eingereicht wurde; **ein Aktenzeichen des Gerichts gibt es noch nicht** („Aktenzeichen: – folgt –").
+
+**Einordnung, die aufs Quellenblatt gehört:** Das Dokument ist der Schriftsatz einer Partei, keine
+neutrale Darstellung. **Der Gesetzestext selbst ist nicht gelesen**, erster offener Punkt, Route
+`recht.nrw.de`.
+
+**Wo die Berichterstattung weiter geht als das Dokument:** netzpolitik (14.12., 08:54, Martin
+Schwarzbeck) nennt die Firma Palantir als Beispiel für solche Datenanalysesysteme. An der gelesenen
+Stelle der Verfassungsbeschwerde steht kein Firmenname. **Der Name bleibt draußen**, solange er nicht
+im Dokument oder im Gesetz belegt ist. netzpolitik nennt außerdem, dass BND und Bundesamt für
+Verfassungsschutz am 13. November ein ähnliches Kamerazugriffsrecht bekommen hätten, **berichtet**,
+und zitiert einen Digitalcourage-Sprecher zu Kamerabrillen. Daraus ist der heutige
+Kommentarvorschlag geworden.
+
+**Säule:** Betrifft dich direkt. **Bauform:** Der Fall, erzählt an der Kamera an der Tankstelle.
+
+### Telekom übersetzt Telefonate live (ungeprüft)
+
+Nach der Feed-Zusammenfassung von heise (14.12.2026, 06:55) kann bei der Telekom „ab Dienstag" ein
+KI-Assistent gebucht werden, der Telefonate live übersetzt, nach der Überschrift kostenlos bis Juni
+2027. **Der Artikel ist wegen der Sperre nicht lesbar.** Die Medieninformationen von `telekom.com`
+führen den Start heute noch nicht.
+
+**Warum der Kandidat trägt:** Betroffen ist auch die Gegenseite des Gesprächs. Für sie stellt sich
+Artikel 50 Absatz 1 KI-VO (Unterrichtung über die Interaktion mit einem KI-System) und die Frage,
+wo das Gespräch verarbeitet wird. **Belastbarkeit: ungeprüft.** Mitteilung morgen holen.
+
+### § 37a BDSG: Geltungsdatum weiter offen, Stand der Prüfung
+
+Die Rahmenseite des BDSG (`gesetze-im-internet.de/bdsg_2018/BJNR209710017.html`, heute nach zwei
+Verbindungsabbrüchen mit `--limit-rate 60k` geholt) nennt als Vollzitat die Änderung „durch Artikel 3
+des Gesetzes vom 3. Juli 2026 (BGBl. 2026 I Nr. 199)", als Stand „Zuletzt geändert durch Art. 3 G v.
+12.5.2026 I Nr. 139" und den Hinweis, die Änderung vom 03.07.2026 sei „textlich nachgewiesen,
+dokumentarisch noch nicht abschließend bearbeitet". **Die Anwendungsfußnote des BDSG nennt § 37a
+nicht.** Nächster Schritt: BGBl. 2026 I Nr. 199 über `recht.bund.de`.
+
+### Nicht verfolgt mit Grund
+
+- **AWS und die Regeln für KI-Agenten (heise 14.12., 12:33), Kommentar „Agentensturm auf Europa"
+  (10:20).** Branchen- und Meinungsstücke nach der Zusammenfassung, Artikel gesperrt.
+- **AOK wertet Krankschreibungen zu „GTA 6" aus (heise 14.12., 09:50).** KI-Anteil nicht erkennbar.
+  **Notiert**, weil eine Kasse, die Fehlzeiten auswertet, in unser Feld fallen kann.
+- **Verwaltungsgericht Berlin zu Demo-Plakaten (netzpolitik 14.12., 11:52).** Gerichtsentscheidung,
+  KI-Anteil nicht belegt. **Notiert.**
+- **GSM-Aus in Frankreich, Akira-Takedown, Euro-Banknoten, iOS 27.3, Apple-Verfahren, Wero bei
+  Edeka.** Kein KI-Bezug für unseren Zuschnitt.
+- **Geländewagen, Volkswagen in Indien, Bahnchefin, Parkgebühren, Ferrari.** Fahrzeug- und
+  Verkehrsthemen, teils Tabu.
