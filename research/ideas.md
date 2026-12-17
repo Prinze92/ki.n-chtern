@@ -14054,3 +14054,97 @@ nicht.** Nächster Schritt: BGBl. 2026 I Nr. 199 über `recht.bund.de`.
   Edeka.** Kein KI-Bezug für unseren Zuschnitt.
 - **Geländewagen, Volkswagen in Indien, Bahnchefin, Parkgebühren, Ferrari.** Fahrzeug- und
   Verkehrsthemen, teils Tabu.
+
+---
+
+## Recherchierte Einzelbefunde vom 16.12.2026
+
+Lauf durch einen Neustart unterbrochen, am Morgen des 17.12. nachgeholt. Rückstau 4, kein Neubau.
+
+### VSG NRW: der Normtext ist gelesen, erster offener Punkt geschlossen
+
+**Primärquelle.** GV. NRW. 2025 Nr. 46 vom 08.12.2025, S. 988, Gesetz zur Neuverkündung des
+Verfassungsschutzgesetzes Nordrhein-Westfalen vom 18. November 2025, Volltext als HTML.
+`https://recht.nrw.de/gvnrw/2025-s988`. **Belastbar**, amtliches Verkündungsblatt.
+
+**§ 20 Absatz 1 wörtlich:** „Die Verfassungsschutzbehörde darf zur Aufklärung mindestens erheblich
+beobachtungsbedürftiger Bestrebungen und Tätigkeiten verfügbare private und öffentliche Einrichtungen
+zur Videobeobachtung des öffentlich zugänglichen Raums in Echtzeit punktuell unentgeltlich mitnutzen.
+Die eine Einrichtung betreibenden oder verfügungsberechtigten Personen haben den Bediensteten der
+Verfassungsschutzbehörde auf Verlangen Zutritt zu den Räumlichkeiten, in denen sich die Einrichtung
+befindet, zu gewähren und die Mitbenutzung der Einrichtung zu dulden."
+
+**§ 20 Absatz 2:** Betreiber können verpflichtet werden, „Bild- und Tonaufzeichnungen unentgeltlich in
+Echtzeit auszuleiten und Aufzeichnungen zu übermitteln"; die Pflicht darf sich „auch auf Daten
+beziehen, die bis zu einem Jahr vor dem Anordnungszeitpunkt liegen". **Absatz 3:** Maßnahmen nach
+Absatz 2 brauchen eine richterliche Anordnung, höchstens sechs Monate, verlängerbar.
+
+**§ 26 Absatz 2 wörtlich:** „Die Verfassungsschutzbehörde darf zur Filterung, Sortierung und
+Priorisierung bei ihr vorhandener personenbezogener Daten Systeme mit mathematisch-statistischen
+Verfahren, wie maschinellem Lernen und künstlicher Intelligenz, nutzen, wenn dies zur Aufklärung
+bestimmter beobachtungsbedürftiger Bestrebungen oder Tätigkeiten im Sinne des § 3 Absatz 1 im Einzelfall
+erforderlich ist." Dazu drei Schranken im selben Absatz: „Der Einsatz selbst weiter lernender Systeme
+ist unzulässig.", „Eine Verknüpfung der Analysesysteme mit dem Internet erfolgt nicht." und der
+Ausschluss von Daten aus § 10 Absatz 1 Nummer 15.
+
+**§ 26 Absatz 6**, Training: zulässig auf „allgemein zugängliche und bei ihr vorhandene personenbezogene
+Daten", wenn unveränderte Daten gebraucht werden oder eine Anonymisierung nur mit unverhältnismäßigem
+Aufwand möglich wäre. Satz 3 wörtlich: „Die Daten sind so auszuwählen, dass statistische Verzerrungen
+und diskriminierende Verarbeitungsprozesse möglichst vermieden werden." **Das Wort „möglichst" ist die
+Stelle, an der die Vorschrift weich wird.** Satz 4: Analyseergebnisse dürfen nur als Trainingsdaten
+dienen, wenn sie vorher „durch qualifizierte Mitarbeiterinnen oder Mitarbeiter der
+Verfassungsschutzbehörde geprüft und nachvollzogen worden sind".
+
+**§ 26 Absatz 8 Satz 1 und 2**, die stärkste Entlastung im Gesetz: „Automatisierte Entscheidungen auf
+Basis der nach den Absätzen 1 bis 3 ermittelten Daten, insbesondere zum Einsatz nachrichtendienstlicher
+Mittel, sind ausgeschlossen. Die Letztbewertung der Analyseergebnisse obliegt einer Mitarbeiterin oder
+einem Mitarbeiter der Verfassungsschutzbehörde." **Das gehört mit aufs Blatt**, sonst erzählt der Post
+die Hälfte.
+
+**§ 36 Absatz 1:** Übermittlung personenbezogener Daten zum Zweck des § 26 Absatz 6 „an öffentliche oder
+nichtöffentliche Stellen". Absatz 2: nur an Amtsträger oder zur Geheimhaltung Verpflichtete, die
+empfangende Stelle muss nach Verwendung löschen und die Löschung schriftlich bestätigen, „die
+elektronische Form ist ausgeschlossen". Absatz 3: Daten aus richterlich angeordneten
+nachrichtendienstlichen Mitteln dürfen nicht übermittelt werden.
+
+**§ 6 Absatz 4:** automatisierte Erhebung und Durchsicht elektronischer Speichermedien, dazu KI-Systeme
+„im Einzelfall zur Filterung, Sortierung und Priorisierung der nicht mit nachrichtendienstlichen
+Mitteln zu erhebenden personenbezogenen Daten". Auch hier: „Der Einsatz selbst weiter lernender Systeme
+ist unzulässig." und „Eine Online-Durchsuchung ist ausgeschlossen."
+
+**Folge für den Post:** Der Kandidat ist am Primärdokument fertig. Der Firmenname aus der
+Berichterstattung bleibt draußen; das Gesetz sagt „nichtöffentliche Stellen", und das ist belegt.
+
+### Gesundheits-KI und das Forschungsdatenzentrum Gesundheit
+
+Nach dem KI-Update von heise (16.12.2026, 15:00) warb Robert Heinrich vom Bundesdigitalministerium auf
+dem Nationalen Digital Health Symposium für eine Gesundheits-KI aus Deutschland, gestützt auf die Daten
+der gesetzlich Versicherten beim Forschungsdatenzentrum Gesundheit. Zitat im Bericht: „Daten fließen
+nur, wenn Menschen vertrauen." **Belastbarkeit: berichtet**, keine verlinkte Primärquelle.
+
+**Geprüft:** Das FDZ Gesundheit sitzt am BfArM und führt Seiten zu Abrechnungsdaten und zu Daten aus der
+elektronischen Patientenakte (`https://www.forschungsdatenzentrum-gesundheit.de/`, heute gelesen).
+
+**Nicht belegt und deshalb gesperrt für Blätter:** „fast die Hälfte der Menschen in Deutschland fragt
+KI-Chatbots nach Gesundheitsthemen" (keine Fundstelle im Bericht) und die Zahl 75 Millionen Versicherte.
+Offen außerdem Rechtsgrundlage, Zweckbindung und Widerspruchsmöglichkeit.
+
+### Betriebsmeldung: heise ist wieder lesbar
+
+Ein Artikel liefert wieder HTTP 200 und 18.184 Zeichen Text. **Die Sperre vom 15.12. ist aufgehoben**
+und hat etwa einen Tag gehalten. Der Zusammenhang mit dem angekündigten 24-stündigen Captcha-Test
+bleibt **unbestätigt**. **Eigener Verfahrensfehler dabei:** Beim ersten Prüfversuch habe ich eine URL
+geraten und HTTP 404 bekommen, also die falsche Seite statt einer gesperrten. Erst der zweite Versuch
+mit der Feed-URL war aussagekräftig.
+
+**Neue Route:** `recht.nrw.de` liefert Verkündungsblätter als HTML im Volltext, ohne Ratenbegrenzung.
+
+### Nicht verfolgt mit Grund
+
+- **UN-Klimakonferenz und KI (netzpolitik 15.12.).** Internationale Verhandlung, kein konkreter Fall.
+- **Meta-Millionenstrafe in Frankreich wegen verhinderter Werbeprüfung (heise 15.12.).** Plattform-
+  und Werbeaufsicht, kein KI-Bezug.
+- **Verwaltungsgericht Berlin zu Demo-Fotos (netzpolitik 14.12.).** Urteil nicht gelesen, KI-Bezug nicht
+  belegt. Taugt als Kommentaranlass, nicht als Post.
+- **Apple Private Cloud Compute, heise+ Beiträge hinter der Schranke, Fahrzeugthemen.** Produktnews,
+  nicht lesbar oder Tabu.
