@@ -14148,3 +14148,95 @@ mit der Feed-URL war aussagekräftig.
   belegt. Taugt als Kommentaranlass, nicht als Post.
 - **Apple Private Cloud Compute, heise+ Beiträge hinter der Schranke, Fahrzeugthemen.** Produktnews,
   nicht lesbar oder Tabu.
+
+---
+
+## Recherchierte Einzelbefunde vom 17.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertsechster Tag.
+
+### FTC gegen Google: eine Milliarde Dollar wegen KI für Kinder
+
+**Berichtet.** heise online, 16.12.2026, 22:35 Uhr. Die FTC und Google haben sich auf einen
+gerichtlichen Vergleich über eine Milliarde US-Dollar verständigt; Google soll Kindern ohne Zustimmung
+der Erziehungsberechtigten KI zugeschoben haben, in der Suchmaschine und als Chatbot Gemini, und dabei
+die für Jugendliche gedachte Variante ausgespielt haben. Auflagen laut Bericht: Eltern und Schulen
+müssen beides abschalten können, ohne Einwilligung gesammelte Kinderdaten sind zu löschen, höhere
+Preise für den sprachmodellfreien Suchmodus sind untersagt. Verfahren FTC v Google, N.D. Cal.,
+Az. 5:26-cv-16100.
+
+**Die Primärquelle ist nicht erreichbar.** `ftc.gov` antwortet auf der Übersicht der Pressemitteilungen
+mit HTTP 403 und „Apologies; the page you are requesting is currently unavailable. The request resembles
+an abusive automated request.", auf der aus dem Artikel übernommenen Mitteilungs-URL mit HTTP 404 und
+„Page Not Found". Zwei Versuche. **Bis die Mitteilung oder der Stipulated Order vorliegt, kommt die
+Milliarde auf kein Blatt.** Route: CourtListener über das Aktenzeichen.
+
+**Geprüft und belastbar ist die europäische Entsprechung.** Artikel 8 Absatz 1 DSGVO, heute im Volltext
+bei EUR-Lex gelesen (`CELEX:32016R0679`), wörtlich: „Hat das Kind noch nicht das sechzehnte Lebensjahr
+vollendet, so ist diese Verarbeitung nur rechtmäßig, sofern und soweit diese Einwilligung durch den
+Träger der elterlichen Verantwortung für das Kind oder mit dessen Zustimmung erteilt wird." Dazu die
+Öffnungsklausel: „Die Mitgliedstaaten können durch Rechtsvorschriften zu diesen Zwecken eine niedrigere
+Altersgrenze vorsehen, die jedoch nicht unter dem vollendeten dreizehnten Lebensjahr liegen darf."
+**Offen:** ob Deutschland davon Gebrauch gemacht hat.
+
+### Rechenzentrumsausbau: drei Analysen, alle in dieselbe Richtung
+
+**Berichtet**, netzpolitik.org 16.12.2026, 12:53 Uhr. Die Analysen selbst sind nicht im Original
+gelesen.
+
+- **Investigate Europe mit Data for Good und Hubblo:** Datenbank zu mehr als 2.900 aktiven und
+  geplanten Rechenzentren in 32 Ländern. Strombedarf heute etwa 77 TWh im Jahr, bei Realisierung aller
+  Projekte 733 TWh. Treibhausgase von etwa 17 auf 130 Millionen Tonnen. 76 Hyperscaler stehen für ein
+  Drittel der Emissionen, die Hälfte davon wird von oder für Amazon, Google, Microsoft und Meta
+  betrieben. **Methodische Einschränkung, die der Bericht selbst nennt:** Wo Daten fehlten, wurde
+  geschätzt, und das war häufig der Fall.
+- **Deutschlandbezug:** „In Deutschland lägen die Hälfte der geplanten 113 neuen Standorte in Regionen
+  mit hohem Wasserstress." Europaweit liegt mehr als ein Viertel der geplanten Standorte in Regionen mit
+  hohem oder extremem Wasserstress, mit saisonalem Stress ein Drittel.
+- **Green Web Foundation mit Beyond Fossil Fuels:** rechnet vom Verdreifachungsziel der EU aus,
+  Kapazität heute 16,76 Gigawatt und 119 TWh, nach Verdreifachung 358 TWh. Mehrkosten für Europa
+  mindestens 73,45 Milliarden Euro, darunter 44 Milliarden für fossile Importe und 28,7 Milliarden für
+  das Stromnetz.
+- **Greenpeace-Ranking zu 33 deutschen Großprojekten ab 100 Megawatt:** 25 mit erheblichen Mängeln, nur
+  zwei vertretbar (Schwarz Digits in Lübbenau mit 2,2 und mainHub in Nauen mit 2,4), keines gut, 16
+  sollten gestoppt werden, sechs gänzlich untragbar. Durchschnitt im Bereich Governance 4,0 von 5.
+  Wörtlich: „Viele Betreiber legen zentrale Angaben zu Strom, Kühlung oder Abwärme nicht offen,
+  Beteiligungsformate für die Bevölkerung fehlen vielerorts." Keines der neun Mega-Projekte von Amazon
+  Web Services, Microsoft und Google kommt über „gravierende Mängel" hinaus.
+
+**Verhältnis zu Post 27.** Post 27 nennt 105 Standorte mit Stand 27.08.2026 aus dem Datensatz von
+AlgorithmWatch und Partnern, Investigate Europe kommt auf 113 geplante neue Standorte. **Kein
+Widerspruch**, anderer Datensatz und späterer Zeitpunkt, und Post 27 nennt seinen Stand. **Aber ein
+Alterungssignal:** Je länger der Post liegt, desto eher hält jemand die neuere Zahl daneben. Der fertige
+Post wird hier nicht angefasst, die Entscheidung liegt beim Kanalinhaber.
+
+### Irische Datenschutzbehörde, Zweifel von zwei UN-Sonderberichterstatterinnen
+
+**Berichtet**, netzpolitik.org 16.12.2026, 17:35 Uhr. Margaret Satterthwaite und Ana Brian Nougrères
+haben die irische Regierung im Oktober schriftlich auf Zweifel an der Unabhängigkeit der Data Protection
+Commission hingewiesen. Anlass sind der Wechsel einer früheren Meta-Lobbyistin in die Behördenspitze und
+der Wechsel der früheren Leiterin in eine Kanzlei, die Meta gegen die Behörde vertreten hat. Die irische
+Regierung weist das zurück und spricht von einem „robusten und wirksamen gesetzlichen Rahmen für den
+Datenschutz". **Brief und Antwort sind nicht im Original gelesen**, Route ist die
+Kommunikationsdatenbank der UN-Sonderverfahren.
+
+**Bezug zu Post 28:** Der Post stützt sich auf die irische Gesellschaft von OpenAI, und diese Zuordnung
+ist dort als berichtet gekennzeichnet, weil die OpenAI-Richtlinien mit HTTP 403 antworten. **Deshalb
+heute kein Kommentar unter diesem Beitrag.**
+
+### Betriebsmeldung
+
+**Neuer gesperrter Host: `ftc.gov`** (403 auf der Übersicht, 404 auf der Einzelmitteilung).
+Liste jetzt: weforum.org, royal.uk, bmi.bund.de, curia.europa.eu, ftc.gov. **Die heise-Sperre bleibt
+aufgehoben.** `eur-lex.europa.eu` und `netzpolitik.org` antworten normal.
+
+### Nicht verfolgt mit Grund
+
+- **Vier US-Bundesstaaten klagen auf Schutz vor KI-Katastrophen (heise 16.12.).** US-Verfahren,
+  Klageschrift nicht gelesen.
+- **KI errät iPhone-Code aus Tippbewegungen (heise 16.12.).** **Prüfauftrag notiert.** Ohne gelesene
+  Studie und belegte Trefferquote wäre ein Post dazu Angstmache.
+- **Datenabfluss bei einem Abrechnungsdienstleister im Gesundheitswesen (heise 16.12.).** Kein
+  erkennbarer KI-Anteil, passt aber zum Gesundheits-KI-Kandidaten vom 16.12.
+- **Dobrindt und die Informationsfreiheit, Hackerparagraph, Kopierschutz, Prepper, Chipdiebstahl.**
+  Kein KI-Bezug oder kein konkreter Fall.
