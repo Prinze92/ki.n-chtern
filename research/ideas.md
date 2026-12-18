@@ -14240,3 +14240,117 @@ aufgehoben.** `eur-lex.europa.eu` und `netzpolitik.org` antworten normal.
   erkennbarer KI-Anteil, passt aber zum Gesundheits-KI-Kandidaten vom 16.12.
 - **Dobrindt und die Informationsfreiheit, Hackerparagraph, Kopierschutz, Prepper, Chipdiebstahl.**
   Kein KI-Bezug oder kein konkreter Fall.
+
+---
+
+## Recherchierte Einzelbefunde vom 18.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertsiebter Tag.
+
+### TikTok, 1,91 Milliarden Euro, Primärquelle liegt vor
+
+**Belastbar.** Pressemitteilung der Europäischen Kommission IP/26/2854 vom 17.12.2026, deutsche und
+englische Fassung heute gelesen. Zugriff über die Presscorner-Schnittstelle, siehe Betriebsmeldung.
+
+Zahlen aus der Mitteilung: **1,91 Milliarden Euro** Geldbuße nach dem Gesetz über digitale Dienste,
+**189 Millionen Nutzer in der EU**, Nutzer können „problemlos mehr als 500 Videos pro Tag ansehen",
+**15 Prozent der Minderjährigen** verbringen mehr als vier Stunden am Tag auf der Plattform, **29
+Prozent der 13- bis 17-Jährigen** verbringen deutlich mehr Zeit als beabsichtigt und loggen sich oft
+nachts ein. Der Verstoß dauerte mindestens bis August 2026. Aktionsplan fällig bis **Ende Mai 2027**.
+
+Abhilfe laut Mitteilung: Design ändern, unendliches Scrollen abschalten, wirksame Bildschirmpausen,
+nächtliche Nutzung durch Minderjährige verhindern. Rechtsgrundlage: Artikel 34 und 35 DSA. Verfahren
+eröffnet am 19.02.2024, vorläufige Erkenntnisse am 06.02.2026. Untersuchung mit dem Europäischen Zentrum
+für algorithmische Transparenz.
+
+**Zwei Punkte, die in der Berichterstattung untergehen.** Die Kommission hat „mildernde Umstände, die
+TikTok zugutekommen, wie die Neuheit des Gesetzes über digitale Dienste" berücksichtigt. Und die
+Entscheidung selbst ist **noch nicht veröffentlicht**, die Kommission will sie „rechtzeitig"
+veröffentlichen, nach Prüfung der Vertraulichkeitsanträge. **Die Begründung ist also nicht nachlesbar.**
+
+**Achtung beim Panel:** Die deutsche Fassung ist maschinell übersetzt, erkennbar an „unendlichen
+Schriftrolle" und „EU-Verwender". **Verbindlich ist die englische Fassung**, etwa: „TikTok's design
+features such as infinite scroll, autoplay, short videos and highly personalised feeds reinforce the
+excessive and compulsive use of its service, making it extremely difficult for many users to
+disengage." Saubere deutsche Alternative aus derselben Mitteilung: „TikTok hat 189 Millionen Nutzer in
+der EU, von denen ein erheblicher Teil minderjährig ist."
+
+### Quality Jobs Act: algorithmisches Management am Arbeitsplatz
+
+**Berichtet**, netzpolitik.org 17.12.2026, 13:59 Uhr. Vorschlag der EU-Kommission vom 15.12.2026 für
+eine Richtlinie, die algorithmische Managementsysteme regelt. Nach Angaben der Kommission sind **22
+Prozent der Arbeitnehmerinnen und Arbeitnehmer in der EU, also 48 Millionen Menschen**, heute schon
+betroffen.
+
+**Inhalt nach dem Bericht:** Eine algorithmische Entscheidung allein darf nicht zu einer Kündigung oder
+zu wesentlichen Disziplinarmaßnahmen führen, ein Mensch hat das letzte Wort. Verboten werden sollen
+Rückschlüsse auf politische Meinung, Glauben oder Gesundheitszustand, die Vorhersage individuellen
+Verhaltens und die Verarbeitung von Gehirndaten. Erklärung und menschliche Überprüfung nur bei
+„erheblichen" Auswirkungen. Beteiligung der Personalvertretung zwingend nur in der öffentlichen
+Verwaltung. Biometrische Identitätsprüfung bleibt erlaubt für Gesundheit und Sicherheit oder gegen
+„unbefugten Zugriff auf die Räumlichkeiten, Daten oder sonstigen Vermögenswerte des Arbeitgebers".
+
+**Das Beispiel der Kommissarin Roxana Mînzatu, zitiert im Bericht:** „Stellen wir uns vor, dass ein
+Förderband in einer Fabrik 20 Minuten lang ausfällt. Ein Lagerarbeiter verpackt aufgrund dieses
+technischen Problems weniger Pakete, seine Leistungspunktzahl sinkt und er verliert seinen Bonus. Das
+System zählte zwar die Pakete, aber es übersah, was sich vor Ort an diesem Tag abspielte." **Das ist das
+Leitprinzip in einem Absatz.**
+
+**Kritik aus dem Parlament**, alles Wertungen und als solche zu kennzeichnen: Gaby Bischoff (SPD) fragt,
+„Warum soll eine Beschäftigte in einem Warenlager schlechter vor algorithmischer Überwachung und
+Diskriminierung geschützt sein als ein Lieferdienstfahrer?" und vermisst die Verbote zu privaten
+Gesprächen und zum psychischen Zustand. Kim Van Sparrentak (Grüne) lobt das Verbot automatisierter
+Kündigungen, fordert vollständige Transparenz. EGB-Generalsekretärin Esther Lynch sagt, die Regel
+bedeute lediglich, dass man noch nicht die Grenze zu einem „Orwellschen Albtraum" überschritten habe.
+
+**Der Vorschlagstext fehlt.** Der im Artikel verlinkte Dokumentenpfad der Generaldirektion Beschäftigung
+antwortete erst mit HTTP 429 und beim zweiten Versuch mit der Startseite statt mit dem Dokument. EUR-Lex
+antwortet heute gar nicht. **Kursierende Nummer COM(2026) 1190 final, 2026/0400 (COD), Strasbourg
+15.12.2026, stammt aus einer PDF-Kopie auf einer Drittseite und ist ungeprüft.** Nur als Suchhilfe
+notiert, nicht als Fundstelle.
+
+### BGH legt dem EuGH den Laion-Fall vor
+
+**Berichtet**, heise online 17.12.2026, 18:04 Uhr, dpa. Der Bundesgerichtshof hat den Streit zwischen dem
+Fotografen Robert Kneschke und dem Hamburger Verein Laion dem EuGH vorgelegt und das Verfahren
+ausgesetzt. Der Laion-Datensatz enthält **5,85 Milliarden Text-Bild-Paare** und besteht aus URL-Listen,
+nicht aus Bilddateien; für die Prüfung mussten Vorschauen heruntergeladen, analysiert und gelöscht
+werden. Vorinstanzen Landgericht und Oberlandesgericht Hamburg haben die Klage abgewiesen.
+
+**Vorlagefragen nach dem Bericht:** ob der automatisierte Abgleich von Bild und Beschreibung wirklich
+Text und Data Mining ist, und unter welchen Voraussetzungen ein Nutzungsvorbehalt greift.
+
+**Gegenstimmen stehen schon im Bericht:** Jenia Jitsev von Laion warnt, bei einem Erfolg der Klage werde
+die Grundlagenforschung angreifbar. Der Berufsverband Freier Fotografen und Filmgestalter hält dagegen:
+„Bilder sind unsere Ware." Und fordert ein Opt-in-Verfahren sowie eine Transparenzpflicht.
+
+**Fehlt:** Aktenzeichen und Wortlaut der Vorlagefragen. `bundesgerichtshof.de` hat die Verbindung
+dreimal zurückgesetzt, auch gedrosselt auf 80 Kilobyte pro Sekunde. **Ohne Wortlaut kein Panel.**
+
+### Betriebsmeldungen
+
+**EUR-Lex fällt heute aus.** Vier Anfragen, darunter zweimal die DSGVO, die gestern in einem Durchgang
+864 Kilobyte lieferte. Jedes Mal HTTP 202 und null Byte, auch nach Pausen. Folge: Artikel 22 DSGVO
+ungeprüft, deshalb kein Kommentar zum Quality Jobs Act.
+
+**`bundesgerichtshof.de`: Connection reset, dreimal, auch gedrosselt.** Anders als bei
+`gesetze-im-internet.de` hilft Drosseln hier nicht.
+
+**Neue Route, die bleibt: die Presscorner-Schnittstelle der EU-Kommission.** Die Webseiten sind ohne
+JavaScript leer, aber
+`ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2854&language=de` liefert JSON, und
+das Feld `htmlContent` enthält die vollständige Mitteilung. Sprachcode austauschbar, `language=en` für
+die verbindliche Fassung. **Damit sind Kommissionsmitteilungen ab sofort erreichbar.**
+
+### Nicht verfolgt mit Grund
+
+- **Meta schränkt Instagram und Facebook für Teenager in den USA ein (heise 18.12., 05:34).** Zu spät
+  für die Primärquelle. **Morgen prüfen.**
+- **Forschende klagen gegen Zalando wegen DSA-Datenzugang (netzpolitik 17.12.).** Kein KI-Bezug im Kern,
+  **notiert**.
+- **Frankreichs Social-Media-Verbot (netzpolitik und heise 17.12.).** Ausland, Umsetzung offen,
+  **notiert** wegen der Altersfrage.
+- **Ionos-Angriff mit befürchtetem Identitätsmissbrauch bei Ärzten, Ransomware im Gesundheitswesen
+  (heise 17.12.).** Kein KI-Anteil, **notiert** für den Gesundheitsdaten-Strang.
+- **KI-Patente in der Medizin, Metas Video-KI, Googles Dialog-KI, TKG-Novelle, Gencarelli-Personalie.**
+  Statistik, Produktnews oder ohne KI-Bezug.
