@@ -14354,3 +14354,106 @@ die verbindliche Fassung. **Damit sind Kommissionsmitteilungen ab sofort erreich
   (heise 17.12.).** Kein KI-Anteil, **notiert** für den Gesundheitsdaten-Strang.
 - **KI-Patente in der Medizin, Metas Video-KI, Googles Dialog-KI, TKG-Novelle, Gencarelli-Personalie.**
   Statistik, Produktnews oder ohne KI-Bezug.
+
+---
+
+## Recherchierte Einzelbefunde vom 19.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertachter Tag. Nachrichtenarmer Tag, Ertrag aus den
+offenen Punkten.
+
+### BGH legt dem EuGH den Laion-Fall vor, Primärquelle liegt vor
+
+**Belastbar.** Pressemitteilung des Bundesgerichtshofs **Nr. 255/2026 vom 17.12.2026**, Beschluss vom
+17. Dezember 2026, **Az. I ZR 281/25**, heute im Original gelesen.
+`https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html`
+Vorinstanzen: LG Hamburg, Urteil vom 27.09.2024, 310 O 227/23; OLG Hamburg, Urteil vom 10.12.2025,
+5 U 104/24. Beide wiesen die Klage ab, gestützt auf §§ 44b und 60d UrhG.
+
+**Sachverhalt nach der Mitteilung.** Der Beklagte griff auf einen bestehenden US-Datensatz zurück,
+extrahierte die Bild-URLs, lud die Bilder herunter und prüfte per Software, ob die vorhandene
+Beschreibung zum Bildinhalt passt. Nicht passende Bilder wurden herausgefiltert, von den übrigen nur
+Metadaten in den neuen Datensatz übernommen. **Die Bilder selbst sind nicht enthalten.** Umfang: 5,85
+Milliarden Bild-Text-Paare. Downloads in der zweiten Jahreshälfte 2021. Erfasst wurde dabei das
+Vorschaubild einer Fotografie des Klägers auf der Webseite einer Bildagentur.
+
+**Der entscheidende Satz, wörtlich aus der Mitteilung:** Die Bildagentur hatte auf ihrer Webseite den
+Zugriff durch „automated programs, applets, bots or the like" untersagt.
+
+**Die Norm, heute an `gesetze-im-internet.de/urhg/__44b.html` gegengeprüft** (erster Versuch Connection
+reset, zweiter mit 70 Kilobyte pro Sekunde erfolgreich), § 44b Absatz 3 wörtlich: „Nutzungen nach
+Absatz 2 Satz 1 sind nur zulässig, wenn der Rechtsinhaber sich diese nicht vorbehalten hat. Ein
+Nutzungsvorbehalt bei online zugänglichen Werken ist nur dann wirksam, wenn er in maschinenlesbarer Form
+erfolgt." **Stimmt mit dem Auszug in der Pressemitteilung überein. Das ist das Beleg-Panel.**
+
+**Die Vorlagefragen, zusammengefasst nach der Mitteilung.** Ob der automatisierte Abgleich von Lichtbild
+und Beschreibung überhaupt Text und Data Mining nach Art. 2 Nr. 2 der Richtlinie (EU) 2019/790 ist. Ob
+auch Inhaber einfacher Nutzungsrechte, hier die Bildagentur, einen Nutzungsvorbehalt erklären können. Ob
+Vorbehalte wirksam sind, wenn sie „zwar eindeutig, aber nicht ausdrücklich den Zweck des Text und Data
+Minings erfassen". Ob ein Vorbehalt bei online veröffentlichten Inhalten nur maschinenlesbar wirksam ist
+und was Maschinenlesbarkeit bedeutet. Ob der Abgleich wissenschaftlicher Forschung nach Art. 3 Abs. 1
+dient. Und wann ein Unternehmen bestimmenden Einfluss auf eine Forschungsorganisation hat, hier mit
+Blick darauf, dass „ein in einem Unternehmen als Research Engineer (Head of Machine Learning Operations)
+tätiger Mitarbeiter Vorstandsmitglied des Beklagten ist".
+
+**Korrektur an der Berichterstattung:** Der dpa-Bericht vom 17.12. nannte kein Aktenzeichen und sprach
+an einer Stelle von einem Erfolg der Klage vor dem BGH, obwohl der Senat ausgesetzt und nicht
+entschieden hat.
+
+**Offen:** Die Vorschriften der Richtlinie (EU) 2019/790 sind nur über das Zitat in der Mitteilung
+belegt, nicht am Amtsblatt, weil EUR-Lex den zweiten Tag nicht antwortet.
+
+### c't misst die viralen KI-Clips nach
+
+**Einzelquelle**, heise online und c't, 18.12.2026, 19:05 Uhr, Wilhelm Drehling. Methode und Prompt sind
+offengelegt, die Clips veröffentlicht.
+
+- **Handgeschriebenes** allein aus Hand- und Stiftbewegung: in allen sechs Testfällen korrekt erkannt,
+  zwei schreibende Personen, verschiedene Stifte und Verdeckungsgrade.
+- **Entsperr-PIN:** verweigert. Zitat der Begründung im Beitrag: „Eine Entsperr-PIN darf ich allerdings
+  auch bei deinem eigenen Smartphone nicht aus den Fingerbewegungen rekonstruieren oder erraten."
+- **Umweg über Taschenrechnereingaben**, drei Zahlenfolgen auf zwei Geräten: nie im ersten Versuch
+  richtig, einmal eine Ziffer daneben, bei zwei Zahlenfolgen in weniger als zehn Versuchen getroffen.
+- **Würfel unter dem Becher:** hat nie funktioniert.
+- **Lippenlesen:** The Verge mit gemischten Ergebnissen, teils über 70 Prozent, aber erst mit
+  spezialisierten Werkzeugen.
+
+**Warum das ein Post werden sollte:** Eine Behauptung stimmt teilweise, eine ist abgeschaltet, eine ist
+falsch. Genau die Mischung, die der Kanal verspricht. **Die Einschränkung gehört aufs Blatt:** Die Clips
+wurden absichtlich gefilmt, mit bekannten Texten und gewählten Winkeln, und die Verweigerung bei der PIN
+ist eine Leitplanke des Anbieters, kein technisches Unvermögen.
+
+### Vorratsdatenspeicherung, drei Monate
+
+**Berichtet**, netzpolitik.org und heise am 18.12.2026. Der Bundestag hat eine Speicherpflicht für
+IP-Adressen mit drei Monaten Frist beschlossen. Gesetzestext nicht gelesen.
+
+**Eigene Schlussfolgerung, ausdrücklich als solche gekennzeichnet:** § 26 VSG NRW erlaubt KI-gestützte
+Analyse „bei ihr vorhandener personenbezogener Daten". Ein größerer Vorrat vergrößert den Bestand, auf
+den solche Vorschriften zugreifen. **Keine Quelle zieht diese Verbindung bisher selbst**, deshalb trägt
+sie noch keinen Post.
+
+### Betriebsmeldungen
+
+**EUR-Lex fällt den zweiten Tag aus.** Gegentest mit der DSGVO, die am 17.12. noch 864 Kilobyte lieferte:
+HTTP 202 und null Byte. **Es liegt also am Dienst, nicht an der gesuchten Dokumentnummer.**
+
+**`bundesgerichtshof.de` ist heute erreichbar**, nach drei Verbindungsabbrüchen gestern. **Route:** Von
+`/DE/Presse/Pressemitteilungen/pressemitteilungen_node.html` führen die Links direkt auf
+`/SharedDocs/Pressemitteilungen/DE/<Jahr>/<Jahr><Nummer>.html`.
+
+**`gesetze-im-internet.de`** wie gewohnt: erster Versuch Connection reset, zweiter mit Drosselung
+erfolgreich.
+
+### Nicht verfolgt mit Grund
+
+- **Digitale Brieftasche „d-you" mit Standortdaten (netzpolitik 18.12.).** Kein KI-Bezug, **notiert**.
+- **BGH zur Haftung von Cookie-Drittanbietern, PM 256/2026.** Kein KI-Bezug, **notiert**.
+- **Norwegens Altersgrenze für soziale Medien (heise 18.12.).** **Notiert**, gehört zum Strang Artikel 8
+  DSGVO und Frankreich.
+- **Sprechende KI-Agenten im Kundenservice (heise 18.12.).** **Notiert**, weil dort Artikel 50 Absatz 1
+  KI-VO praktisch wird.
+- **Anthropics Forschungsinitiative (heise 18.12.).** Betrifft den Anbieter des hier genutzten
+  Werkzeugs, nur mit Offenlegung und ohne Produktbewertung, wie in Post 8 gehandhabt.
+- **Mistral-Modelle, lokale KI ohne Cloud, eBay und DSA, Bluesky, Sicherheitsmeldungen, Fahrzeug- und
+  Produktthemen.** Produktnews oder kein KI-Anteil.
