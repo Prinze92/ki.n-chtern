@@ -14457,3 +14457,82 @@ erfolgreich.
   Werkzeugs, nur mit Offenlegung und ohne Produktbewertung, wie in Post 8 gehandhabt.
 - **Mistral-Modelle, lokale KI ohne Cloud, eBay und DSA, Bluesky, Sicherheitsmeldungen, Fahrzeug- und
   Produktthemen.** Produktnews oder kein KI-Anteil.
+
+---
+
+## Recherchierte Einzelbefunde vom 20.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertneunter Tag. Samstag, entsprechend dünne Nachrichten.
+
+### Geschredderte Akten, von einer KI zusammengesetzt: Primärquelle schlägt Schlagzeile
+
+**Einzelquelle, aber im Original gelesen.** Thijs Simonian, „Unshredding the Epstein Files",
+`https://thijs.net/posts/epstein-files-unshredded`, 16.12.2026 mit Nachtrag vom 19.12.2026. Darstellung
+des Urhebers selbst, nachvollziehbar aufgebaut, nicht unabhängig geprüft.
+
+**Zahlen aus dem Blog:** FBI-Rekonstruktion **24,7 Prozent** der Fragmente platziert, die Software
+Matchmaker nannte selbst einen geschätzten Rekonstruktionswert von **22,11 Prozent**. Erste eigene
+Rekonstruktion am 16.12.: **89,7 Prozent**. Stand 19.12.: **99,7 Prozent**, nämlich 9.741 von geschätzt
+9.774 Teilen, 33 unplatziert. Das Modell erzeugte aus dem 109-seitigen PDF **17.637 Ausschnitte**. Das
+FBI-Labor hatte 2.735 Fragmente in 286 Gruppen eingeordnet, montiert auf 60 Kunststofftafeln.
+Fundstelle: Little St. James, 12.08.2019, Gebäude A4, Raum Q, Asservat 1B104.
+
+**Die Zahl, die alles einordnet: 4.276 der Platzierungen sind vorläufig.** Fast die Hälfte. Steht im
+Blog, in keiner Schlagzeile.
+
+**Der dokumentierte Fehler**, der im Post stehen muss: Auf einer Personalliste wirkten zwei gleiche
+Berufsbezeichnungen passend, bis die Rückseite zeigte, dass ein Streifen 22 Zeilen zu tief lag. Nach dem
+Tausch passten Vorder- und Rückseite auf etwa drei Pixel genau statt auf 436. Der Autor nennt die
+Platzierung trotzdem weiter vorläufig.
+
+**Befund zur Berichterstattung.** heise meldet am 19.12.2026, 17:47 Uhr „zu 90 Prozent", das ist der
+Stand vom 16.12. Der Autor war zu diesem Zeitpunkt bereits bei 99,7 Prozent. **Kein Fehler des Berichts,
+aber der klarste Beleg dieses Monats dafür, warum wir an die Primärquelle gehen.**
+
+**Wo heise besser ist als die Schlagzeile**, wörtlich: das Experiment belege nicht, „dass KI jegliche
+Geheimhaltung knacken könnte", denn „hier kam ein einfacher Aktenvernichter zum Einsatz, der
+gleichförmige Streifen erzeugt – nicht etwa ein Kreuzschredder, der Dokumente viel kleiner schnetzelt."
+**Das ist die Einschätzung der Redaktion**, die Schredderbauart steht nicht im Blog. Zweiter Punkt:
+Simonian konnte die bereits vom FBI zusammengesetzten Teile als Vorlage geben; der Blog bestätigt, dass
+die Agenten ihre Treffer gegen die FBI-Rekonstruktion prüfen konnten.
+
+**Noch nicht belegt:** die deutsche Einordnung über die Sicherheitsstufen der DIN 66399. Das
+Arbeitspapier zur Datenträgerentsorgung des Landesbeauftragten für Datenschutz Rheinland-Pfalz wäre die
+amtliche Quelle, der Abruf scheiterte dreimal an einem Verbindungsabbruch. **Ohne diese Quelle keine
+Stufenangabe wie P-4 auf einem Blatt.**
+
+**Tonlage, verbindlich für diesen Post:** Anlass sind Akten zu einem Fall sexualisierter Gewalt. Kein
+Humor, keine Selbstironie, keine Produktbewertung. Der Post handelt von Aktenvernichtung und davon, was
+eine Zahl belegt. Dass der Autor die Schwärzungsregeln des Justizministeriums übernommen hat, gehört
+erwähnt.
+
+### IT-Arbeitslosigkeit, Meinungsbeitrag mit einer prüfbaren Zahl
+
+**Berichtet**, heise online, Kommentar von Oliver Diedrich, 19.12.2026, 07:00 Uhr. Nach seiner Angabe
+erreichte die Zahl arbeitsloser IT-Fachkräfte 2025 den höchsten Stand seit zehn Jahren, die
+Arbeitslosenquote unter ITlern mit Hochschulabschluss liege bei **3,5 Prozent** und damit höher als
+unter Akademikern allgemein. Als Quelle nennt er die Arbeitsagentur.
+
+**Die Zahl ist bei uns nicht am Original geprüft.** Erster Schritt für einen Post wäre die Statistik der
+Bundesagentur für Arbeit selbst, dazu die Vergleichsgröße für Akademiker insgesamt. **Die Zahl belegt
+einen Anstieg und keine Ursache**, eine Berufsstatistik gibt Gründe nicht her. Als Kommentar taugt das
+sofort, als Post erst nach dieser Arbeit. Thema gehört zum Strang des bisher stärksten Posts.
+
+### Betriebsmeldungen
+
+**EUR-Lex fällt den dritten Tag aus**, heute an CELEX 32019L0790 geprüft, also genau der Richtlinie, auf
+die sich die BGH-Vorlage stützt: HTTP 202 und null Byte.
+
+**Landesbeauftragter für Datenschutz Rheinland-Pfalz:** Der aus einem Suchtreffer stammende Dokumentpfad
+antwortet dreimal mit Connection reset, auch mit 60 Kilobyte pro Sekunde. Der Host sieht nach einer
+Testumgebung aus. **Nächster Versuch über die eigene Seite der Behörde.**
+
+**Erreichbar:** heise.de, netzpolitik.org, thijs.net.
+
+### Nicht verfolgt mit Grund
+
+- **Gemini Helium (heise 19.12.).** Produktnews.
+- **KI-Notaus bei Adobe (heise 19.12., in der Fotonews-Wochenübersicht).** Aus der Übersicht nicht
+  belegbar, **notiert**.
+- **Nvidia-Affäre, Influencer-Steuern, Batteriespeicher, Handyticket-Ausfall, Shelly-Cloud,
+  Node.js-Update.** Kein KI-Anteil oder kein Alltagsbezug.
