@@ -14536,3 +14536,98 @@ Testumgebung aus. **Nächster Versuch über die eigene Seite der Behörde.**
   belegbar, **notiert**.
 - **Nvidia-Affäre, Influencer-Steuern, Batteriespeicher, Handyticket-Ausfall, Shelly-Cloud,
   Node.js-Update.** Kein KI-Anteil oder kein Alltagsbezug.
+
+---
+
+## Recherchierte Einzelbefunde vom 21.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertzehnter Tag. Sonntag, kaum Neues; Zeit ging in einen
+offenen Punkt, und der hat sich gelohnt.
+
+### Blickpunkt Arbeitsmarkt der Bundesagentur: beide Zahlen stehen im selben Bericht
+
+**Belastbar.** Bundesagentur für Arbeit, Statistik und Arbeitsmarktberichterstattung, „Berichte:
+Blickpunkt Arbeitsmarkt. Akademikerinnen und Akademiker", Nürnberg, Stand August 2026, Gesamt-PDF mit
+135 Seiten, heute im Original gelesen. Route: `statistik.arbeitsagentur.de`, Statistiken, Themen im
+Fokus, Berufe, Akademikerinnen und Akademiker, dort der Link auf das Gesamt-PDF.
+
+**Arbeitslosigkeit, Jahresdurchschnitt 2025.** Arbeitslosenquote in IKT-Berufen insgesamt **4,5 Prozent**
+(plus 0,8 Prozentpunkte), bei IKT-Expertinnen und -Experten **3,5 Prozent** (plus 0,2 Prozentpunkte).
+**Damit ist die Zahl aus dem Meinungsbeitrag vom 19.12. belegt.** Arbeitslose IKT-Fachleute **54.000**,
+plus 12.000 oder 27 Prozent, höchster Stand der letzten zehn Jahre; davon **23.000 mit akademischem
+Abschluss**, also 42 Prozent. Akademiker-Arbeitslosenquote insgesamt **3,3 Prozent** nach 2,9 Prozent.
+
+**Die Gegenzahlen aus demselben Kapitel.** Sozialversicherungspflichtig beschäftigte IKT-Fachleute 2025
+rund **1,15 Millionen**, plus **28.000 oder 2 Prozent**, „während die Beschäftigungsentwicklung insgesamt
+stagnierte". Erwerbstätige IKT-Fachleute nach Mikrozensus rund **1,6 Millionen**, fast **700.000 mehr als
+2015**. Anteil mit Hochschulabschluss von **43 Prozent 2015 auf 52 Prozent 2025**. Hochqualifizierte
+stellen 52 Prozent der Beschäftigten, aber nur 42 Prozent der Arbeitslosen, sind also laut Bericht
+**unterdurchschnittlich betroffen**. Mittleres Bruttomonatsgehalt vollzeitbeschäftigter IT-Kräfte
+**6.114 Euro** gegenüber **4.448 Euro** über alle Berufe, auf akademischem Anforderungsniveau 6.501 Euro,
+bei mehr als jedem fünften über der Beitragsbemessungsgrenze von 8.050 Euro.
+
+**Was den Anstieg ohne KI miterklärt.** Stellenbestand 2025 minus 22 Prozent auf rund **13.000**,
+niedrigster seit 2015; Neuzugänge gemeldeter Stellen minus 11 Prozent auf rund **39.000**. Engpässe in
+der Softwareentwicklung 2025 nicht mehr sichtbar. Gleichzeitig **39.000 Informatik-Abschlüsse 2024**,
+13 Prozent mehr als im Vorjahr. Mehr Bewerber und weniger gemeldete Stellen.
+
+**Panel-Kandidat eins, wörtlich:** „Vor dem Hintergrund der schwachen Wirtschaftsentwicklung ist 2025 die
+Arbeitslosigkeit trotz des kräftigen Beschäftigungswachstums deutlich gestiegen."
+
+**Panel-Kandidat zwei, wörtlich, und besser zum Kanal passend:** „Dabei scheint der Einsatz Künstlicher
+Intelligenz (KI) die Anforderungen grundlegend zu verändern, was den Bedarf an kontinuierlicher
+Weiterbildung erhöht." **Das Wort „scheint" steht so im Dokument.** Die Behörde, die die Zahlen erhebt,
+behauptet selbst keinen Kausalzusammenhang.
+
+**Fund zur Ehrlichkeit: Der Bericht widerspricht sich bei einer Zahl.** Kapitel 1.7 und die zugehörige
+Abbildung nennen **335.000** arbeitslose Akademikerinnen und Akademiker im Jahresdurchschnitt 2025, der
+zusammenfassende Teil an einer Stelle **355.000**, bei identischer Angabe von plus 46.000 und plus 16
+Prozent. 290.000 plus 46.000 ergibt rund 336.000. **Alles spricht für einen Zahlendreher in der
+Zusammenfassung.** Für einen Post gilt 335.000 mit Fundstelle Kapitel 1.7, und die Abweichung gehört aufs
+Quellenblatt.
+
+**Zweite Spannung im selben Bericht.** Neben der berufsspezifischen Quote von 3,5 Prozent weist der
+Bericht eine studienfachbezogene Quote für Informatik von **2,5 Prozent** aus, unter dem Wert für
+Akademikerinnen und Akademiker insgesamt von 3,3 Prozent. Je nach Berechnungsweg liegt die Informatik
+also über oder unter dem Durchschnitt; der Bericht erklärt das mit Zuordnungsunschärfen zwischen
+Studienfach und ausgeübtem Beruf. **Beide Quoten gehören nebeneinander.**
+
+**Berufsspezifische Quoten 2025, für ein Balkenblatt auf linearer Skala:** 9,1 Naturwissenschaften, 8,5
+Mediengestaltung mit Werbung und Marketing, 6,5 Geistes- und Gesellschaftswissenschaften, 4,8
+Publizistik, 4,2 Psychologie, **3,5 Informatik**, 3,3 Bau und Architektur, 3,0 Wirtschaftswissenschaften,
+3,0 Technisches Ingenieurwesen, 2,6 Medizin und Pharmazie. **Informatik liegt im Mittelfeld.**
+
+**Gegenstimme, die der Bericht selbst zitiert:** Nach einer Bitkom-Umfrage unter IT-Unternehmen gehe die
+Nachfrage nach IT-Kräften ohne KI-Kompetenzen stark zurück, während der Bedarf an Fachkräften mit
+spezifischen Kompetenzen hoch bleibe. **Verbandsumfrage**, im Bericht als Fußnote geführt.
+
+**Abgrenzung zum Bestand:** Der veröffentlichte Post „Killt KI die Jobs?" behandelt den Arbeitsmarkt
+allgemein, dieser Kandidat ist enger und neuer. Vor dem Bauen gegenlesen, damit sich keine Zahl
+widerspricht.
+
+### Nicht verfolgt, aber notiert
+
+- **Österreich, Verfassungsgerichtshof hebt die Messenger-Überwachung auf**, Az. G 13-14/2026-37, heise
+  20.12.2026, 15:19 Uhr. **Berichtet**, Entscheidung nicht gelesen. Kein KI-Bezug und kein Bezug zu
+  Lesern hier. **Als Vergleich zum VSG-NRW-Kandidaten im Quellenblatt brauchbar.**
+- **Stuttgarter Impulse, Mehrheit gegen zentrale Datenschutzaufsicht**, heise 20.12.2026, 16:00 Uhr.
+  **Berichtet.** 60 Prozent der Stellungnahmen für die föderale Aufsicht, Bundeskabinett am 02.12.2026
+  mit Eckpunkten für eine Bündelung beim Bund. Beide Primärdokumente ungelesen. Relevanz für uns: Wer
+  über ein KI-System Beschwerde führt, landet bei einer dieser Behörden.
+- **Datenlecks bei Booking.com und Trivago Deals, Cyberangriff auf Hugendubel.** Kein KI-Anteil,
+  **notiert** wegen der Häufung bei Dienstleistern.
+- **GPT-Live-1.2, Meta Muse Glimmer, Fast Tech, Wero, Tesla, Samsung.** Produktnews oder ohne KI-Bezug.
+
+### Betriebsmeldungen
+
+**EUR-Lex fällt den vierten Tag aus**, heute wieder an CELEX 32019L0790 geprüft: HTTP 202, null Byte.
+
+**`statistik.arbeitsagentur.de` ist gut nutzbar**, Navigationsseiten 400 bis 480 Kilobyte, das Gesamt-PDF
+3,8 Megabyte in einem Durchgang, lesbar mit pypdf.
+
+**`datenschutz.rlp.de` antwortet über die eigene Domain**, anders als der gestern aus einem Suchtreffer
+übernommene Pfad. **Das Arbeitspapier zur Datenträgerentsorgung steht dort nicht in der Themenliste**,
+der DIN-66399-Punkt bleibt offen.
+
+**Eigener Verfahrensfehler, zum zweiten Mal in sechs Tagen:** heise-URL geraten statt aus dem Feed
+genommen, Antwort HTTP 404, danach mit der Feed-Adresse geholt. **Keine URLs raten.**
