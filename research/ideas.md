@@ -14631,3 +14631,107 @@ der DIN-66399-Punkt bleibt offen.
 
 **Eigener Verfahrensfehler, zum zweiten Mal in sechs Tagen:** heise-URL geraten statt aus dem Feed
 genommen, Antwort HTTP 404, danach mit der Feed-Adresse geholt. **Keine URLs raten.**
+
+---
+
+## Recherchierte Einzelbefunde vom 22.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertelfter Tag. EUR-Lex ist nach vier Tagen wieder da und
+hat zwei offene Punkte beantwortet.
+
+### Richtlinie (EU) 2019/790 gegen § 44b UrhG: der Unterschied steckt in zwei Wörtern
+
+**Belastbar.** Richtlinie (EU) 2019/790, deutsche Fassung bei EUR-Lex, `CELEX:32019L0790`, heute im
+Original gelesen.
+
+**Artikel 4 Absatz 3 wörtlich:** „Die Ausnahmen und Beschränkungen nach Absatz 1 finden Anwendung,
+sofern die jeweiligen Rechteinhaber die in Absatz 1 genannten Werke und sonstigen Schutzgegenstände
+nicht ausdrücklich in angemessener Weise, etwa mit maschinenlesbaren Mitteln im Fall von online
+veröffentlichten Inhalten, mit einem Nutzungsvorbehalt versehen haben."
+
+**§ 44b Absatz 3 Satz 2 UrhG, am 19.12. geprüft:** „Ein Nutzungsvorbehalt bei online zugänglichen Werken
+ist nur dann wirksam, wenn er in maschinenlesbarer Form erfolgt."
+
+**Der Befund:** Die Richtlinie nennt maschinenlesbare Mittel als Beispiel, erkennbar am Wort „etwa", und
+verlangt sonst nur eine „angemessene Weise". Das deutsche Gesetz macht daraus eine Bedingung, erkennbar
+an „nur dann wirksam, wenn". **Genau danach fragt der BGH den EuGH.** Damit hat der Kandidat ein
+Panel-Paar aus zwei Rechtstexten, beide im Original gelesen, und die Bauform Der Widerspruch ergibt sich
+von selbst.
+
+**Weitere heute geprüfte Fundstellen.** Artikel 2 Nummer 2: Text und Data Mining ist „eine Technik für
+die automatisierte Analyse von Texten und Daten in digitaler Form, mit deren Hilfe Informationen unter
+anderem — aber nicht ausschließlich — über Muster, Trends und Korrelationen gewonnen werden können."
+Artikel 2 Nummer 1 verlangt für eine Forschungsorganisation unter anderem, dass „kein Unternehmen, das
+einen bestimmenden Einfluss auf diese Organisation hat, bevorzugten Zugang zu den Ergebnissen der
+wissenschaftlichen Forschung erhält". Artikel 3 Absatz 1 regelt die Forschungsausnahme.
+
+**Status des Kandidaten: baubereit.**
+
+### Erwägungsgrund 26 DSGVO, der Maßstab für „anonym"
+
+**Belastbar**, heute bei EUR-Lex gelesen. Wörtlich: „Die Grundsätze des Datenschutzes sollten daher
+nicht für anonyme Informationen gelten". Der Prüfmaßstab davor: Es sind „alle Mittel" zu berücksichtigen,
+„die von dem Verantwortlichen oder einer anderen Person nach allgemeinem Ermessen wahrscheinlich genutzt
+werden, um die natürliche Person direkt oder indirekt zu identifizieren, wie beispielsweise das
+Aussondern".
+
+### Krankenhausdaten bei BinDoc
+
+**Berichtet**, heise online 21.12.2026, 19:00 Uhr. Die Tübinger BinDoc GmbH verarbeitet
+Krankenhausdaten und hält sie für anonymisiert, ein Gutachten des Netzwerks Datenschutzexpertise kam im
+Juni 2024 zum gegenteiligen Schluss. Der LfDI Baden-Württemberg prüft, BinDoc klagt vor dem
+Verwaltungsgericht Stuttgart gegen eine Auskunftsanordnung. Neu: Tübingens Oberbürgermeister wandte sich
+im April 2026 an die Aufsichtsbehörde und bat „nachdrücklich" um eine zeitnahe Bewertung des
+Anonymisierungsverfahrens. Bekannt wurde das über eine Anfrage nach dem Landesinformationsfreiheitsgesetz
+bei FragDenStaat.
+
+**Warum das hierher gehört:** Am 16.12. warb das Bundesdigitalministerium für eine Gesundheits-KI auf
+Basis der Daten gesetzlich Versicherter. Die Standardantwort auf Datenschutzbedenken lautet dort,
+die Daten seien anonymisiert. **Dieser Fall testet diese Antwort an einem konkreten Unternehmen.**
+
+**Fehlt:** das Gutachten von 2024 im Original, die über FragDenStaat herausgegebenen Schreiben, eine
+Äußerung von BinDoc ohne Vertraulichkeitserklärung. Die Publikationsübersicht des Netzwerks liegt unter
+`/publikation` und führt das Gutachten nicht; auffällig ist dort eine neue Arbeit „Datenschutz im
+Gesundheitsbereich" von Thilo Weichert vom 09.12.2026. **Ohne Gutachten kein Satz über die
+Anonymisierung auf einem Blatt.** Tonlage: benanntes Unternehmen in einem laufenden Verfahren, also
+beschreibend bleiben, kein Urteil über den Einzelfall.
+
+### Provision für die Kaufempfehlung des KI-Agenten
+
+**Berichtet**, heise online 21.12.2026, 20:30 Uhr. Stripe testet Provisionen für Verkäufe, die über
+KI-Agenten zustande kommen; zahlen soll der Händler oder dessen Plattform, für Händler derzeit ein
+Opt-in, die Funktion steht laut Stripes Dokumentation nur in privater Vorschau. Meta verfolgt ein
+ähnliches Modell. **Die Zahl „bis zu 50 Prozent des Kaufpreises" stammt nach dem Bericht von The
+Information**, also aus einer weiteren Zwischenquelle, und kommt so auf kein Blatt.
+
+**Fehlt:** § 5a UWG zur Kenntlichmachung des kommerziellen Zwecks. `gesetze-im-internet.de` hat heute
+dreimal die Verbindung zurückgesetzt. **Ohne geprüften Normtext keine Rechtsaussage.** Vor dem Bauen
+gegen Post 28 lesen, damit sich beide nicht doppeln.
+
+### Nachtrag Quality Jobs Act
+
+`CELEX:52026PC1190` liefert heute, bei funktionierendem EUR-Lex, **HTTP 404**. Entweder stimmt die aus
+einer Drittquelle stammende Nummer nicht, oder das Dokument ist noch nicht eingestellt. **Die Nummer
+bleibt ungeprüft und wird nirgends verwendet.**
+
+### Betriebsmeldungen
+
+**EUR-Lex ist zurück**, der Ausfall hielt vom 18. bis 21.12. Heute Richtlinie 2019/790 mit rund 300
+Kilobyte und DSGVO mit 864 Kilobyte, beide im ersten Versuch.
+
+**`gesetze-im-internet.de` heute nicht nutzbar**, drei Versuche auf § 5a UWG, jedes Mal Connection reset,
+Proxy-Meldung `ws_closed_mid_exchange`.
+
+**Eigener Verfahrensfehler, dritter in sieben Tagen:** Pfad `/publikationen` geraten, HTTP 403 „Zugriff
+verweigert" bekommen, danach den echten Link `/publikation` von der Startseite genommen. **Ein geratener
+Pfad verdirbt auch die Diagnose**, denn das 403 sah aus wie eine Sperre und war nur ein falscher Pfad.
+
+### Nicht verfolgt mit Grund
+
+- **US-Exportverbot für KI-Chips, GPT-Ada, Mistral, Nvidia und Hugging Face.** Außenwirtschaft, Produkt-
+  und Branchennews. Die Fusionskontrolle ist **notiert**.
+- **Benchmark-Verbote (heise 21.12.).** **Notiert**, weil ein Verbot, Produkte zu testen, unsere eigene
+  Arbeitsweise berührt.
+- **EUDI-Wallet d-you, Predator-Skandal, Zweckentfremdung digitaler Ermittlungen, FISA 702.**
+  Überwachungsthemen ohne belegten KI-Anteil, **notiert**.
+- **E-Zigaretten-Verband als Trusted Flagger.** DSA ohne KI-Bezug, **notiert** wegen Post 29.
