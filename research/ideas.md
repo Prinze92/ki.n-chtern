@@ -14735,3 +14735,80 @@ Pfad verdirbt auch die Diagnose**, denn das 403 sah aus wie eine Sperre und war 
 - **EUDI-Wallet d-you, Predator-Skandal, Zweckentfremdung digitaler Ermittlungen, FISA 702.**
   Überwachungsthemen ohne belegten KI-Anteil, **notiert**.
 - **E-Zigaretten-Verband als Trusted Flagger.** DSA ohne KI-Bezug, **notiert** wegen Post 29.
+
+---
+
+## Recherchierte Einzelbefunde vom 23.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertzwölfter Tag.
+
+### Bundesnetzagentur mahnt Twitch ab, und das Gesetz nennt die Maschine ausdrücklich
+
+**Belastbar.** Bundesnetzagentur, Pressemitteilung vom 22.12.2026, „DSC in der Bundesnetzagentur fordert
+Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
+`https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html`, heute
+im Original gelesen.
+
+**Inhalt.** Der Digital Services Coordinator hat Verstöße gegen mehrere Vorschriften des DSA festgestellt
+und Twitch aufgefordert, Stellung zu nehmen und sie abzustellen. Verfahren seit 2024, ausgelöst durch
+Beschwerden von Nutzern aus Deutschland und anderen EU-Ländern. Twitch ist der Auskunftspflicht laut
+Mitteilung „jeweils umfassend" nachgekommen. Beanstandet werden drei Bereiche: das Melde- und
+Abhilfeverfahren, das „sowohl bei der Desktop- als auch in der mobilen Version" nicht genügt; die
+Begründung von Maßnahmen gegen Nutzer, die „klar, verständlich und auf den Fall bezogen" sein muss und
+„nicht vollständig umgesetzt" wurde; sowie Angaben zur zentralen Kontaktstelle und zum gesetzlichen
+Vertreter, die „entweder schwer auffindbar oder nicht aktuell" sind. **Noch keine endgültige
+Entscheidung.** Bei Nichtbefolgung kann der DSC Maßnahmen anordnen und ein Zwangsgeld festsetzen.
+
+**Das Panel, heute am Amtsblatt geprüft.** Artikel 17 Absatz 3 Buchstabe c der Verordnung (EU) 2022/2065,
+wörtlich: „gegebenenfalls Angaben darüber, ob automatisierte Mittel zur Entscheidungsfindung verwendet
+wurden, einschließlich Angaben darüber, ob die Entscheidung in Bezug auf Inhalte getroffen wurde, die mit
+automatisierten Mitteln erkannt oder festgestellt wurden". EUR-Lex, `CELEX:32022R2065`. **Belastbar.**
+
+**Trennlinie, die im Post stehen muss:** Die Bundesnetzagentur beanstandet die Begründungspflicht
+insgesamt und sagt in ihrer Mitteilung **nichts** über automatisierte Entscheidungen. Dass die Pflicht
+diesen Punkt umfasst, steht im Normtext und ist **unsere Ergänzung**, keine Feststellung der Behörde.
+
+**Säule:** Betrifft dich direkt. **Bauform:** Der Fall, erzählt an einer Kontosperre. **Gegen Post 29
+gegenlesen**, dort geht es um denselben Rechtsakt bei einem anderen Anbieter.
+
+**Noch zu holen:** Artikel 20 und 21 DSA für das Blatt „Was du tun kannst".
+
+### Österreich: über hundert Behörden für die KI-Aufsicht
+
+**Berichtet**, heise online 22.12.2026, 20:27 Uhr. Das Künstliche-Intelligenz-Durchführungsgesetz ist in
+öffentlicher Begutachtung. Keine zentrale KI-Behörde; über hundert Stellen bekommen Aufgaben, vom
+Bundesamt für Eich- und Vermessungswesen über die Bezirkshauptmannschaften bis zur Obersten
+Seilbahnbehörde. Die KI-Servicestelle der RTR wird zur KI-Marktüberwachungsbehörde aufgewertet und ist
+für alles zuständig, was keiner anderen Stelle zugewiesen ist; sie nimmt alle KI-bezogenen Anzeigen
+entgegen und koordiniert bei unklarer Zuständigkeit die Klärung. Die Datenschutzbehörde verfolgt die
+verbotenen Praktiken nach Artikel 5 der KI-Verordnung und übernimmt die Hochrisiko-Aufsicht in sieben
+Bereichen, darunter Arbeitswesen, Bildung, Strafverfolgung sowie Migration und Asyl.
+
+**Warum daraus heute kein Post wird:** österreichischer Entwurf, nicht gelesen, und der naheliegende
+deutsche Vergleich braucht Artikel 70 der KI-Verordnung im Wortlaut. **Der war heute nicht zu bekommen**,
+siehe Betriebsmeldung. Ohne ihn bleibt jede Aussage über Fristen und Zuständigkeiten draußen.
+
+### Betriebsmeldungen
+
+**EUR-Lex antwortet nur teilweise, und das ist ein genauerer Befund als bisher.** Die Verordnung über
+digitale Dienste kam heute mit 886 Kilobyte im ersten Versuch. Die KI-Verordnung lieferte in drei
+Versuchen und zwei Varianten (`CELEX:02024R1689-20260727` und `CELEX:32024R1689`) jeweils HTTP 202 und
+null Byte. **Der Dienst ist erreichbar, erzeugt aber nicht jedes Dokument.** Die Meldungen vom 18. bis
+21.12. („EUR-Lex antwortet nicht") waren damit zu pauschal; richtig ist, dass einzelne Dokumente
+ausfallen können, während andere kommen.
+
+**`gesetze-im-internet.de` den zweiten Tag nicht nutzbar**, drei weitere Versuche auf § 5a UWG, jedes Mal
+Connection reset.
+
+**`bundesnetzagentur.de` ist gut nutzbar.** Route: `/SharedDocs/Pressemitteilungen/DE/<Jahr>/<Datum>_<Kürzel>.html`.
+
+### Nicht verfolgt mit Grund
+
+- **Ausweispflicht für App-Entwickler bei Google ab 2027 (netzpolitik 22.12.).** Kein KI-Bezug,
+  **notiert**.
+- **Vorratsdatenspeicherung, Kritik der Datenschutzbeauftragten (heise und netzpolitik 22.12.).**
+  Weiterhin kein belegter KI-Bezug; die eigene Schlussfolgerung zum § 26 VSG NRW bleibt unsere.
+- **Digitale Brieftasche d-you mit BSI-Freigabe unter Auflagen, Apple-KI in Music und App Store.**
+  **Notiert**, ohne gelesene Primärquelle.
+- **Doxxing französischer Journalisten, Facebook-Fanpage-Vergleich, Elektrofessel, Intel in China,
+  SK Hynix, autonomes Fahren bei Audi.** Kein KI-Anteil, Bezahlschranke oder Tabu.
