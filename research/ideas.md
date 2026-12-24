@@ -14812,3 +14812,94 @@ Connection reset.
   **Notiert**, ohne gelesene Primärquelle.
 - **Doxxing französischer Journalisten, Facebook-Fanpage-Vergleich, Elektrofessel, Intel in China,
   SK Hynix, autonomes Fahren bei Audi.** Kein KI-Anteil, Bezahlschranke oder Tabu.
+
+---
+
+## Recherchierte Einzelbefunde vom 24.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertdreizehnter Tag. Starker Tag, zwei Funde, die
+zusammengehören.
+
+### VG Düsseldorf: Der KI-Assistent darf schreiben, aber nicht selbst Beschwerde führen
+
+**Berichtet, mit Aktenzeichen.** heise online, 23.12.2026, 17:50 Uhr, Stefan Krempl. Gerichtsbescheid des
+Verwaltungsgerichts Düsseldorf vom **3. Dezember 2026, Az. 29 K 9445/26**, 29. Kammer, ohne mündliche
+Verhandlung. **Die Entscheidung selbst ist nicht gelesen**, `nrwe.justiz.nrw.de` war heute viermal nicht
+erreichbar.
+
+**Sachverhalt nach dem Bericht.** Eine E-Mail vom 25. April 2026, bezeichnet als Datenschutzbeschwerde
+gegen ein Schauspielhaus im Auftrag eines Mannes, kam aus einem Postfach mit dem Namen des KI-Assistenten;
+der Kläger lief nur in Kopie mit. In der Signatur stand „Phagio Sux (KI-Assistent i.A. von H. R.)". Auch
+die weitere Korrespondenz lief über dieses Konto. Im Oktober 2026 lehnte die Behörde weitere Schritte ab;
+das Widerspruchsschreiben trug wieder keine handschriftliche Unterschrift. Erst nach einem Hinweis des
+Gerichts reichte der Mann eine eigenhändig unterschriebene Klage nach.
+
+**Begründung nach dem Bericht.** Das Beschwerderecht aus Artikel 77 DSGVO stehe allein betroffenen
+natürlichen Personen zu, nicht einem Sprachmodell. Nach dem Verwaltungsverfahrensgesetz NRW fehle dem
+KI-Assistenten jede Beteiligten- und Handlungsfähigkeit. Hinzu komme die fehlende Zurechenbarkeit, weil
+Erstellung und Versand automatisiert liefen und der Kläger nur mitverfolgte. Eine nachträgliche
+Genehmigung heile den Mangel nicht rückwirkend.
+
+**Die Grenze, die das Gericht selbst zieht:** Einen Chatbot als Schreib- und Formulierungshilfe zu nutzen,
+dessen Ergebnis sich der Mensch zu eigen macht und im eigenen Namen erklärt, hält die Kammer für zulässig.
+
+**Offen:** der Wortlaut des Gerichtsbescheids und Artikel 77 DSGVO am Amtsblatt. **Ohne beides kein Zitat
+auf einem Blatt.**
+
+### Beschwerdeflut bei den Datenschutzbehörden
+
+**Berichtet, nahe an der Primärquelle.** netzpolitik.org, 23.12.2026, 11:36 Uhr, Interview von Ingo
+Dachwitz mit Meike Kamp (Berlin) und Prof. Dr. Tobias Keber (Baden-Württemberg). Die Zahlen nennen die
+Amtsinhaberin und der Amtsinhaber für ihre eigenen Behörden; die Tätigkeitsberichte wären der härtere
+Beleg und kommen später.
+
+**Berlin 2026:** erstmals nahe **4.000 Beschwerden**, seit 2024 verdoppelt. Dazu rund **9.000**
+schriftliche Beratungsanfragen und rund **3.000** Meldungen von Datenschutzvorfällen, doppelt so viele wie
+im Vorjahr.
+
+**Baden-Württemberg 2026:** voraussichtlich knapp **10.000 Beschwerden** nach gut **4.000** im Jahr 2024,
+nach Kebers Angabe „eine Steigerung um fast 150 Prozent in zwei Jahren". Dazu etwa **6.800**
+Datenpannenmeldungen, darunter über **3.500** meldepflichtige IT-Sicherheitsvorfälle; 2025 waren es rund
+**4.060** gemeldete Datenpannen. **Nachgerechnet:** 4.000 auf 10.000 sind rund 150 Prozent. Stimmig.
+
+**Was den Post vor Einseitigkeit bewahrt, wörtlich:** Keber sagt, der Umstand, dass eine KI assistiert
+habe, mache die Beschwerde „ja nicht weniger wertvoll", es sei „sogar ermöglichend, wenn Menschen nun
+einfacher ihre Rechte wahrnehmen können". Kamp nennt den Anstieg ein Zeichen für mehr Sichtbarkeit der
+Behörden und für ein „gestiegenes Unbehagen in der Bevölkerung".
+
+**Die Kehrseite, ebenfalls wörtlich:** Keber: „plötzlich haben Sie als Behörde 30 Seiten zu bearbeiten,
+von denen im Verfahren vielleicht nur zwei Seiten verwertbar sind." Kamp: „Wir bekommen teilweise
+70-seitige Beschwerden. Da steht dann vieles drin, aber wenig Wesentliches." Berlin bittet Anfragende
+inzwischen um eine Darstellung auf einer Seite. Keber weist darauf hin, man müsse prüfen, „ob
+beispielsweise ein erwähntes Urteil wirklich gibt, oder ob das halluziniert ist".
+
+**Wie die beiden Funde zusammengehören:** Das Gericht verbietet dem Assistenten, im eigenen Namen
+aufzutreten, und erlaubt die Hilfe beim Schreiben. Die Aufsicht sagt, genau diese Hilfe bringe mehr
+Menschen dazu, ihre Rechte wahrzunehmen, und erzeuge zugleich Arbeit. **Das ist ein Post, nicht zwei.**
+
+### Notiert
+
+- **DSA-Datenbank, Marktplätze kennzeichnen illegale Ware als AGB-Verstoß** (heise 23.12., 16:25). Trifft
+  dieselbe Pflicht wie der Twitch-Kandidat, Artikel 17 DSA. **Verstärkung dieses Kandidaten**, kein
+  eigener Post. Artikel heute nicht im Volltext gelesen.
+- **BSI und die digitale Brieftasche d-you** (netzpolitik 23.12., heise 22.12.). Kein KI-Bezug.
+- **Elektronische Patientenakte, zwei Beiträge** (heise 23.12.). Gehört zum Gesundheitsdaten-Strang,
+  KI-Anteil aus den Überschriften nicht erkennbar.
+
+### Betriebsmeldungen, und eine Präzisierung von gestern
+
+**EUR-Lex liefert heute gar nichts.** Vier Versuche auf DSGVO (`CELEX:32016R0679`) und KI-Verordnung
+(`CELEX:32024R1689`), jeweils HTTP 202 und null Byte. **Die DSGVO kam am 22.12. noch mit 864 Kilobyte.**
+Damit ist der Befund von gestern zu korrigieren: Es ist nicht so, dass ein bestimmtes Dokument dauerhaft
+ausfällt. Der Dienst antwortet an manchen Tagen für manche Dokumente gar nicht, und nur das, was an einem
+Tag tatsächlich kommt, zählt.
+
+**`nrwe.justiz.nrw.de`: viermal Connection reset**, auch mit 80 Kilobyte pro Sekunde, Proxy-Meldung
+`ws_closed_mid_exchange`.
+
+**`gesetze-im-internet.de`: dritter Tag ohne Erfolg**, zwei weitere Versuche auf § 5a UWG.
+
+**Muster, nicht Zufall:** Drei deutsche Rechtsquellen und EUR-Lex an einem Tag nicht erreichbar, während
+Presseseiten einwandfrei antworten. Betroffen sind genau die Quellen, auf denen das Markenversprechen
+beruht. **Prüfauftrag:** Ersatzroute zu Gesetzestexten suchen, etwa über den Bundesanzeiger für das
+Bundesgesetzblatt.
