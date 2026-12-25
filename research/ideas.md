@@ -14903,3 +14903,100 @@ Tag tatsächlich kommt, zählt.
 Presseseiten einwandfrei antworten. Betroffen sind genau die Quellen, auf denen das Markenversprechen
 beruht. **Prüfauftrag:** Ersatzroute zu Gesetzestexten suchen, etwa über den Bundesanzeiger für das
 Bundesgesetzblatt.
+
+---
+
+## Recherchierte Einzelbefunde vom 25.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertvierzehnter Tag. **Bester Fund des Monats, im
+Original.**
+
+### Rechtbank Amsterdam verbietet die Meta-Brille, Trainingsverbot steht im Tenor
+
+**Belastbar, amtlicher Volltext, heute gelesen.** `ECLI:NL:RBAMS:2026:12601` (Zaaknummer
+C/13/795186 / KG ZA 26-899) und `ECLI:NL:RBAMS:2026:12602` (C/13/795193 / KG ZA 26-901), Vonnis in kort
+geding vom **24. Dezember 2026**, voorzieningenrechter mr. M.L.S. Kalff, öffentlich verkündet am
+24.12.2026. Abruf über `data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601`.
+Klägerinnen: Stichting Offlimits, Stichting Firewall, Consumentenbond, Klage im Oktober 2026.
+
+**Tenor 5.1 bis 5.6, die Zahlen.** Meta Platforms Technologies darf die Meta-Brille in den Niederlanden
+mit sofortiger Wirkung nicht mehr anbieten; Bestätigung der Umsetzung bis **17. Januar 2027**; ab
+**18. Januar 2027** ein Zwangsgeld von **100.000 Euro je Tag**, gedeckelt bei **10 Millionen Euro**.
+Dasselbe gilt getrennt für Meta Irland beim Verarbeitungsverbot. Prozesskosten für Offlimits und Firewall
+2.941,14 Euro. **Luxottica hat gewonnen**, die Klägerinnen tragen dessen Kosten von 2.690 Euro. Vonnis
+uitvoerbaar bij voorraad.
+
+**Das Panel, wörtlich aus Tenor 5.4:** Meta Irland wird untersagt, mit der Brille festgehaltenes Bild-
+oder Tonmaterial, das auf in den Niederlanden wohnhafte natürliche Personen rückführbar ist, zu
+verarbeiten oder weiterzuverarbeiten, „waaronder mede wordt begrepen: het trainen van een AI-model",
+solange dafür keine gültige Rechtsgrundlage nach Artikel 6 oder Artikel 9 AVG besteht. **Das Training
+eines KI-Modells steht also im Tenor selbst.** Panel niederländisch mit deutscher Übersetzung darunter,
+weil nur der niederländische Wortlaut verbindlich ist.
+
+**Begründung 4.25, Definition:** Privatsphäre ist „de reeks van situaties waarin de mens (al dan niet in
+zelfgekozen gezelschap) onbevangen zichzelf wil zijn. Het begrip onbevangenheid staat hierbij centraal."
+
+**Begründung 4.35, der Satz für den Post:** Weil ein Teil der Verbraucher solche Brillen im Alltag trägt,
+müssen andere damit rechnen, dass jede „normaal ogende bril" eine Meta-Brille sein kann, und die Last der
+Prüfung liegt bei den Umstehenden. „Gevolg is dat de onbevangenheid, die centraal staat in de bescherming
+van de eerbiediging van de persoonlijke levenssfeer, in de kern wordt geraakt."
+
+**Begründung 4.45:** „Dat Meta zich nu geconfronteerd ziet met een verbod is in belangrijke mate het
+gevolg van haar eigen keuzes: het op de markt brengen van een product waarvan voorzienbaar was dat dit
+vergaande gevolgen zou hebben voor de eerbiediging van de persoonlijke levenssfeer, met minimale
+waarborgen ter bescherming van fundamentele rechten van derden."
+
+**Begründung 4.46, die Einschränkung, die in den Schlagzeilen fehlt.** Der Antrag, alle Brillen „met de
+functionaliteit dat daarmee heimelijk c.q. onopgemerkte opnamen kunnen worden gemaakt" zu verbieten, war
+**zu unbestimmt**. Verboten sind nur die in diesem Verfahren geprüften Modelle, aufgeführt in einer als
+Produktion 16 eingereichten Liste, die dem Urteil angeheftet wird. **Wer daraus ein allgemeines Verbot
+von Kamerabrillen macht, liest das Urteil falsch.**
+
+**Korrektur an der deutschen Berichterstattung.** heise schreibt von „Telegram-Gruppen mit mehr als
+30.000 Teilnehmern". Im Urteil steht unter 4.34: Nach einem Artikel der Telegraaf vom 19. August 2026
+seien „honderden vrouwen stiekem met camerabrillen" gefilmt worden, an Stränden, auf Festivals, in
+Supermärkten und auf erotischen Feiern, geteilt „in een Telegramgroep met 32.000 leden". **Eine Gruppe
+mit 32.000 Mitgliedern.** Auch das ist im Urteil als Medienbericht gekennzeichnet.
+
+**Was das Gericht Meta nicht abgenommen hat, 4.31:** Meta trug vor, die Brille habe eine deutlich
+sichtbare, nach außen gerichtete LED. Das Gericht hält für unzureichend belegt, dass sie für Umstehende
+tatsächlich und deutlich sichtbar ist, und verweist unter anderem darauf, dass bei der Brille, die der
+Anwalt der Klägerseite in der Sitzung trug, die Kamera nicht deutlich sichtbar war.
+
+**Zwei Quellen, die das Urteil zitiert und die unseren Brillen-Kandidaten ergänzen.** Die Stellungnahme
+des Europäischen Datenschutzausschusses vom Oktober 2026, englisch zitiert: „Unlike many other recording
+devices, they allow a near invisible or hidden collection, storage, and other forms of processing of
+personal data since they can be difficult to distinguish from ordinary eyewear." Und der Bericht der
+niederländischen Aufsichtsbehörde **„AI-camerabrillen onder de loep" vom 18. November 2026**:
+„AI-camerabrillen lijken op een gewone bril. Het onopvallende uiterlijk verlaagt de drempel om zo'n bril
+in het dagelijks leven te dragen." **Der AP-Bericht ist bei uns neu**, noch nicht geholt.
+
+**Bedeutung für den Bestand:** Die Kamerabrillen-Kette war fertig recherchiert, aber ohne Entscheidung.
+**Dieses Urteil ist der fehlende Schlussstein.** Bauform Die Rekonstruktion, von der Klage im Oktober bis
+zum Zwangsgeld ab dem 18. Januar.
+
+**Tonlage verbindlich:** Es geht auch um heimlich gefilmte Frauen. Kein Humor, keine Selbstironie, keine
+Produktbewertung. Die Zahl 32.000 steht für Missbrauch und wird nicht als Kuriosum gesetzt.
+
+### Betriebsmeldung: neue, verlässliche Quellenroute
+
+**Die offene Datenschnittstelle der niederländischen Rechtsprechung funktioniert einwandfrei.** Suche über
+`data.rechtspraak.nl/uitspraken/zoeken?date=JJJJ-MM-TT&max=200&return=DOC` liefert einen Atom-Feed aller
+an einem Tag veröffentlichten Entscheidungen mit ECLI, Gericht, Zaaknummer und Kurzbeschreibung; der
+Volltext über `…/uitspraken/content?id=ECLI:…`, heute 98.807 und 74.130 Byte im ersten Versuch. Die
+Webseite `uitspraken.rechtspraak.nl` liefert ohne JavaScript nur 3.892 Byte. **Prüfauftrag:** ob es für
+die deutsche Rechtsprechung eine vergleichbare Schnittstelle gibt.
+
+**EUR-Lex den zweiten Tag ohne Auslieferung**, erneut HTTP 202 und null Byte auf die DSGVO. Artikel 6 und
+9 sind deshalb nicht gegengeprüft. **`nrwe.justiz.nrw.de` den zweiten Tag mit Connection reset.**
+
+### Nicht verfolgt mit Grund
+
+- **Grenzpartnerschaft, Verhandlungen mit den USA über Zugriff auf deutsche Polizeidaten** (netzpolitik
+  24.12.). Beitrag nicht gelesen, KI-Bezug nicht belegt. **Vermutung, dass biometrischer Abgleich den Kern
+  bildet, steht als Vermutung da.** Morgen prüfen.
+- **WhatsApp postquantensicher, Kommentar zur KI-Kryptoanalyse** (heise 24.12.). Ohne prüfbare Fundstelle,
+  **notiert** für den Strang KI und Verschlüsselung.
+- **OpenAI-Chef will US-Behörde, Starlink-Regeln, VR-Welt offline, Urinanalyse, Balkonspeicher.**
+  Produkt-, Verbands- oder Vermischtes-Themen.
+- **Jahresrückblicke** bei netzpolitik und heise.
