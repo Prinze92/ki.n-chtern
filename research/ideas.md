@@ -15000,3 +15000,91 @@ die deutsche Rechtsprechung eine vergleichbare Schnittstelle gibt.
 - **OpenAI-Chef will US-Behörde, Starlink-Regeln, VR-Welt offline, Urinanalyse, Balkonspeicher.**
   Produkt-, Verbands- oder Vermischtes-Themen.
 - **Jahresrückblicke** bei netzpolitik und heise.
+
+---
+
+## Recherchierte Einzelbefunde vom 26.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertfünfzehnter Tag.
+
+### Zufallszahlen als Messwerte in Hunderten Fachartikeln
+
+**Primärquelle 1, belastbar für die Methode, heute im Original gelesen.** Blacklight, „Hundreds of papers
+report randomly generated numbers as data", **10. Dezember 2026**,
+`https://blacklight.science/posts/papers-report-rng-data/`.
+
+Wörtlich: „In 500 published scientific papers, numbers presented as measured data match the outputs of
+random number generators. We scanned the source data of over a million papers for sequences that common
+generators produce from common seeds." Und: „In each of the 500 presented here, the values are plotted or
+tabulated as data, and we found no statement in the paper or supplementary information that they were
+simulated. None have editorial notices or retractions listed on Crossref."
+
+**Der Fall fürs Panel.** PLOS One (2026), doi:10.1371/journal.pone.0344573: Die als Sauerstoffaufnahme von
+15 Sportlern ausgewiesenen Werte sind nach Blacklight identisch mit `3.58 + 0.25 * np.random.randn(15)`
+beim Startwert 42, auf **14 Nachkommastellen**. Zufallswahrscheinlichkeit nach Blacklight „around 1 in
+10 200". Die hinterlegten Werte liegen auf Zenodo, der Befund ist nachprüfbar.
+
+**Verteilung nach Zeitschriften** (Blacklight, 500 Arbeiten): Nature Communications 168, PLOS One 47,
+Nature 20, PeerJ 19. **Für ein Balkenblatt geeignet, aber nur mit dem Hinweis aus den Quellen selbst:**
+Diese Zeitschriften verpflichten zur Veröffentlichung der Quelldaten und sind deshalb überhaupt prüfbar.
+Ohne diesen Satz bestraft das Blatt Transparenz.
+
+**Primärquelle 2, belastbar als Erklärung der betroffenen Seite, heute gelesen.** Institute for Protein
+Design der University of Washington, „Statement on Blacklight findings", **12. Dezember 2026** mit
+Nachträgen vom **14.** und **17. Dezember**, `https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/`.
+David Baker: „I am very concerned about the data abnormalities found in one of our papers …", dazu eine
+Entschuldigung bei Leserschaft und Zeitschrift und „thank Blacklight for identifying these problems". Am
+14.12. hat das Labor die Größenverteilungen aus **67** elektronenmikroskopischen Aufnahmen von Hand neu
+vermessen und die annotierten Aufnahmen zur unabhängigen Prüfung bereitgestellt. Am 17.12.: interne
+Prüfung mit KI-Agenten, **über 200 Arbeiten** analysiert.
+
+**Quelle 3, der deutschsprachige Zeiger, berichtet.** heise online und c't, 25.12.2026, 18:05 Uhr,
+Benjamin Kraft. Daraus die Zahlen zum Metascience Observatory von Dan Elton: rund **9,5 Millionen** frei
+zugängliche Artikel aus PubMed Central durchsucht, **541 Verdachtsfälle**, davon **201** Überschneidung
+mit Blacklight, acht bis neun Tage Rechenzeit auf einer einzelnen Grafikkarte, statistische
+Nachweisgrenze 2 hoch minus 44. **Die Übersicht ist geholt, aber nicht ausgewertet**, die Zahlen stehen
+bisher nur nach dem Bericht.
+
+**Einschränkungen, die alle aufs Blatt gehören.** Pseudozufall wird legitim genutzt, für Simulationen, für
+Imputation und für Jitter in Diagrammen. **Blacklight trifft ausdrücklich keine Aussage über Absichten.**
+Bei 50 der beanstandeten Arbeiten ließen sich wesentliche statistische Ergebnisse aus den beigefügten
+Datensätzen nicht berechnen. Blacklight vermutet, mehr als ein Prozent aller empirischen Arbeiten könnten
+künstliche Zahlen als reale Daten ausgeben; die Dunkelziffer folgt daraus nicht.
+
+**Der Punkt, der den Stoff zu unserem macht.** Beim Metascience Observatory entscheidet nach dem Bericht
+zuerst ein KI-Modell, ob es für die gefundenen Zufallszahlen eine legitime Erklärung gibt. Von 541
+veröffentlichten Verdachtsfällen seien bisher rund 50 von Menschen geprüft worden, in 45 Fällen habe sich
+der Verdacht bestätigt. **Eine Maschine sortiert Verdachtsfälle vor, die unter Klarnamen veröffentlicht
+werden.** Beide Initiatoren wollen künftig vor der Veröffentlichung stärker den Kontakt zu den Betroffenen
+suchen. Das ist dieselbe Frage, die wir an jede automatisierte Vorsortierung stellen, diesmal bei denen,
+die aufdecken.
+
+**Tonlage:** namentlich benannte Arbeiten und Personen, teils mit eigener Erklärung. Beschreibend bleiben,
+keine Fälschungsvorwürfe, und die Entschuldigung gehört in den Post, nicht nur der Fund.
+
+**Noch zu tun:** Übersicht des Metascience Observatory auswerten, zurückgezogene Metastudie identifizieren,
+PLOS-One-Arbeit gegenlesen.
+
+### Gelesen und verworfen
+
+- **Fehlwarnung vor dem 40C3** (heise 26.12., 01:39). Ein Troll verschickte am 25.12. über eine
+  ungesicherte Programmierschnittstelle des Request Trackers der CCC-Veranstaltungsgesellschaft E-Mails an
+  mehr als 5.000 Adressen, mit der Aufforderung, Hamburg zu verlassen. Der CCC: „Diese E-Mails wurden
+  nicht von uns verfasst." Zugriff auf Kommunikationsinhalte oder Adressen war nach CCC-Angaben nicht
+  möglich. **Kein KI-Anteil, also nicht unser Thema.**
+
+### Offen geblieben
+
+- **EU-US-Datenpakt** (heise 25.12., 16:56) und **Grenzpartnerschaft** (netzpolitik 24.12.). Beide
+  Beiträge nicht gelesen. Ob biometrischer Abgleich den Kern bildet, bleibt unbelegt. **Zweiter Tag
+  offen.**
+
+### Betriebsmeldungen
+
+**EUR-Lex den dritten Tag ohne Auslieferung**, erneut HTTP 202 und null Byte.
+**`gesetze-im-internet.de` den vierten Tag nicht nutzbar**, zwei weitere Versuche, beide Connection reset.
+
+**Befund zur Lage:** Seit dem 22.12. war keine deutsche Rechtsquelle mehr erreichbar, EUR-Lex nur an einem
+von fünf Tagen, während ausländische und private Quellen zuverlässig antworten. **Solange das so bleibt,
+lassen sich Rechtszitate nicht frisch prüfen**, und genau darauf beruht das Markenversprechen. Der
+Prüfauftrag für eine Ersatzroute wird dringender.
