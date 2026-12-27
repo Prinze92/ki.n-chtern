@@ -15088,3 +15088,91 @@ PLOS-One-Arbeit gegenlesen.
 von fünf Tagen, während ausländische und private Quellen zuverlässig antworten. **Solange das so bleibt,
 lassen sich Rechtszitate nicht frisch prüfen**, und genau darauf beruht das Markenversprechen. Der
 Prüfauftrag für eine Ersatzroute wird dringender.
+
+---
+
+## Recherchierte Einzelbefunde vom 27.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertsechzehnter Tag. Nachrichtenfenster fast leer, Ertrag
+aus einem offenen Punkt.
+
+### § 37a BDSG gilt seit dem 20. November 2026, und meine Annahme dazu war falsch
+
+**Belastbar, amtliches Verkündungsblatt, heute im Original gelesen.** Gesetz zur Umsetzung der Richtlinie
+(EU) 2023/2225 über Verbraucherkreditverträge und zur Regelung der Förderung klimaneutraler Mobilität vom
+**12. Mai 2026**, BGBl. 2026 I Nr. 139, ausgegeben zu Bonn am **18. Mai 2026**, 51 Seiten.
+`https://www.recht.bund.de/eli/bund/bgbl-1/2026/139`.
+
+**Artikel 3 ändert das BDSG.** Wörtlich: „3. § 31 wird gestrichen. 4. Nach § 37 wird der folgende § 37a
+eingefügt". In der Inhaltsübersicht steht seither „§ 31 (weggefallen)".
+
+**Geltungsdatum, Artikel 16 Absatz 1 wörtlich:** „Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am
+20. November 2026 in Kraft." Absatz 2 nennt als Ausnahmen nur Artikel 1 Nummer 6 Buchstabe c und Nummer
+19, in Artikel 7 Nummer 6 den § 34l der Gewerbeordnung sowie Artikel 15. **Artikel 3 steht nicht darunter,
+also gilt § 37a BDSG seit dem 20. November 2026.**
+
+**Wortlautabgleich:** Der am 14.12. an `gesetze-im-internet.de` gelesene Text stimmt mit dem
+Verkündungstext überein, Absatz 2 Nummer 1 Buchstabe b bis d verbietet „das Alter, das Geschlecht, der
+Name der betroffenen Person oder personenbezogene Daten aus der Nutzung sozialer Netzwerke",
+„Informationen über Zahlungseingänge und -ausgänge auf und von Bankkonten" und „Anschriftendaten".
+**Das Panel ist damit am Verkündungsblatt gegengeprüft.**
+
+**Neu fürs Blatt „Was du tun kannst", Absatz 3 Nummer 4:** Eine offene Forderung darf eine Auskunftei nur
+berücksichtigen, wenn der Schuldner nach Fälligkeit „mindestens zweimal schriftlich gemahnt worden" ist,
+die erste Mahnung „mindestens vier Wochen" zurückliegt, er zuvor „über eine mögliche Berücksichtigung
+durch eine Auskunftei unterrichtet worden" ist und er die Forderung nicht bestritten hat. **Vier
+Bedingungen, jede für sich prüfbar.**
+
+**Status des Kandidaten: baubereit.** Das Geltungsdatum war die letzte Lücke.
+
+### Eigener Fehler, festgehalten
+
+**Angenommen hatte ich** am 14.12., § 37a stamme aus BGBl. 2026 I Nr. 199, weil die Rahmenseite des BDSG
+dieses Gesetz als jüngste Änderung nennt. Der offene Punkt war entsprechend formuliert.
+
+**Tatsächlich** ist Nr. 199 das Gesetz für den Bürokratierückbau im Bereich des Bundesministeriums des
+Innern vom 03.07.2026, verkündet am 09.07.2026. **Sein Artikel 3 ändert am BDSG nur § 62 Absatz 6 und § 70
+Absatz 1 Satz 2 Nummer 8 und 9.** Die Zeichenfolge „37a" kommt im ganzen fünfzehnseitigen Text kein
+einziges Mal vor. Artikel 16 Absatz 1 dort: „Dieses Gesetz tritt vorbehaltlich der Absätze 2 bis 4 am Tag
+nach der Verkündung in Kraft."
+
+**Ursache:** Aus einer Lesefassung lässt sich ablesen, welches Gesetz zuletzt geändert hat, nicht aber,
+welches eine bestimmte Vorschrift eingefügt hat. Ich habe das eine für das andere genommen.
+**Veröffentlicht ist dazu nichts**, der Post liegt im Entwurf, auf keinem Blatt stand je eine Zahl aus
+dieser Annahme. Deshalb kein Korrektur-Post, aber dieser Eintrag.
+
+**Regel daraus:** Für ein Geltungsdatum braucht es das Änderungsgesetz und dort den Geltungsartikel samt
+Ausnahmeliste. Dieselbe Lehre wie am 02. und 04.12. bei Artikel 113 der KI-Verordnung. **Zweimal im selben
+Monat ist kein Ausrutscher, sondern eine Lücke im Vorgehen.**
+
+### Betriebsmeldung: neue amtliche Route zu deutschem Recht
+
+**Der Prüfauftrag vom 24.12. ist erledigt.** `recht.bund.de` ist erreichbar und nutzbar. Die Übersicht des
+Bundesgesetzblatts Teil I liegt unter `/de/bundesgesetzblatt/bgbl-1/bgbl-1_node.html` und listet die
+Ausgaben chronologisch. Jede Ausgabe hat eine ELI-Adresse `recht.bund.de/eli/bund/bgbl-1/<Jahr>/<Nummer>`,
+der Regelungstext liegt unter
+`recht.bund.de/bgbl/1/<Jahr>/<Nummer>/regelungstext.pdf?__blob=publicationFile&v=1`.
+**Zu jedem PDF wird eine MD5-Prüfsumme veröffentlicht**, und beim heute geholten Regelungstext der Nummer
+199 stimmte sie überein: `906110edd00c305a4d167394fb63a6b1`.
+
+**Grenze der Route:** Sie liefert Verkündungstexte, also den Stand bei Erlass, keine geltende Fassung mit
+allen Änderungen. Für Geltungsdaten ist sie die bessere Quelle, für ein Panel aus geltendem Recht braucht
+es weiter die Lesefassung oder die Kette der Änderungsgesetze.
+
+**`gesetze-im-internet.de` den fünften Tag nicht nutzbar**, zwei weitere Versuche, beide Connection reset.
+**EUR-Lex den vierten Tag ohne Auslieferung.**
+
+### Nicht verfolgt mit Grund
+
+- **Industrie und „Physical AI"** (heise 26.12., 16:07). Verbandsaussagen der BDI-Hauptgeschäftsführerin,
+  Begriffsbestimmung vom Bitkom, **keine prüfbaren Zahlen zur KI**. Für den Zuschauer ändert sich nichts.
+- **Widerstand gegen Überwachung, Wochenrückblick** (netzpolitik 26.12.). Porträt und Hausmitteilung.
+- **Yotpo-Sicherheitsvorfall, Speicherkrise, Ruby 4.1, VR-Rückblicke, E-Auto-Rabatte.** Kein KI-Anteil
+  oder Tabu.
+
+### Kein Kommentarvorschlag
+
+Im 24-Stunden-Fenster lag bei heise genau ein KI-Beitrag, die Verbandsaussagen zur Industrie, und dazu
+lässt sich nichts Geprüftes beitragen, das die Frage des Beitrags beantwortet. **Zweiter Tag ohne
+Vorschlag, sechster Lauf im Monat mit höchstens einem.** Der 40C3 läuft vom 27. bis 30.12. und sollte das
+Fenster wieder füllen.
