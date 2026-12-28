@@ -15176,3 +15176,94 @@ Im 24-Stunden-Fenster lag bei heise genau ein KI-Beitrag, die Verbandsaussagen z
 lässt sich nichts Geprüftes beitragen, das die Frage des Beitrags beantwortet. **Zweiter Tag ohne
 Vorschlag, sechster Lauf im Monat mit höchstens einem.** Der 40C3 läuft vom 27. bis 30.12. und sollte das
 Fenster wieder füllen.
+
+---
+
+## Recherchierte Einzelbefunde vom 28.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertsiebzehnter Tag. Der 40C3 läuft, das Fenster ist wieder
+voll.
+
+### Giftnotruf: mehr Anrufe, weil die KI dorthin verweist
+
+**Berichtet, nahe an der Primärquelle.** heise online, 27.12.2026, 11:42 Uhr, dpa, mit wörtlichen Zitaten
+von Dagmar Prasa, Leiterin des gemeinsamen Giftinformationszentrums mit Sitz in Erfurt (Träger: Thüringen,
+Sachsen, Sachsen-Anhalt, Mecklenburg-Vorpommern, gegründet 1994, Nummer 0361 730730).
+`https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html`
+**Die eigene Seite des Zentrums antwortet mit HTTP 403**, eine eigene Fundstelle fehlt also.
+
+**Zahlen.** Vorjahr rund **27.100 Anrufe**, 2026 bis zum **8. Dezember etwa 32.450**. Anlässe vorläufig:
+Arznei **44,1 Prozent**, Chemikalien **13,3 Prozent**, Lebensmittel **8,3 Prozent**. Nach Ländern bis
+Anfang Dezember: Sachsen rund 9.350, Thüringen rund 4.590, Sachsen-Anhalt rund 4.000,
+Mecklenburg-Vorpommern rund 3.400.
+
+**Nachgerechnet:** 27.100 auf 32.450 sind 19,7 Prozent, **und der Vergleich hinkt zugunsten des
+Vorjahres**, weil gut drei Wochen fehlen. Die vier Länderzahlen ergeben rund 21.340; der Rest kommt
+überwiegend aus anderen Bundesländern, weil das Zentrum nachts auch für sie erreichbar ist. **Eine
+Hochrechnung aufs volle Jahr wäre unsere Schätzung und bleibt draußen.**
+
+**Der Widerspruch, der den Post trägt.** Die Überschrift lautet „KI schickt immer mehr Menschen zum
+Giftnotruf". Prasa sagt dagegen, sie und ihr Team seien „froh, dass die Anrufer sich nicht nur auf die
+Informationen aus dem Internet verließen", und „In vielen Fällen ist das schon ganz gut, was da angegeben
+wird. Aber manchmal kommt es eben auch zu Fehlern." **Den tatsächlichen Schaden benennt sie anders:** „Das
+führt aber zum Teil dazu, dass man auch wertvolle Zeit verliert, dass man dann stundenlang erst mal nach
+Informationen sucht und dann erst bei uns anruft." Dazu die Belastung: bestimmte Dienste mussten doppelt
+besetzt werden, mehr Personal gab es nicht.
+
+**Tonlage:** Es geht um Vergiftungen, oft von Kindern. **Kein Humor.** Der Hinweis auf die Vergiftungs-App
+des Bundesinstituts für Risikobewertung und auf die Notrufnummer gehört in den Post, weil er nützt.
+
+**Offen:** eigene Fundstelle für die Jahreszahlen, dazu die Zahl der Vergiftungsfälle insgesamt. Bis dahin
+ist der Zusammenhang die Einschätzung der Leiterin, keine Messung.
+
+### Max Schrems zum Digitalomnibus (40C3)
+
+**Berichtet, überwiegend Positionen.** heise online, 27.12.2026, 15:15 Uhr, Falk Steiner.
+Kern: Die EU-Kommission wolle KI-Training über das berechtigte Interesse nach Artikel 6 DSGVO
+ermöglichen; Widerspruch bliebe möglich, eine Information der Betroffenen nicht. Dazu ein neuer Artikel
+88a DSGVO zum Speichern von Daten auf Endgeräten und ein im Rat gestrichener Vorschlag für Artikel 88b
+zur Cookie-Frage.
+
+**Die eine prüfbare Zahl, als Angabe von Schrems:** „nur 0,5 Prozent aller in Irland ausgesprochenen
+Strafen" seien eingesammelt worden, der Rest liege „auf ewig in Berufungsverfahren". **Vor einer Prüfung
+an einer Veröffentlichung von noyb oder an den Tätigkeitsberichten der irischen Behörde kommt sie auf kein
+Blatt.**
+
+**Die Zuspitzung, nur mit Zuschreibung verwendbar:** selbst das Training von Killerdrohnen könne ein
+legitimer Verarbeitungszweck werden.
+
+**Bezug zu Post 28:** Dort stützt sich die Darstellung darauf, dass OpenAI für die erste Werbestufe das
+berechtigte Interesse heranzieht. Die Verbindung zum Omnibus ist thematisch, **nicht belegt**, und Post 28
+kennzeichnet die OpenAI-Zuordnung selbst als berichtet. **Für einen eigenen Post fehlt der Omnibus-Text**,
+EUR-Lex antwortet den fünften Tag nicht.
+
+### Geschlossen: § 5a Absatz 4 UWG
+
+**Belastbar**, heute an `gesetze-im-internet.de/uwg_2004/__5a.html` gelesen, nach fünf Tagen Ausfall im
+ersten Versuch. Wörtlich: „Unlauter handelt auch, wer den kommerziellen Zweck einer geschäftlichen
+Handlung nicht kenntlich macht, sofern sich dieser nicht unmittelbar aus den Umständen ergibt, und das
+Nichtkenntlichmachen geeignet ist, den Verbraucher oder sonstigen Marktteilnehmer zu einer geschäftlichen
+Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte." Und: „Der Erhalt oder das
+Versprechen einer Gegenleistung wird vermutet, es sei denn der Handelnde macht glaubhaft, dass er eine
+solche nicht erhalten hat."
+
+**Der letzte Satz ist das Panel** für den Kandidaten zu Provisionen bei KI-Kaufempfehlungen. **Was die
+Vorschrift für einen KI-Assistenten bedeutet, bewerten wir nicht**, das wäre Rechtsberatung.
+
+### Notiert, nicht verfolgt
+
+- **Drei weitere 40C3-Vorträge** (EUDI-Wallet-Frist, verschlüsselte Gruppenchats, API-Missbrauch). Kein
+  KI-Bezug im Kern, Kongress läuft bis 30.12.
+- **Digitale Brieftasche d-you und „faktischer Nutzungszwang"** (netzpolitik 27.12.). Dritter Beitrag in
+  fünf Tagen, kein KI-Bezug.
+- **Nature.com seit Heiligabend offline** (heise 27.12.). **Ausdrücklich ohne Verbindung** zum Fund vom
+  26.12. über Zufallszahlen in Nature-Arbeiten; eine solche Verbindung wäre Spekulation.
+- **Smart Meter ohne Datentransparenz** (heise 27.12.). **Notiert** für den Energie- und
+  Rechenzentrumsstrang.
+- **Cyberangriffe auf Adesso und Coinbase, Bitkom zu Drohnenshows, Nvidia-Nachfolge, Saugroboter.** Kein
+  KI-Anteil oder Produktthemen.
+
+### Betriebsmeldungen
+
+**`gesetze-im-internet.de` ist zurück**, nach fünf Tagen. **EUR-Lex fällt den fünften Tag aus.**
+**`ggiz-erfurt.de` antwortet mit HTTP 403.**
