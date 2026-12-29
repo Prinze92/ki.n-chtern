@@ -15267,3 +15267,99 @@ Vorschrift für einen KI-Assistenten bedeutet, bewerten wir nicht**, das wäre R
 
 **`gesetze-im-internet.de` ist zurück**, nach fünf Tagen. **EUR-Lex fällt den fünften Tag aus.**
 **`ggiz-erfurt.de` antwortet mit HTTP 403.**
+
+---
+
+## Recherchierte Einzelbefunde vom 29.12.2026
+
+Rückstau 4 (Posts 27 bis 30), kein Neubau. Hundertachtzehnter Tag. Guter Tag, zwei Primärquellen gelesen.
+
+### Verbraucherzentrale Niedersachsen mahnt Meta wegen des KI-Agenten Muse ab
+
+**Primärquelle, heute im Original gelesen.** Verbraucherzentrale Niedersachsen, Pressemitteilung vom
+**28. Dezember 2026**.
+`https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272`
+Abgemahnt ist die **Meta Platforms Ireland Limited**, wegen der Nutzungsbedingungen für Muse und wegen
+eines fehlenden Impressums auf muse.ai. **Belastbar für das, was die Verbraucherzentrale beanstandet.
+Nicht belastbar für den Inhalt der Klauseln**, die Nutzungsbedingungen haben wir nicht gelesen.
+
+**Beanstandet nach der Mitteilung:** Altersschätzung ohne Angabe von Methode, Zweck und Folgen, „gerade in
+Bezug auf die Nutzung des Dienstes durch Minderjährige" widersprüchlich. Einräumung des Rechts, eigene
+Inhalte zu verändern oder zur Verbesserung der KI zu verwenden, ohne dass klar wird, welche Rechte für
+welche Zwecke gelten und wie sich das widerrufen lässt. Das Recht, Aktivitäten des Agenten „nach eigenem
+Ermessen zu überwachen, aufzuzeichnen, zu überprüfen, zu unterbrechen, zu blockieren oder zu verändern".
+Abwälzung der Pflicht, Einwilligungen Dritter einzuholen, auf die Nutzenden, etwa beim Zugriff auf
+Kontakte, E-Mails oder Chatverläufe.
+
+**Der Punkt, den die Berichterstattung auslässt:** Zu den Gebühren schreibt die Verbraucherzentrale, Meta
+behalte sich vor, sie jederzeit einzuführen, und „sogar eine rückwirkende Einführung wäre danach möglich".
+**Die Rückwirkung steht nur in der Mitteilung.**
+
+**Panel-Kandidaten, beide wörtlich von Rechtsexpertin Tiana Schönbohm.** Lang: „Der KI-Agent Muse greift
+tief in den digitalen Alltag seiner Nutzerinnen und Nutzer ein, kann Konten, Nachrichten oder Adressbücher
+verknüpfen. Umso inakzeptabler ist es, wenn grundlegende Transparenzpflichten missachtet werden und das
+rechtliche Risiko einseitig auf die Nutzenden abgewälzt wird." Kurz: „Die datenschutzrechtliche
+Verantwortung auf diese Weise auf Verbraucherinnen und Verbraucher abzuwälzen, ist rechtlich nicht
+haltbar."
+
+**Was den Post fair macht, aus derselben Mitteilung:** „Muse ist nicht automatisch aktiv. Erst nach der
+Einrichtung eines Nutzerkontos kann der KI-Agent mit WhatsApp oder anderen Meta-Diensten verknüpft
+werden." Dazu der Rat, bei der Einrichtung zu prüfen, welche Dienste verbunden werden, und die
+Einstellungen später zu kontrollieren.
+
+**Der Satz fürs vorletzte Blatt, wörtlich:** „Selbst, wenn nachträglich die Verwendung der Daten zu
+Trainingszwecken deaktiviert werden kann, ist nicht ausgeschlossen, dass mit den eigenen Daten die KI
+bereits trainiert wurde."
+
+**Offen:** die Nutzungsbedingungen im Wortlaut, damit eine Klausel zitiert statt zusammengefasst wird.
+Eine Äußerung von Meta gibt es nicht; bei einer laufenden Abmahnfrist ist das normal und gehört aufs
+Quellenblatt.
+
+### Geschlossen: Artikel 20 und 21 DSA, Twitch-Kandidat ist vollständig
+
+**Belastbar**, heute am Amtsblatt gelesen, Verordnung (EU) 2022/2065, `CELEX:32022R2065`.
+
+**Artikel 20 Absatz 1:** Anbieter von Online-Plattformen gewähren „während eines Zeitraums von mindestens
+sechs Monaten nach einer Entscheidung" Zugang zu einem „wirksamen internen Beschwerdemanagementsystem",
+das „eine elektronische und kostenlose Einreichung von Beschwerden" ermöglicht. Erfasst ist unter anderem
+die Entscheidung, „ob das Konto des Nutzers ausgesetzt oder geschlossen wird". **Absatz 2:** Die sechs
+Monate beginnen mit dem Tag der Inkenntnissetzung nach Artikel 16 Absatz 5 oder Artikel 17.
+
+**Artikel 21 Absatz 1:** Betroffene haben das Recht, „eine gemäß Absatz 3 des vorliegenden Artikels
+zertifizierte außergerichtliche Streitbeilegungsstelle zu wählen"; die Plattformen müssen darüber „in
+klarer und benutzerfreundlicher Form auf ihrer Online-Schnittstelle" informieren. Der Gang vor Gericht
+bleibt unberührt.
+
+**Damit hat der Twitch-Kandidat sein Blatt „Was du tun kannst". Status: baubereit.**
+
+### Suchen ohne KI-Texte, Vorhaben Selbstexperiment
+
+**Berichtet**, heise online 28.12.2026, 20:42 Uhr. Die EFF hat eine Browsererweiterung veröffentlicht, die
+nach dem Bericht nichts anderes tut, als einen Suchparameter anzuhängen: bei Bing `&noAI=1`, bei Google
+einen Parameter, der nur die KI-Zusammenfassung entfernt. Die Erweiterung wirke nur auf google.com und
+bing.com, nicht auf google.de. **Von uns nicht getestet.**
+
+**Vorhaben:** die Parameter selbst ausprobieren und dokumentieren. **Das wäre der erste Post der Bauform
+Das Selbstexperiment**, die wir bisher nie verwendet haben, weil wir nie selbst getestet haben.
+
+### Notiert, nicht verfolgt
+
+- **Geheimdienstreform mit angekündigten Klagen** (heise 28.12., 22:17). Zu spät im Fenster, nicht
+  gelesen, **notiert** für den VSG-NRW-Strang.
+- **d-you, drei weitere Beiträge** (netzpolitik und heise 28.12.). Kein KI-Bezug, inzwischen sechster
+  Beitrag in sechs Tagen.
+- **Offene API-Schlüssel in Mistral-Sandboxes** (heise 28.12.). **Notiert**, weil es einen KI-Anbieter
+  betrifft.
+- **Google will Gemini am Knacken von Verschlüsselung hindern** (heise 28.12.). **Notiert** für den Strang
+  KI und Kryptografie.
+- **40C3-Vortrag mit „ernüchternder Bestandsaufnahme zu humanoiden Robotern"** (heise 28.12.). **Notiert**,
+  passt zum Zuschnitt, nicht gelesen.
+
+### Betriebsmeldungen
+
+**EUR-Lex antwortet wieder.** Stand nach den eigenen Notizen: 22.12. geliefert, 23.12. nur teilweise (DSA
+ja, KI-Verordnung nein), 24. bis 28.12. gar nicht, 29.12. wieder im ersten Versuch mit 885.978 Byte.
+
+**`ggiz-erfurt.de` weiterhin HTTP 403.**
+**`verbraucherzentrale-niedersachsen.de` gut nutzbar**, Pressemitteilungen unter
+`/pressemitteilungen/<slug>-<id>`.
