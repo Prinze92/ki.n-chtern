@@ -15363,3 +15363,92 @@ ja, KI-Verordnung nein), 24. bis 28.12. gar nicht, 29.12. wieder im ersten Versu
 **`ggiz-erfurt.de` weiterhin HTTP 403.**
 **`verbraucherzentrale-niedersachsen.de` gut nutzbar**, Pressemitteilungen unter
 `/pressemitteilungen/<slug>-<id>`.
+
+---
+
+## Recherchierte Einzelbefunde vom 30.12.2026
+
+### KI-Detektoren messen ihre beworbene Verlässlichkeit an Text von vor ChatGPT
+
+**Die Fundstelle, heute im Original gelesen.** Pangram, Model Card Pangram 4.2,
+`https://www.pangram.com/research/model-card/pangram-4-2`, abgerufen 30.12.2026. Wörtlich:
+„We evaluate Pangram 4.2 on 1,000,000 unseen pre-2022 English FineWeb documents, separated by length
+into five equal buckets of 200,000 documents each." Die ausgewiesene Falsch-Positiv-Rate dieser Messung
+beträgt **0,0107 Prozent**, also rund ein Fehlalarm auf 9.300 Dokumente. Nach Länge aufgeschlüsselt:
+50 bis 249 Wörter 0,019 Prozent, 250 bis 499 Wörter 0,009, 500 bis 999 Wörter 0,007, 1.000 bis 1.499
+Wörter 0,011, 1.500 bis 3.000 Wörter 0,009.
+
+**Die Werbung dazu.** Startseite `https://www.pangram.com/` und Hochschulseite
+`https://www.pangram.com/de/use-cases/universities`, beide abgerufen 30.12.2026, tragen die Kachel
+„1 in 10,000 False positive rate". Die Zahl passt zur Messung. Die Datierung des Testmaterials steht nur
+im Model Card.
+
+**Weitere Zahlen aus derselben Tabelle.** Mehrsprachige Falsch-Positiv-Rate 0,007 Prozent auf 996.273
+Dokumenten in 104 Sprachen. Drittanbieter-Vergleiche mit menschlichem Text: SAMuLCAT, ausdrücklich
+„Pre-2022 ESL learner essays", 5.795 Texte, 0 Prozent; ICNALE WE 5.593, 0 Prozent; MICUSP 829, 0 Prozent.
+**Falsch-Negativ-Rate bei KI-geschriebenen juristischen Gutachten: 23 Prozent** auf 2.395 Texten. Gepoolt
+über zwölf Modelle liegt die Erkennungsrate bei 98,23 Prozent auf 126.846 Texten.
+
+**Selbstauskunft zu Grenzen, wörtlich.** „We acknowledge that our model has a non-zero error rate and its
+errors may result in such harms." Und zur Dateiform: „Raw text and .docx files are recommended over PDFs
+when available, because PDF parsing can sometimes introduce unintended artifacts. PDF results should
+always be double-checked."
+
+**Die Untersuchung dazu, einzelquelle.** Adam Conway, „I spent three months investigating Pangram's false
+positives, built my own AI detector, and found more than I bargained for", XDA Developers, 21.12.2026,
+Nachtrag 25.12.2026,
+`https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/`.
+Kern: Ein eigener Artikel wurde von Pangram 4.0 mit 73,11 Prozent KI-Anteil bewertet, derselbe Text von
+Pangram 4.1 mit 55,80 Prozent. In einer Stichprobe von 19 eigenen Artikeln aus 2025 enthielten sechs
+Passagen mit KI-Verdacht. Im Napster-Versuch schrieb ChatGPT denselben Artikel zweimal mit identischen
+Fakten, einmal „Use the journalistic style of 2001", einmal 2026; Pangram hielt die 806 Wörter im Stil
+von 2001 für zu 100 Prozent menschengeschrieben und den Text im Stil von 2026 für zu 100 Prozent
+KI-generiert, beides mit hoher Zuversicht. Weitere Auslöser nach Conway: eine hinzugefügte Überschrift,
+gerade statt typografische Apostrophe, das Programm, mit dem ein PDF exportiert wurde. Nach dem Nachtrag
+vom 25.12. hat Pangram mit Version 4.2 reagiert, und zwei zuvor als vollständig KI-geschrieben
+eingestufte Artikel gelten dort als vollständig menschengeschrieben.
+
+**Noch ungeprüft.** Conways Gegenzahlen zur beworbenen Rate, nämlich 1 zu 1.855 für Pangram 3.3.2 und
+rund 1 zu 5.250 für akademisches Schreiben, stehen im Model Card 4.2 nicht. Einstieg für den nächsten
+Versuch: `pangram.com/blog/is-pangram-accurate` und `/blog/third-party-pangram-evals`.
+
+**Warum das für dieses Konto zählt.** Es ist der Beleg von der Gegenseite für unsere eigene Regel vom
+14.08.2026, dass das Vermeiden von KI-Merkmalen nichts beweist. Ein Detektor, der denselben Inhalt je
+nach Jahreszahl freispricht oder verurteilt, misst die Mode und nicht den Menschen.
+
+### Gegenstimme zum Amsterdamer Brillen-Urteil
+
+heise online, 29.12.2026, 13:06 Uhr, Nico Jurran, „Meta-Brillen: Forscher kritisiert niederländisches
+Verkaufsverbot". Prof. Dr. Philipp A. Rauschnabel, Universität der Bundeswehr München, hält die
+Risikoabwägung für unzureichend begründet; heimliche Aufnahmen seien „ein reales Problem", es gebe aber
+keine belastbaren Zahlen dazu, wie häufig die Brillen dafür eingesetzt würden oder ob sie die Gesamtzahl
+solcher Fälle erhöhten. **Neu an Tatsachen:** Meta hat Berufung angekündigt, die Entscheidungen sind
+vorläufig, das Verbot erfasst die Modelle von Meta, Ray-Ban und Oakley aus den Verfahren. Er warnt
+außerdem vor dem Bundesratsvorschlag vom 20.11.2026, § 8 TDDDG auf Geräte auszuweiten, die technisch
+unbemerkt aufzeichnen können, weil das wörtlich genommen Smartphones, Smartwatches und vernetzte Autos
+erfassen würde.
+
+**Was dagegen steht, aus dem Primärdokument.** Der Tenor untersagt die Verarbeitung personenbezogener
+Daten, „waaronder mede wordt begrepen: het trainen van een AI-model" (ECLI:NL:RBAMS:2026:12601, am
+25.12.2026 im Volltext gelesen). Das Urteil hängt also nicht an der Aufnahme allein.
+
+### Hochschulen und generative KI
+
+netzpolitik.org, 29.12.2026, 16:54 Uhr, Esther Menhard, „Aiaiai-Kollektiv fordert: KI-freie Räume an
+Hochschulen". Sarah Fitterer und Dominik Gangl, TU Berlin, fordern den „Unausweichlichkeitsdiskurs" ein.
+Zwei Probleme: individueller Lernverlust und ein Kreislauf, in dem öffentlich finanziertes Wissen als
+Trainingsmaterial abfließt und als Lizenz zurückgekauft wird. **Für einen Post fehlen die Studien**, auf
+die sich der Text zweimal ohne Fundstelle beruft. Der Artikel nennt Anthropic neben OpenAI und Google;
+Anthropic stellt das hier benutzte Werkzeug, Offenlegungsregel aus Post 8 beachten.
+
+### Routen und Sperren, Stand 30.12.2026
+
+**`pangram.com` vollständig nutzbar.** Model Card unter `/research/model-card/pangram-<version>`,
+Hochschulseite unter `/de/use-cases/universities`. Die deutsche Fassung ist nur in der Navigation
+übersetzt.
+**`xda-developers.com` erreichbar**, 1,39 MB je Artikel, Fließtext sauber aus dem HTML zu lösen.
+**`gesetze-im-internet.de` pfadabhängig.** `/tdddg/__8.html` liefert HTTP 404 bei 236 Byte, der Server
+antwortet also; `/tddg/__8.html` bricht dreimal mit Verbindungsabbruch ab. **Die Diagnose bleibt offen**,
+und das ist dieselbe Verwechslung wie am 22.12.: Ein geratener Pfad sieht aus wie eine Sperre. Nächster
+Versuch über das Inhaltsverzeichnis des Gesetzes, nicht über einen geratenen Paragrafenpfad.
+**`bundesrat.de` zweiten Tag nicht erreichbar**, Verbindungsabbruch.
