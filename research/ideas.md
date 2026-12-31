@@ -15452,3 +15452,149 @@ antwortet also; `/tddg/__8.html` bricht dreimal mit Verbindungsabbruch ab. **Die
 und das ist dieselbe Verwechslung wie am 22.12.: Ein geratener Pfad sieht aus wie eine Sperre. Nächster
 Versuch über das Inhaltsverzeichnis des Gesetzes, nicht über einen geratenen Paragrafenpfad.
 **`bundesrat.de` zweiten Tag nicht erreichbar**, Verbindungsabbruch.
+
+---
+
+## Recherchierte Einzelbefunde vom 31.12.2026
+
+### Smarte Rauchmelder: zwei belastbare Quellen, die verschiedene Dinge behaupten
+
+**Primärquelle eins, heute im Volltext gelesen.** Jana Bergk, Karola Köpferl, Andy Börner, Albrecht
+Kurze, „Datenspuren und Auswirkungen smarter Rauchmelder auf Privatheit im Zuhause", in: Mensch und
+Computer 2026 – Tagungsband, Gesellschaft für Informatik, Duisburg, 30. August bis 2. September 2026,
+DOI 10.18420/muc2026-mci-ws105-210, sieben Seiten. Gefördert vom Bundesministerium für Forschung,
+Technologie und Raumfahrt, FKZ 16KIS1868K. **Aufbau:** nachgebautes Sensorsystem, das die Datensammlung
+des Techem Multisensor Plus emuliert, neun beziehungsweise zehn Tage in drei Haushalten (Single, Paar,
+Familie mit drei Kindern), Sensoren an der Zimmerdecke, Aggregation zu Stundenmittelwerten wie beim
+Original, Visualisierung an einem Grafana-Dashboard nach dem Vorbild der Techem- und Vonovia-App.
+**Ergebnis wörtlich:** „selbst eine zeitlich deutlich reduzierte Auflösung ausreicht, um Aktivitäten und
+Anwesenheit grundlegend zu rekonstruieren, insbesondere durch Kontextwissen, allerdings auch
+Fehlinterpretationen auftreten."
+
+**Der KI-Satz aus der Studie, wörtlich.** „Denn wenn feiner aufgelöste Daten vorliegen, ist nicht
+auszuschließen, dass geänderte Sichten und Auswertungen (KI-basiert, Compressed Sensing etc.) doch eine
+Interpretation erlauben, deren Nachvollziehbarkeit den Betroffenen vorenthalten ist." **Das ist eine
+Möglichkeit, kein Befund.** Rekonstruiert haben in dieser Studie Menschen mit Kontextwissen.
+
+**Die Deutungen der Teilnehmenden.** Temperaturanstieg als Heizen, Abfall der Luftfeuchtigkeit als
+Lüften, hohe Luftfeuchtigkeit in der Küche als Kochen, allmählich steigende Temperatur im Schlafzimmer
+als Schlafen, konstant niedrige Luftfeuchtigkeit als Abwesenheit. Zitat eines Teilnehmers: „Ob man
+ausgeschlafen hat, wie viele Leute da geschlafen haben und in welchen Zimmern, das ist ja schon fast,
+ähm, privat."
+
+**Primärquelle zwei, heute im Original gelesen.** Techem, Datenschutzseite zum Multisensor Plus,
+`https://www.techem.com/de/de/geraete/multisensorplus-datenschutz`, abgerufen 31.12.2026. Auf die eigene
+Frage „Kann man die Anwesenheit von Personen in der Wohnung nachvollziehen?": „Nein. Weder Vermietende
+noch Techem können feststellen, in welchen Räumen sich wie viele Personen aufhalten. Auch, ob Personen
+die Wohnung verlassen oder nach Hause kommen, ist nicht nachvollziehbar." Technische Eckdaten von
+derselben Seite: „ein Mittelwert pro Stunde" aus Temperatur und relativer Luftfeuchte, Übertragung nur
+bei aktivierter Datenübermittlung und gültiger Einwilligung, Whitelist-Prüfung im Smart Reader,
+Abschalten ausschließlich manuell am Gerät vor Ort, keine Mikrofone und keine Kameras.
+
+**Die Berichterstattung überzieht.** netzpolitik.org, 30.12.2026, 17:10 Uhr, Martin Schwarzbeck,
+„Smarte Rauchmelder: So genau kann Vonovia Wohnungen überwachen", setzt hinter das Techem-Zitat den
+Zwischenruf „Von wegen!". Die Studie belegt das so nicht. Sie zeigt, was Personen mit Kontextwissen aus
+stündlichen Raumklimadaten rekonstruieren können, Techems Satz handelt davon, was Vermieter und Techem
+feststellen können. **Die beiden Aussagen widersprechen sich nur teilweise, und genau dieser Teil ist
+der Post.**
+
+**Offen.** Zahl der verbauten Geräte, Stand der Gerichtsverfahren (netzpolitik verweist auf das
+Landgericht Bochum über einen Bericht von nd-aktuell, also berichtet), und der 40C3-Vortrag selbst unter
+`media.ccc.de/v/40c3-3163-es-liegt-was-in-der-luft-zu-den-datenspuren-smarter-rauchmelder`.
+
+### ver.di-Befragung zu Digitalisierung und KI in der IKT-Branche
+
+**Primärquelle, heute im Volltext gelesen.** ver.di, „IKT-Branchenbefragung Gute Arbeit:
+Transformation", 28 Seiten, PDF unter
+`cms-s3.verdi.de/drupal/public/2026-04/V-FBA_030_IKT_Befragung_Transf_RZ_01_ab_screen_ES.pdf`.
+Erhebung vom 6. Mai bis 7. Juli 2025 auf Grundlage des DGB-Index Gute Arbeit, online.
+**Stichprobe:** 13.437 Teilnehmende, davon 2,1 Prozent auf Englisch; 64,1 Prozent ordnen sich der
+Telekommunikationsbranche zu, 33 Prozent der IT-Branche; 55,5 Prozent sind ver.di-Mitglied, 43 Prozent
+gehören keiner Gewerkschaft an; 88,2 Prozent fest angestellt, 86 Prozent in Vollzeit.
+**Belastbarkeit: belastbar für die Stichprobe, nicht für die Branche.** Freiwillige Online-Teilnahme mit
+hohem Mitgliederanteil ist nicht repräsentativ, weder für Deutschland noch für die IKT-Branche. Das
+gehört bei jeder Verwendung dazu.
+
+**Die unzweideutigen Zahlen.** 74,2 Prozent der Antwortenden haben kaum oder gar keinen Einfluss darauf,
+wie die digitale Technik eingesetzt wird (n = 12.901). Im Kundenservice und Support: 41,3 Prozent
+steigende Arbeitsbelastung, 63,9 Prozent steigende Transparenz und Überwachung, 50,1 Prozent steigendes
+Risiko des Arbeitsplatzverlusts, bei 41,9 Prozent sinkende Handlungs- und Gestaltungsspielräume.
+
+**Nicht verwendbar.** Die Balkengrafiken auf den Seiten 12 und 13 (n = 8.244 bis 8.287) nennen je
+Merkmal drei Werte, etwa 55,6, 3,6 und 40,7 Prozent. Die Zuordnung zu „steigt", „bleibt gleich" und
+„sinkt" lässt sich aus der Textebene des PDF nicht sicher herstellen. **Diese Werte bleiben ungenutzt**,
+auch die Zusammenfassung „mehr als die Hälfte" und „rund vier von zehn" bei netzpolitik ist damit nicht
+nachgeprüft.
+
+### Betriebsverfassungsgesetz und KI, noch ohne Normtext
+
+netzpolitik.org, 30.12.2026, 08:00 Uhr, Sebastian Meineck, „Betriebsräte: Wie Angestellte KI-Bullshit am
+Arbeitsplatz stoppen können", referiert einen 40C3-Vortrag einer Betriebsrätin. Zitiert wird aus § 80
+BetrVG: „Muss der Betriebsrat zur Durchführung seiner Aufgaben die Einführung oder Anwendung von
+Künstlicher Intelligenz beurteilen, gilt insoweit die Hinzuziehung eines Sachverständigen als
+erforderlich." Genannt werden außerdem § 74 (Monatsgespräch), § 106 (Wirtschaftsausschuss), § 97
+(Bildungsmaßnahmen), § 37 (Schulung des Betriebsrats), § 87 (Mitbestimmung, technische Einrichtungen zur
+Verhaltens- und Leistungskontrolle), § 91 (arbeitswissenschaftliche Erkenntnisse) und § 77
+(Betriebsvereinbarung). **Alle Wortlaute sind bisher nur berichtet, nicht am Normtext geprüft**, weil
+gesetze-im-internet.de heute nicht antwortet. Ohne Prüfung kein Beleg-Panel.
+
+### Alphabet meldet den Gemini-Einbruch an die SEC
+
+**Primärquelle, heute im Original gelesen.** Alphabet Inc., Form 8-K, Item 1.05 „Material Cybersecurity
+Incidents", Datum des Berichts 24.12.2026, eingereicht 29.12.2026, unterzeichnet von Kent Walker,
+Commission File Number 001-37580, Accession 0001652044-26-000091,
+`https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm`.
+**Wortlaut:** „On December 24 and 25, 2026, Google LLC ("Google"), a subsidiary of Alphabet Inc.
+(Alphabet"), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini
+models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code
+from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon." Weiter: „There
+are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or
+training data."
+
+**Der Befund durch Abwesenheit.** Im Volltext der Mitteilung kommt „weights" null mal vor, „parameter"
+null mal, „checkpoint" null mal, „material impact" null mal. Die Meldung sagt, was kopiert wurde (Code)
+und was nicht betroffen war, und schweigt zu den Modellgewichten. **Als Post taugt das nicht**, weil der
+Zuschauer nicht betroffen ist, als Kommentar unter einem Beitrag, der genau diese Lücke benennt, sehr
+wohl.
+
+### Fortschreibung KI-Detektoren: eine offene Zahl belegt
+
+**Model Card Pangram 4**, `https://www.pangram.com/research/model-card/pangram-4`, abgerufen 31.12.2026.
+Falsch-Positiv-Rate nach Textsorte: **akademisches Schreiben 0,019 Prozent auf 62.971 Texten**, also rund
+ein Fehlalarm auf 5.260 Dokumente. **Damit ist Conways Größenordnung von etwa 1 zu 5.250 bestätigt.**
+Weitere Werte: Lyrik 0,078 Prozent auf 12.769 Texten, Rezepte 0,049 Prozent auf 22.421, Nachrichten
+0,003 Prozent auf 100.199, kreatives Schreiben 0,000 Prozent auf 10.495. Gesamt für englischen
+FineWeb-Text 0,0041 Prozent, also 41 Fehlalarme auf eine Million Texte, vom Hersteller selbst „roughly
+1 in 24,000" genannt. **Pangram 4.2 liegt mit 0,0107 Prozent darüber, ist auf dieser Kennzahl also
+schlechter als die Vorversion.** Im selben Dokument steht: „Overall, Pangram 4's performance on our
+primary use cases is quite good, including creative, academic, and scientific writing."
+**Weiter ungeprüft:** die Zahl 1 zu 1.855 für Pangram 3.3.2, weder im Model Card zu Pangram 4 noch in
+„Is Pangram accurate?".
+
+### Eigener Fehler: eine voreilige Diagnose, korrigiert
+
+Im Briefing vom 30.12. steht, der Abbruch bei gesetze-im-internet.de sei „pfadabhängig", weil
+`/tdddg/__8.html` mit HTTP 404 antwortete und `/tddg/__8.html` abbrach. Heute bricht auch `/betrvg/` ab,
+das Inhaltsverzeichnis eines anderen Gesetzes und ein Pfad ohne jeden Rateanteil, dreimal hintereinander.
+**Die Vermutung war voreilig.** Richtig ist: Der Host antwortet zeitweise und bricht zeitweise ab,
+unabhängig vom Pfad; der einzelne 404 belegt nur, dass der Server in diesem Moment erreichbar war.
+**Das ist der zweite Fall in zehn Tagen, in dem aus einer einzelnen Antwort zu schnell ein Muster wurde.**
+Nichts davon ist veröffentlicht worden, es betrifft nur die eigenen Betriebsnotizen, deshalb kein
+Korrektur-Post.
+
+### Routen und Sperren, Stand 31.12.2026
+
+**`dl.gi.de` liefert Volltexte.** Muster `dl.gi.de/server/api/core/bitstreams/<uuid>/content`. Die UUID
+steht im verlinkenden Artikel, nicht im DOI-Pfad.
+**`cms-s3.verdi.de` liefert Publikationen als PDF.** pypdf meldet eine fehlende Schriftbibliothek
+(fontTools), der Text ist trotzdem vollständig lesbar; die Meldung geht nach stderr und lässt sich
+wegwerfen.
+**`sec.gov` verlangt einen erklärten Client-Namen.** `data.sec.gov/submissions/CIK<10-stellig>.json`
+liefert das Einreichungsverzeichnis mit Formular, Datum, Item und Dokumentnamen;
+`www.sec.gov/Archives/edgar/data/<cik>/<accession ohne Striche>/<dokument>` liefert das Dokument. Ein
+browserartiger User-Agent wird mit HTTP 403 abgewiesen, ein erklärter Werkzeugname funktioniert.
+**Kontaktdaten des Absenders gehören nicht in den Request**, auch wenn der Hinweis der SEC danach fragt.
+**`recht.bund.de` reicht nicht bis 2021 zurück.** `eli/bund/bgbl-1/2021/32` und der zugehörige PDF-Pfad
+liefern beide HTTP 404 bei 32.617 Byte.
+**`gesetze-im-internet.de` heute vollständig aus**, drei Abbrüche auf `/betrvg/`.
+**`techem.com`, `pangram.com`, `t3n.de`, `netzpolitik.org`, `heise.de` erreichbar.**
