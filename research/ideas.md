@@ -15598,3 +15598,153 @@ browserartiger User-Agent wird mit HTTP 403 abgewiesen, ein erklärter Werkzeugn
 liefern beide HTTP 404 bei 32.617 Byte.
 **`gesetze-im-internet.de` heute vollständig aus**, drei Abbrüche auf `/betrvg/`.
 **`techem.com`, `pangram.com`, `t3n.de`, `netzpolitik.org`, `heise.de` erreichbar.**
+
+---
+
+## Recherchierte Einzelbefunde vom 01.01.2027
+
+### BEFUND GEGEN DEN EIGENEN VORRAT: der Datensatz hinter Post 27 hat sich verdoppelt
+
+**Heute selbst nachgezählt**, `okfde.github.io/datacenters-map/data/datacenters.geojson`, 291.843 Byte,
+HTTP 200.
+
+| Kennzahl | Post 27, Stand 27.08.2026 | heute, 01.01.2027 |
+| --- | --- | --- |
+| Standorte | 105 | **209** |
+| Summe `size_power_kw` | 14.336 MW | **28.077,1 MW** |
+| Standorte mit Protest | 26 | **39** |
+| US-Eigentümer, Standorte | 22 (21,0 %) | **38 (18,2 %)** |
+| US-Eigentümer, Leistung | 24,6 % | **6.640,1 MW (23,6 %)** |
+| Einträge ohne Leistungsangabe | nicht notiert | **27** |
+
+**Sämtliche absoluten Zahlen auf den Blättern von Post 27 sind damit veraltet.** Die Anteile sind
+stabil geblieben, die Grundgesamtheit hat sich verdoppelt.
+
+**Zusätzlich hat sich die Struktur geändert.** Das Feld `status` existiert nicht mehr. An seiner Stelle
+stehen `operational_status` und `construction_status`, und beide sind in allen 209 Einträgen leer.
+**Die Aufschlüsselung 45 geplant, 44 im Bau, 10 pausiert, 2 abgebrochen lässt sich aus der Datei nicht
+mehr herstellen.** Neu hinzugekommen sind `data_center_type` (Co-Location 63, Hyperscale 29,
+Enterprise 11, Government 5, University 4, Regional 2, ohne Angabe 95), `owner_type`, `owner_country`
+und `estimated_total_energy_consumption_kwh`.
+
+**Die öffentliche Oberfläche des Datensatzes heißt jetzt `heisseluft.org`.** Getragen von AlgorithmWatch
+gGmbH, Stichting Leitmotiv, Heisse-Luft-Kollektiv und Open Knowledge Foundation Deutschland e. V.
+(FragDenStaat), Urheberangabe „Heisseluft.org - Tiziana von Witzleben (Heisse-Luft-Kollektiv), Joschi
+Wolf (Frag den Staat), Max Schulze (Leitmotiv)", Daten unter CC BY-NC-SA 4.0. Gefunden über den
+40C3-Vortrag „Short-Circuit AI! Organising against Big Tech in so called Switzerland", der nicht
+aufgezeichnet wurde.
+
+**Folge, ohne den Post anzufassen:** Post 27 darf in diesem Stand nicht veröffentlicht werden. Vor dem
+Posten neu zählen, Stand-Datum ändern, Statusaufschlüsselung ersetzen oder streichen, als Quelle
+`heisseluft.org` nennen. Vermerk ist in `posts/posts.yaml` unter `offen` eingetragen.
+
+### Europäischer Gesundheitsdatenraum, Normtext gelesen, und eine Frist richtiggestellt
+
+**Primärquelle, heute im Volltext gelesen.** Verordnung (EU) 2025/327 des Europäischen Parlaments und
+des Rates vom 11. Februar 2025 über den europäischen Gesundheitsdatenraum sowie zur Änderung der
+Richtlinie 2011/24/EU und der Verordnung (EU) 2024/2847, ABl. L, 2025/327, 5.3.2025,
+ELI `http://data.europa.eu/eli/reg/2025/327/oj`, CELEX:32025R0327.
+
+**Artikel 105, wörtlich, mit Ausnahmeliste.** „Die vorliegende Verordnung tritt am zwanzigsten Tag nach
+ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft. Die vorliegende Verordnung gilt ab
+dem 26. März 2027." Dann: Artikel 3 bis 15, Artikel 23 Absätze 2 bis 6, Artikel 25, 26, 27, 47, 48 und
+49 gelten ab 26.03.2029 für die prioritären Kategorien nach Artikel 14 Absatz 1 Buchstaben a, b, c und
+ab 26.03.2031 für die nach Buchstaben d, e, f. „Kapitel III gilt für EHR-Systeme, die gemäß Artikel 26
+Absatz 2 in der Union in Betrieb genommen werden, ab dem 26. März 2031." Und entscheidend:
+**„Kapitel IV gilt ab dem 26. März 2029."** Ausgenommen und schon ab 26.03.2027 gelten daraus nur
+Artikel 55 Absatz 6, Artikel 70, Artikel 73 Absatz 5, Artikel 75 Absätze 1 und 12, Artikel 77 Absatz 4
+und Artikel 78 Absatz 6. Artikel 51 Absatz 1 Buchstaben b, f, g, m und p gelten ab 26.03.2031,
+Artikel 75 Absatz 5 ab 26.03.2035.
+
+**Kapitel IV ist die Sekundärnutzung.** Daraus folgt: **Eine Datenausleitung im Januar 2027 erfüllt
+keine EHDS-Frist.** Sie beruht auf deutschem Recht, § 363 SGB V und FDZGesV. Die Einordnung im
+heise-Bericht vom 31.12.2026, die Ausleitung laufe an, „um die Fristen für den Europäischen
+Gesundheitsdatenraum (EHDS) einzuhalten", ist in diesem Punkt zu weit.
+**Methodisch ist das der Fall vom 02.12. und vom 27.12.2026 zum dritten Mal:** Ein Geltungsdatum steht
+im Geltungsartikel, samt Ausnahmeliste, und die Überschriftszahl trägt nicht.
+
+**Artikel 53 Absatz 1 Buchstabe e Ziffer ii, wörtlich.** Zulässiger Zweck der Sekundärnutzung ist unter
+anderem das „Trainieren, Testen und Bewerten von Algorithmen, auch in Medizinprodukten,
+In-vitro-Diagnostika, KI-Systemen und digitalen Gesundheitsanwendungen". **Damit steht derselbe Zweck
+in deutschem Recht (§ 303e Absatz 2 Nummer 9 SGB V, am 30.09.2026 gelesen) und in europäischem Recht,
+nur mit verschiedenen Geltungsdaten.**
+
+**Artikel 71 Absatz 1, wörtlich.** „Natürliche Personen haben jederzeit und ohne Angabe von Gründen das
+Recht zum Widerspruch gegen die Verarbeitung der sie betreffenden personenbezogenen elektronischen
+Gesundheitsdaten für die Sekundärnutzung im Rahmen dieser Verordnung. Die Ausübung dieses Rechts ist
+reversibel." Absatz 2 verlangt von den Mitgliedstaaten „einen barrierefreien und leicht verständlichen
+Mechanismus zum Widerspruch". Absatz 4 lässt Ausnahmen für öffentliche Stellen zu.
+
+**Artikel 54 Buchstabe a, wörtlich.** Verboten ist die Verarbeitung zum „Treffen von Entscheidungen zum
+Schaden einer natürlichen Person oder einer Gruppe natürlicher Personen auf der Grundlage ihrer
+elektronischen Gesundheitsdaten", wobei Entscheidungen solche mit „rechtlichen, sozialen oder
+wirtschaftlichen Auswirkungen" sind.
+
+**Artikel 51 Absatz 1.** Buchstabe a „elektronische Gesundheitsdaten aus EHR", Buchstabe e
+„Verwaltungsdaten zur Gesundheitsversorgung, einschließlich Daten zur Abgabe von Arzneimitteln,
+Erstattungsforderungen und Erstattungen", Buchstabe f menschliche genetische, epigenomische und
+genomische Daten, Buchstabe i Daten aus Wellness-Anwendungen. Medikationsdaten sind also ausdrücklich
+erfasst.
+
+### Bundesgesundheitsministerium: freiwillig und automatisch in zwei aufeinanderfolgenden Sätzen
+
+**Primärquelle, heute im Original gelesen.** `https://gesund.bund.de/datenfreigabe`, Stand der Seite
+**06.11.2025**. Wörtlich, unmittelbar nacheinander: „Die Datenfreigabe aus der elektronischen
+Patientenakte (ePA) ist freiwillig." Und: „Die Daten aus der ePA werden automatisch zu Forschungszwecken
+freigegeben, wenn man dies nicht zuvor abgelehnt hat. Wenn man die eigenen Daten nicht zur Verfügung
+stellen möchte, muss man der Datenfreigabe also aktiv widersprechen."
+Weiter von derselben Seite: Rechtsgrundlage ist das Gesundheitsdaten-Nutzungsgesetz, Verwaltung durch
+das Forschungsdatenzentrum Gesundheit, pseudonymisierte Nutzung, Verfahren mit BSI und BfDI abgestimmt,
+Identifizierungsversuche strafbar, für privat Versicherte „zunächst nicht" möglich.
+**Die Seite nennt kein Startdatum** und ist seit über einem Jahr nicht aktualisiert, während die
+Ausleitung anläuft. **Das ist das zweite Beleg-Panel für den Kandidaten.**
+
+### Trauerbots, neuer Kandidat
+
+heise online, 31.12.2026, 13:27 Uhr, Marie-Claire Koch, „‚Grief-Tech‘ auf dem 40C3: Geschäft mit der
+Trauer und seine Risiken", zum Vortrag von Manuel Hofmann (Deutsche Aidshilfe), „‚RIP AI‘: Vom Trauern
+und Technologien, die es leichter machen sollen". **Belastbarkeit: berichtet.**
+
+**Das Versagensmuster heißt „Second Loss":** Ändert ein Anbieter mit einem Update die Persönlichkeit des
+Modells, verkleinert das Kontextfenster oder schaltet den Dienst ab, erleben Hinterbliebene den Verlust
+ein zweites Mal.
+
+**Die Zahlen dazu, berichtet.** Character.AI hat 2026 Insolvenz angemeldet, laut Insolvenzbericht
+56,1 Millionen US-Dollar für Rechenleistung in den ersten acht Monaten und operative Verluste von 8 bis
+9 Millionen US-Dollar im Monat. Das US-Insolvenzgericht in Delaware (Az. 26-11603) genehmigte den
+Verkauf nur unter Datenschutzauflagen, nachdem der Plan kritisiert worden war, Nutzerdaten samt
+Chatverläufen zu verkaufen. HereAfter AI ließ eine Anfrage nach Datenexport monatelang unbeantwortet.
+Justin Harrison (You, Only Virtual) nennt als Ziel die „complete and total eradication of grief".
+
+**Was den Kandidaten ehrlich macht.** Der Bericht schreibt selbst, Verbreitung und Langzeitwirkung seien
+„wissenschaftlich bislang kaum belegt", vorhandene Untersuchungen seien meist klein und qualitativ und
+stammten überwiegend aus Asien. Eine Hospizleiterin (Melanie Fischer, Hamburg Leuchtfeuer) berichtet,
+Trauerbots seien ihr im Beratungsalltag bisher nicht begegnet; sehr wohl aber fragten Angehörige
+Sprachmodelle, wann ein Mensch voraussichtlich sterben werde. **Ein Post hätte also keine belastbare
+Verbreitungszahl, und genau das wäre sein Inhalt.**
+**Kein Humor in diesem Post, an keiner Stelle**, auch keine Selbstironie.
+
+### Kalifornien: AB 1709 in Kraft, Eilanträge abgelehnt, kein Primärdokument
+
+heise online, 31.12.2026, 14:41 Uhr: US-Bundesrichter Edward Davila lehnte am 30.12.2026 in San José
+die Eilanträge von Google, Meta und TikTok gegen Assembly Bill 1709 ab, das Gesetz trat am 01.01.2027 in
+Kraft. Verboten sind für Nutzer unter 16 Jahren in Kalifornien personalisierte Empfehlungs-Feeds und
+Autoplay, Bußgeld bis 50.000 US-Dollar je betroffenem Minderjährigem. Begründung laut Bericht:
+personalisierte Empfehlungsalgorithmen seien keine geschützte Meinungsäußerung.
+**Belastbarkeit: berichtet, kein Primärdokument erreichbar**, siehe Routen.
+
+### Routen und Sperren, Stand 01.01.2027
+
+**EUR-Lex liefert wieder**, CELEX:32025R0327 als HTML im ersten Versuch, 951.712 Byte.
+**`gesetze-im-internet.de` dritten Tag aus**, zwei Abbrüche auf `/sgb_5/__363.html`, Proxy meldet
+`ws_closed_mid_exchange`.
+**`leginfo.legislature.ca.gov` nicht erreichbar**, HTTP 403 mit „Just a moment... Enable JavaScript and
+cookies to continue". Kalifornische Gesetzestexte sind über diesen Weg nicht zu bekommen.
+**`courtlistener.com` verlangt jetzt eine Anmeldung.** `api/rest/v4/search/` antwortet mit HTTP 401 und
+„Authentication credentials were not provided." **Das ist neu.** US-Gerichtsentscheidungen waren bisher
+über diesen Weg erreichbar.
+**`gesund.bund.de` erreichbar**, 81.093 Byte.
+**`heisseluft.org` erreichbar**, Karte selbst ist JavaScript, die Daten liegen weiterhin als GeoJSON auf
+`okfde.github.io`.
+**`sec.gov`**, Ergänzung von gestern: Der erklärte Werkzeugname funktioniert dauerhaft, ein
+browserartiger User-Agent wird abgewiesen.
