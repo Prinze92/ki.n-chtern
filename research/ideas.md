@@ -15748,3 +15748,115 @@ cookies to continue". Kalifornische Gesetzestexte sind über diesen Weg nicht zu
 `okfde.github.io`.
 **`sec.gov`**, Ergänzung von gestern: Der erklärte Werkzeugname funktioniert dauerhaft, ein
 browserartiger User-Agent wird abgewiesen.
+
+---
+
+## Recherchierte Einzelbefunde vom 02.01.2027
+
+### NEUER KANDIDAT: zweieinhalb Jahre Chat-Titel an einen Betrugsschutzdienst
+
+**Offenlegung vorweg.** Anthropic stellt das Werkzeug, mit dem dieses Repo bearbeitet wird. Es gilt die
+Regel aus Post 8. Die folgenden Angaben stammen aus den Mitteilungen des Anbieters selbst, englisch und
+deutsch abgeglichen.
+
+**Primärquelle eins, heute im Original gelesen.** Anthropic, Help Center, „Chat titles and location data
+erroneously shared with our fraud prevention provider", Artikel 19350237,
+`https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider`,
+deutsche Fassung unter gleicher Artikelnummer mit `/de/`. Seite am 01.01.2027 aktualisiert.
+**Belastbar** als Selbstauskunft.
+
+**Panel-Satz, englisch geprüft.** „Sift doesn't need all this data, and we shouldn't have sent it."
+Deutsche Fassung des Anbieters: „Sift benötigt nicht alle diese Daten, und wir hätten sie nicht senden
+sollen." Die Fassungen decken sich.
+
+**Zeiträume, wörtlich.** „Claude on the web and Claude Desktop, all plans: June 2024 to December 2026";
+„Claude Code on the web: January to May 2026"; „Claude Code on Claude Desktop: January to December
+2026"; „Claude Duet on the web and in Claude Desktop: September to December 2026". Standort „on apps
+released between September 2025 and July 2026".
+**Nicht betroffen:** Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code im
+Terminal (CLI), Claude Desktop im Third-Party-Modus, Claude for Government. „Full conversations were not
+shared." Zu Sift: „Sift has assured us it does not use this title data to train its models."
+
+**Befund durch Nachzählen am Dokument.** Im Fließtext der englischen Mitteilung (2.095 Zeichen vom ersten
+Satz bis zur Feedback-Zeile) kommen als Ziffern ausschließlich Jahreszahlen und die App-Version 1.260709
+vor. **Kein Prozentzeichen, keine Zahl betroffener Konten, keine Zahl betroffener Datensätze.** Die
+Mitteilung ist bei Oberflächen und Monaten sehr genau und bei der Reichweite gar nicht.
+
+**Primärquelle zwei, heute im Original gelesen.** Anthropic, Help Center, „Entfernung eines
+Betrugspräventions-Tests aus Claude", Artikel 19289096,
+`https://support.claude.com/de/articles/19289096-entfernung-eines-betrugspraventions-tests-aus-claude`.
+**Der Test lief in Claude Desktop vom 15. bis 27. Dezember** und erreichte „weniger als 10 % der Free-,
+Pro-, Max- und Ultra-Konten, die die App nutzen", nie Team-, Enterprise- oder API-Konten und nicht
+Claude Code im Terminal. „Sie könnten einbezogen worden sein, wenn Sie einen persönlichen Plan verwendet
+haben, auch auf einem Arbeitsgerät."
+**Erfasst wurden** Maschinen-IDs, Hardware-Seriennummern und öffentliche TPM-Schlüssel (auf dem Rechner
+gehasht), Prozessor, Speicher, Grafikkarte, Festplattenmodell, Betriebssystemversion,
+Festplattenverschlüsselungs- und Antivirenstatus, Verbindungstyp „einschließlich ob ein VPN oder Proxy
+verwendet wird", Zeitzone, Sprache, Land, ferner „ob der Computer remote zugegriffen oder von einem
+Arbeitgeber oder einer Schule verwaltet wurde" und „ob bestimmte Tools vorhanden waren, z. B. solche,
+die zur Verschleierung eines Geräts verwendet werden".
+**Selbstauskunft zum Umfang, wörtlich:** Der Code sei „umfassender als der Test erforderte" gewesen und
+hätte „Zugriff auf Daten ermöglichen können, die wir nicht erfasst haben". Chats und Dokumente seien
+nicht gelesen worden. Behobene Versionen: 20.3155.2 (stable), 20.9373.0 (latest), 19.39161.8
+(staggered). Die iOS- und Android-Apps enthielten „auch Code, der sich auf einen ähnlichen Test
+bezieht".
+
+**Was aus der Berichterstattung stammt und nicht aus den Mitteilungen.** heise online, 01.01.2027,
+14:25 Uhr, Ulrich Wolf: Der Fund geht auf den KI-Forscher David Bellamy zurück, der in Claude Desktop
+für macOS Chattitel zusammen mit Nutzer-ID, Chat-URLs und „rund 75 Fingerprinting-Parametern" im
+Klartext fand. JP Caparas beschreibt bei Sulat einen plausiblen Mechanismus: Das Sift-Skript liest beim
+Seitenaufruf Seitentitel und Adresse aus, und in Claude trägt der Seitentitel den Chatnamen; in seinem
+Test landeten die Titel auf 65 Zeichen gekürzt in der Anfrage. **Das ist ein plausibler Mechanismus,
+nicht die Erklärung des Anbieters, der zur Ursache schweigt.** Ebenfalls berichtet: Engineering-Chef
+Rahul Patil entschuldigte sich für zu langsame Kommunikation; Hinweise auf ein drittes Werkzeug
+„Glistening Summit" stehen auf Reddit, dazu gibt es keine Stellungnahme.
+**Belastbarkeit dieser Ebene: berichtet.**
+
+**Der Punkt, den ich nicht auflösen kann.** Die Mitteilung trennt „Claude Code im Terminal (CLI)", nicht
+betroffen, von „Claude Code im Web", betroffen von Januar bis Mai 2026. Dieses Repo wird über eine
+Claude-Code-Sitzung in der Cloud bearbeitet. **Welcher Kategorie das zuzuordnen ist, geht aus der
+Mitteilung nicht hervor und ist von hier aus nicht festzustellen.** Der Satz gehört in den Post.
+
+**Säule:** Wer entscheidet über dich. **Bauform: Die Rekonstruktion.** Kein Spott; die Selbstironie
+richtet sich gegen uns, weil wir täglich fremde Mitteilungen darauf prüfen, ob eine Zahl fehlt, und
+dieses Werkzeug vom selben Anbieter stammt.
+
+**Offen.** Bellamys Belegsammlung (`github.com/DavidBellamy/claude-sift-beacon-evidence`), die
+Darstellung bei Sulat, Patils Stellungnahme im Wortlaut, und ob eine Meldung nach Artikel 33 DSGVO
+erfolgt ist und an welche Aufsichtsbehörde. Dazu steht in beiden Mitteilungen nichts.
+
+### Griechenland: Social-Media-Verbot unter 15, KI-Bezug nicht belegt
+
+t3n, 01.01.2027, 20:44 Uhr, Noëlle Bölling, gestützt auf Spiegel und dpa. **Belastbarkeit: berichtet.**
+Zum Jahresbeginn in Kraft, Plattformen müssen das Alter technisch prüfen, eine Geburtsdatumsabfrage soll
+nicht genügen, alle 15 Tage ist die Zahl gelöschter Profile zu melden, ein Onlineportal nimmt Hinweise
+auf aktive Kinderkonten entgegen. Durchsetzung über den Digital Services Act, im Artikel mit bis zu sechs
+Prozent des weltweiten Jahresumsatzes beziffert. Keine Strafen für Kinder, Jugendliche und Eltern.
+Ministerpräsident Kyriakos Mitsotakis, Kampagne „Gen-Free Greece".
+**Kein Kandidat, solange der KI-Bezug fehlt.** „Technisch geprüft" kann Ausweisabgleich oder
+Altersschätzung aus Gesicht und Verhalten heißen, und das ist der Unterschied, auf den es für dieses
+Konto ankommt. Derselbe Einwand stand am 31.12.2026 beim EU Kids Act.
+**Wo der Artikel überzieht:** Der Vorspann behauptet, die negative Wirkung sozialer Medien auf die
+psychische Gesundheit sei „mehrfach bestätigt", ohne eine Fundstelle. Die zitierte Yougov-Umfrage vom
+März 2026 unter mehr als 1.000 Personen ab 18 Jahren misst Zustimmung zu einer Altersgrenze, nicht
+Wirkung.
+
+### Negativbefunde des Tages, damit sie nicht zweimal geprüft werden
+
+**netzpolitik „Public Domain Day" (01.01.2027) enthält keinen KI-Bezug.** Nachgezählt im Volltext: „KI"
+null, „Künstlich" null, „Training" null, „Text- und Data" null. Ein Kommentar mit § 44b UrhG wäre ein
+stillschweigender Themenwechsel.
+**heise „Wie Deutschland 2026 seinen Strom erzeugte" (01.01.2027) nennt kein Rechenzentrum.**
+Nachgezählt: „Rechenzentr" null Treffer, alle KI-Treffer stammen aus Navigation und Anzeigen. Als
+Anknüpfung für den Rechenzentrums-Kandidaten unbrauchbar.
+
+### Routen und Sperren, Stand 02.01.2027
+
+**`support.claude.com` vollständig nutzbar.** Muster `support.claude.com/<sprache>/articles/<nummer>-<slug>`.
+Die Artikelnummer ist über alle Sprachen gleich, der Slug ist übersetzt. **Die Links auf die anderen
+Sprachfassungen und auf verwandte Artikel stehen im Seitenquelltext**, es muss kein Pfad geraten werden.
+So war die zweite Mitteilung zu finden.
+**EUR-Lex antwortet heute mit HTTP 202 bei null Byte**, drei Versuche auf CELEX:32022R2065. Neues
+Verhalten: Die Anfrage wird angenommen, es kommt nichts. Gestern lieferte derselbe Pfad 951.712 Byte.
+**`gesetze-im-internet.de` vierten Tag aus**, Abbruch auf `/betrvg/__80.html`.
+**`heise.de`, `netzpolitik.org`, `t3n.de` erreichbar.**
